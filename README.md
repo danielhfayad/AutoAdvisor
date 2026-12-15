@@ -1,40 +1,23 @@
 # AutoAdvisor
 
-AutoAdvisor is a static car research demo with searchable model cards, model-year detail selection, guided recommendations, compare tools, and AAS scoring.
+[Try AutoAdvisor](https://danielhfayad.github.io/AutoAdvisor/) · [Roadmap](ROADMAP.md) · [Backlog](BACKLOG.md) · [Changelog](CHANGELOG.md)
 
-## How to run locally
+AutoAdvisor helps shoppers find and compare used cars within their budget. Search 36 models, save favorites and compare two model years side by side.
 
-From inside the project folder, run:
+**Built by Daniel Fayad** with JavaScript, HTML, CSS and JSON. Hosted on GitHub Pages.
 
-```bash
-python3 -m http.server 8000
-```
+## Try it
 
-Then open:
+Open the [2021 Honda CR-V](https://danielhfayad.github.io/AutoAdvisor/#car/honda-cr-v-2021), expand the score breakdown and switch to 2017. See how the price, fuel economy and score change.
 
-```text
-http://localhost:8000
-```
+**This is a demo.** Prices, specifications and ratings are simulated. Listing links open Google searches.
 
-## Latest update
+## How it works
 
-- The homepage now shows **one card per car model**, not one card per year.
-- Users can open a model card and choose a **model year** inside the popup.
-- Changing the year updates estimated price, MPG, horsepower, reliability, maintenance cost, and AAS.
-- Compare now lets users pick a **model and year** for Car A and Car B.
-- Compare cards are still clickable and open the same details popup.
-- The front page no longer shows a specific numeric AAS like 8.7. It shows **AAS -/10** until a year is selected.
-- Fake illustrated car SVGs were removed from use.
-- The Toyota Camry uses the real image supplied by the user.
-- Other models use a neutral “real vehicle photo pending” placeholder until real, approved images are added.
+- **Search** checks every filter against the same model year. A cheaper 2021 car can’t make a 2024 car appear within budget. [Search code](search.js)
+- **AutoAdvisor Score (AAS)** rates each model year out of 10 using reliability (35%), safety (20%), maintenance (20%), fuel economy (15%) and price (10%). [Scoring code](scoring.js)
+- **Saved cars** and recent views stay in your browser. No account is required. [Feature code](features.js)
 
-## Data note
+## Run locally
 
-The current vehicle prices, MPG, reliability, mileage life, and AAS values are starter estimates for a static demo. They should be verified against current market sources before being used as real buying advice.
-
-
-## Latest image update
-
-- Added user-supplied real vehicle images for all 36 starter models.
-- Each card now labels the image as: `Image shown: 2026 model`.
-- Front-page model cards keep AAS, but model-level AAS displays as `-` until a year is selected.
+From the project folder, run `python3 -m http.server 8000 --bind 127.0.0.1` and open [localhost:8000](http://localhost:8000/).
