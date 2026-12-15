@@ -5,90 +5,67 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AutoAdvisor | Research, Compare, and Choose Smarter</title>
   <meta name="description" content="AutoAdvisor helps users search, compare, and shortlist practical cars using estimated pricing, mileage life, reliability, and the AutoAdvisor Score." />
+  <link id="tabIcon" rel="icon" type="image/svg+xml" sizes="any" href="images/living-a.svg" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="header">
     <div class="container header-row">
       <button class="brand stacked" id="brandHome" type="button" aria-label="Go to AutoAdvisor home">
-        <span class="top">Auto</span>
+        <svg class="living-a" width="48" height="44" fill="none" stroke-linecap="round" viewBox="0 0 100 92" aria-hidden="true">
+<path d="M11 72A45 45 0 1 1 89 72" stroke="#2a4976" stroke-width="6"/>
+<path class="blueArc" d="M11 72A45 45 0 1 1 89 72" stroke="#69b4ff" stroke-width="6" pathLength="100" stroke-dasharray="100" opacity="0" stroke-dashoffset="100"/>
+<path class="whiteArc" d="M18 68A37 37 0 1 1 82 68" stroke="white" stroke-width="3" pathLength="100" stroke-dasharray="100" opacity="0" stroke-dashoffset="100"/>
+<path d="M28 75 50 26 72 75" stroke="white" stroke-width="9" stroke-linejoin="round"/>
+<path class="needle" d="M40 54 85 60 40 66Z" fill="#69b4ff" stroke="#0b1b36" stroke-width="2" style="transform-origin:40px 60px"/>
+<circle cx="40" cy="60" r="6" fill="#69b4ff" stroke="#0b1b36" stroke-width="2"/>
+</svg><span class="top">Auto</span>
         <span class="bottom">Advisor</span>
       </button>
       <nav class="nav" aria-label="Main navigation">
         <a href="#home" id="navHome">Home</a>
+        <a href="#saved" id="navSaved">Saved</a>
         <a href="#compare" id="navCompare">Compare</a>
         <a href="#about" id="navAbout">About</a>
       </nav>
+      <button id="theme" class="btn" type="button">☾ Dark</button>
     </div>
   </header>
 
   <main>
+    <p hidden id="storageNote">Storage unavailable. Changes will last only for this session.</p>
     <section id="pageHome" class="page">
-      <div class="container hero">
-        <div>
-          <p class="eyebrow">Research, compare, and choose smarter</p>
-          <h1>Find the right car with confidence.</h1>
-          <p class="hero-subtitle">
-            AutoAdvisor helps you search practical cars by make, model, year, body style, price, MPG, reliability, mileage life, and AAS — the AutoAdvisor Score.
-          </p>
-          <div class="hero-actions">
-            <button class="btn primary" id="browseBtn" type="button">Browse Inventory</button>
-            <button class="btn starter-cta" id="starterBtn" type="button">Guided Car Recommendation</button>
-            <button class="btn" id="compareBtn" type="button">Compare Cars</button>
+      <div class="showroom">
+        <div class="container intro">
+          <div>
+            <h1>Find your <em>next car.</em></h1>
+            <p>Compare prices, fuel economy and reliability across <span id="inventoryCount">36</span> models.</p>
+            <form id="lookup" role="search">
+              <input id="searchInput" role="combobox" autocomplete="off" aria-autocomplete="list" aria-expanded="false" aria-controls="suggestions" aria-label="Search by make, model, body or year" type="search" placeholder="Try 2021 Honda Civic or SUV" />
+              <button class="btn primary" type="submit">Search</button>
+              <ul hidden id="suggestions" role="listbox" aria-label="Matching cars"></ul>
+            </form>
+            <button id="starterBtn" type="button">Not sure where to start? <b>Take the quiz →</b></button>
           </div>
-        </div>
-
-        <aside class="hero-panel" aria-label="AutoAdvisor score preview">
-          <div class="score-ring">
+          <aside class="score-intro" aria-label="AutoAdvisor Score">
+            <button type="button" class="dial" disabled>
+              <strong>AAS</strong>
+              <span><output id="dialValue">—</output> <small>/ 10</small></span>
+            </button>
             <div>
-              <small>AAS</small>
-              <span>-</span>
-              <small>By selected year</small>
+              <h2>AutoAdvisor Score</h2>
+              <p id="dialCaption" aria-live="polite">Search for one model to see its demo rating.</p>
+              <button id="scoreGuide" type="button">How AAS works →</button>
             </div>
-          </div>
-          <p class="score-note">
-            AAS stays on the site, but the exact score appears after a user chooses a model year.
-          </p>
-          <div class="hero-metrics">
-            <div><strong id="inventoryCount">36</strong><span>models</span></div>
-            <div><strong>12</strong><span>brands</span></div>
-            <div><strong>2</strong><span>decision tools</span></div>
-          </div>
-        </aside>
+          </aside>
+        </div>
       </div>
-
-      <div class="container feature-strip">
-        <article>
-          <span class="feature-icon">01</span>
-          <h3>Search any direction</h3>
-          <p>Filter by make, model, available year, body style, price, reliability, MPG, and best-use labels.</p>
-        </article>
-        <article>
-          <span class="feature-icon">02</span>
-          <h3>Guided recommendations</h3>
-          <p>Answer a short survey and get practical car matches based on budget, use, priorities, space, and reliability.</p>
-        </article>
-        <article>
-          <span class="feature-icon">03</span>
-          <h3>Clickable comparisons</h3>
-          <p>Compare two cars side by side, then click either compare card to open the same full detail popup.</p>
-        </article>
-      </div>
-
       <section class="container inventory-shell" id="inventorySection">
         <div class="section-heading">
-          <div>
-            <p class="eyebrow">Inventory</p>
-            <h2>Explore vehicles</h2>
-          </div>
-          <div class="status" id="status">Loading vehicles…</div>
+          <h2>Explore cars</h2>
+          <div class="status" id="status" role="status">Loading…</div>
         </div>
-
         <form class="controls" id="filters" aria-label="Vehicle filters">
-          <label>
-            <span>Search</span>
-            <input id="searchInput" type="search" placeholder="Camry, Honda, SUV, 2021…" />
-          </label>
           <label>
             <span>Make</span>
             <select id="makeSelect"><option value="">All makes</option></select>
@@ -102,13 +79,13 @@
             <select id="bodySelect"><option value="">All body types</option></select>
           </label>
           <label>
-            <span>Max price</span>
+            <span>Max starting price</span>
             <select id="priceSelect">
               <option value="">Any price</option>
-              <option value="18000">Under $18,000</option>
-              <option value="23000">Under $23,000</option>
-              <option value="28000">Under $28,000</option>
-              <option value="35000">Under $35,000</option>
+              <option value="18000">Up to $18,000</option>
+              <option value="23000">Up to $23,000</option>
+              <option value="28000">Up to $28,000</option>
+              <option value="35000">Up to $35,000</option>
             </select>
           </label>
           <label>
@@ -126,15 +103,16 @@
         </form>
 
         <div class="quick-filters" aria-label="Quick filters">
-          <button class="chip-btn" data-filter="budget" type="button">Budget friendly</button>
-          <button class="chip-btn" data-filter="mpg" type="button">Best MPG</button>
-          <button class="chip-btn" data-filter="reliable" type="button">Most reliable</button>
+          <button class="chip-btn" data-filter="budget" type="button">From $18k or less</button>
+          <button class="chip-btn" data-filter="mpg" type="button">34+ avg MPG</button>
+          <button class="chip-btn" data-filter="reliable" type="button">Reliability 8+</button>
           <button class="chip-btn" data-filter="suv" type="button">SUVs</button>
           <button class="chip-btn" data-filter="truck" type="button">Trucks</button>
           <button class="chip-btn" data-filter="luxury" type="button">Luxury</button>
           <button class="chip-btn" data-filter="favorites" type="button">Favorites</button>
         </div>
 
+        <p class="notice">Demo estimates only. Budget filters use the low end of each range. Photos may show a different year.</p>
         <div class="grid" id="cards"></div>
 
         <div class="empty-state" id="emptyState" hidden>
@@ -145,13 +123,22 @@
       </section>
     </section>
 
+    <section id="library" class="page" hidden>
+      <div class="container">
+        <h1>Saved cars</h1>
+        <p>Stored on this browser. Prices and scores are estimates.</p>
+        <div id="saved"></div>
+        <div class="section-heading"><h2>Recently viewed</h2><button type="button" class="btn" id="clearRecent">Clear history</button></div>
+        <div id="recent"></div>
+      </div>
+    </section>
     <section id="pageCompare" class="page" hidden>
       <div class="container hero compact-hero">
         <div>
-          <p class="eyebrow">Decision support</p>
-          <h1>Compare cars side by side.</h1>
+          <p class="eyebrow">AutoAdvisor • Compare</p>
+          <h1>Compare <em>cars.</em></h1>
           <p class="hero-subtitle">
-            Choose two car models, select the year for each one, then compare estimated price, MPG, reliability, AAS, mileage life, maintenance cost, and best-use fit.
+            Pick two models and years to see how their AutoAdvisor Scores, prices and fuel economy compare. All figures are demo estimates.
           </p>
         </div>
       </div>
@@ -184,24 +171,28 @@
       <div class="container hero compact-hero">
         <div>
           <p class="eyebrow">About AutoAdvisor</p>
-          <h1>Car research made easier.</h1>
+          <h1>The AutoAdvisor <em>Score.</em></h1>
           <p class="hero-subtitle">
-            AutoAdvisor is a static front-end car research tool focused on practical used-car decisions. It is built around searchable vehicle data, guided recommendations, clickable comparison cards, and AAS scoring.
-          </p>
+            The AutoAdvisor Score (AAS) gives each model year a rating out of 10. Use it to build a shortlist, then compare the details that matter to you.</p>
         </div>
       </div>
       <div class="container about-grid">
         <article class="card about-card">
-          <h3>What AAS means</h3>
-          <p>AAS stands for AutoAdvisor Score. It summarizes reliability, value, MPG, ownership cost, safety, mileage life, and resale value into one quick score after a model year is selected.</p>
+          <h3>How AAS works</h3>
+          <p>AAS v1 averages five scores out of 10. Reliability counts for 35%, safety 20%, maintenance 20%, fuel efficiency 15% and affordability 10%. We round the final result once. These weights reflect a preference for practical daily driving.</p>
+          <details class="breakdown"><summary>See the calculation</summary>
+          <p>Letters summarize the rounded score. A starts at 9, B at 8, C at 7 and D at 6. Below 6 is F. Each band starts with a minus, drops it at .3 and adds a plus at .7.</p>
+          <p>Reliability uses the displayed score. We double the sample safety rating out of five. Maintenance scores 10, 8, 6, 4 or 2 from low through high.</p>
+          <p>Average city and highway MPG scales evenly from 0 at 10 MPG to 10 at 40 MPG. The price midpoint scores 10 at $10,000 and drops one point per $4,000 to 0 at $50,000. Both scales stop at 0 and 10.</p>
+          </details>
         </article>
         <article class="card about-card">
-          <h3>How to use it</h3>
-          <p>Use AAS as a starting point, then compare the car's price, mileage life, common issues, and real condition before buying.</p>
+          <h3>AAS and quiz matches</h3>
+          <p>AAS stays the same for everyone viewing a particular model year. Your quiz ranking also considers your budget, driving needs and priorities, so your best match may have a lower AAS.</p>
         </article>
         <article class="card about-card">
-          <h3>Data note</h3>
-          <p>Prices and ownership notes are estimates for research and demo purposes. Images should be real vehicle photos or approved image files, not fake drawings. Users should verify current market prices, history reports, inspections, and official specs before purchase.</p>
+          <h3>Before you buy</h3>
+          <p>Prices and ownership notes are estimates for research and demo purposes. Model years and specifications are simulated from one sample record per model. Some years may be unavailable. Users should verify current market prices, history reports, inspections, and official specs before purchase.</p>
         </article>
       </div>
     </section>
@@ -211,18 +202,19 @@
     <section class="modalCard quiz-card" role="dialog" aria-modal="true" aria-labelledby="starterTitle">
       <div class="modalHeader">
         <div>
-          <p class="eyebrow">Guided decision tool</p>
-          <h2 id="starterTitle">Quick Car Finder</h2>
+          <p class="eyebrow">AutoAdvisor • Quiz</p>
+          <h2 id="starterTitle">Find your <em>matches.</em></h2>
         </div>
         <button class="btn icon-btn" id="starterClose" type="button" aria-label="Close recommendation survey">×</button>
       </div>
       <div class="modalBody">
+        <p>Choose your budget, primary use and top priority. The other questions are optional.</p>
         <div class="quiz-grid">
           <label class="q">
             <span class="label">Budget</span>
             <select id="qBudget">
               <option value="">Select…</option>
-              <option value="low">Under $20,000</option>
+              <option value="low">Up to $20,000</option>
               <option value="mid">$20,000–$30,000</option>
               <option value="high">$30,000+</option>
             </select>
@@ -276,8 +268,8 @@
             </select>
           </label>
         </div>
-        <button class="btn primary full-width" id="starterRun" type="button">Show me options</button>
-        <div class="starterResults" id="starterResults"></div>
+        <button class="btn primary full-width" id="starterRun" type="button">Show my matches</button>
+        <div class="starterResults" id="starterResults" aria-live="polite"></div>
       </div>
     </section>
   </div>
@@ -296,6 +288,7 @@
         <div class="detail-content">
           <div id="carModalScore"></div>
           <div class="fact-grid" id="carModalFacts"></div>
+          <div id="quickFacts" class="card"></div>
           <section class="card inner-card">
             <h3>Ratings</h3>
             <div class="ratings-list" id="carModalRatings"></div>
@@ -315,6 +308,9 @@
 
   <div class="aas-popover" id="aasPopover" hidden></div>
 
+  <script src="scoring.js"></script>
+  <script src="search.js"></script>
+  <script src="features.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
