@@ -2,9 +2,9 @@
 
 [Overview](README.md) · [Roadmap](ROADMAP.md) · [Backlog](BACKLOG.md)
 
-## December 15, 2026 · Release candidate
+## December 15, 2026 · Published to GitHub Pages
 
-AA-125 · Made the 105-model catalog, editorial AAS 2.0 and ownership planner the default at the existing address. Preserved direct model-year links and the separate scoring demo. Editorial inputs remain estimates. All 27 tests passed. Chrome loaded 105 cards and images under /AutoAdvisor/ and verified the CR-V deep link, year switching, score breakdown, planner and Camry search. Deployment verification pending.
+AA-125 · Made the 105-model catalog, editorial AAS 2.0 and ownership planner the default at the existing address. Preserved direct model-year links and the separate scoring demo. Editorial inputs remain estimates. All 27 tests passed. Chrome loaded 105 cards and images under /AutoAdvisor/ and verified the CR-V deep link, year switching, score breakdown, planner and Camry search. [GitHub Pages deployment](https://github.com/danielhfayad/AutoAdvisor/actions/runs/49682860679) succeeded for [2b3e564](https://github.com/danielhfayad/AutoAdvisor/commit/2b3e564c29662e47602db54c987513c3b6a45176). The same browser checks passed at the public address.
 
 ## December 15, 2026 · Local preview only
 

@@ -6,9 +6,9 @@
 
 ## December 15 release
 
-AA-125 · Release candidate. The existing GitHub Pages URL must open 105 models and editorial AAS 2.0 without query parameters. Verify the deployed commit, images, score breakdown, year changes and direct vehicle links.
+AA-125 · Deployed and verified. The existing GitHub Pages URL opens all 105 models and editorial AAS 2.0 without query parameters. Chrome confirmed the images, score breakdown, year changes and a direct vehicle link.
 
-## Local preview · December 15
+## December 15 development history
 
 AA-124 · Local preview. All 105 models have multiple documented years. Selecting a year must update engine options, transmission and MPG together. Source links stay collapsed without button backgrounds. The Accord V6 ends after 2017. 66 models have continuous 2016–2026 coverage. Review remaining gaps against production history.
 
@@ -24,7 +24,7 @@ AA-112 · AAS 2.0 in local preview. Each model needs a class, editorial review a
 
 AA-123 · Fixed in local preview. The original 75-model preview loaded even when the About note was missing.
 
-AA-122 · Review the [105 image records](IMAGE-RIGHTS.csv) for accuracy and commercial rights. The deployed site still needs separate review or replacement.
+AA-122 · Review the [105 image records](IMAGE-RIGHTS.csv) for accuracy and commercial rights. The public site uses the same illustrations as the preview.
 
 ## Planned work
 

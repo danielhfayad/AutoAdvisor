@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Backlog](BACKLOG.md) · [Changelog](CHANGELOG.md)
 
-**AAS 2.0 release · AA-125** — AAS 2.0 covers 105 profiles, 1,072 model years and 1,912 engine examples. Latest grades fall in the A range for 18 models and B range for 87. None have verified repair histories. The planner estimates running costs. Vehicle details show one recall bullet. [Source index](DATA-SOURCES.md)
+**Live on GitHub Pages · AA-125** — AAS 2.0 covers 105 profiles, 1,072 model years and 1,912 engine examples. Latest grades fall in the A range for 18 models and B range for 87. None have verified repair histories. The planner estimates running costs. Vehicle details show one recall bullet. [Source index](DATA-SOURCES.md)
 
 **Next target** — Review the narrow grade range against five comparable vehicles, expand generation-specific reviews and check coverage gaps. Continue seeking repair data with mileage and time observed. Verify image rights before commercial use.
 
