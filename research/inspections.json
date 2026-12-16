@@ -1,0 +1,1449 @@
+{
+  "inspections": {
+    "acura-mdx-2025": {
+      "2015": {
+        "failed": 3,
+        "ready": 728
+      },
+      "2016": {
+        "failed": 4,
+        "ready": 1725
+      },
+      "2017": {
+        "failed": 4,
+        "ready": 1016
+      },
+      "2018": {
+        "failed": 2,
+        "ready": 1530
+      },
+      "2019": {
+        "failed": 1,
+        "ready": 713
+      },
+      "2020": {
+        "failed": 4,
+        "ready": 2954
+      }
+    },
+    "acura-rdx-2021": {
+      "2015": {
+        "failed": 4,
+        "ready": 910
+      },
+      "2016": {
+        "failed": 2,
+        "ready": 1150
+      },
+      "2017": {
+        "failed": 2,
+        "ready": 1066
+      },
+      "2018": {
+        "failed": 3,
+        "ready": 1572
+      },
+      "2019": {
+        "failed": 2,
+        "ready": 1338
+      },
+      "2020": {
+        "failed": 1,
+        "ready": 1990
+      },
+      "2021": {
+        "failed": 0,
+        "ready": 622
+      }
+    },
+    "acura-tlx-2021": {
+      "2015": {
+        "failed": 7,
+        "ready": 838
+      },
+      "2016": {
+        "failed": 3,
+        "ready": 983
+      },
+      "2018": {
+        "failed": 1,
+        "ready": 891
+      },
+      "2019": {
+        "failed": 1,
+        "ready": 597
+      },
+      "2020": {
+        "failed": 5,
+        "ready": 1364
+      }
+    },
+    "audi-a3-2025": {
+      "2016": {
+        "failed": 0,
+        "ready": 549
+      }
+    },
+    "audi-q5-2025": {
+      "2015": {
+        "failed": 16,
+        "ready": 473
+      },
+      "2016": {
+        "failed": 7,
+        "ready": 892
+      },
+      "2018": {
+        "failed": 13,
+        "ready": 2189
+      },
+      "2019": {
+        "failed": 2,
+        "ready": 500
+      },
+      "2020": {
+        "failed": 0,
+        "ready": 1167
+      }
+    },
+    "audi-q7-2025": {
+      "2017": {
+        "failed": 12,
+        "ready": 579
+      },
+      "2018": {
+        "failed": 11,
+        "ready": 1009
+      },
+      "2019": {
+        "failed": 5,
+        "ready": 597
+      }
+    },
+    "bmw-x3-2025": {
+      "2016": {
+        "failed": 11,
+        "ready": 830
+      },
+      "2017": {
+        "failed": 5,
+        "ready": 741
+      },
+      "2018": {
+        "failed": 18,
+        "ready": 1112
+      },
+      "2019": {
+        "failed": 9,
+        "ready": 853
+      },
+      "2020": {
+        "failed": 12,
+        "ready": 1755
+      },
+      "2021": {
+        "failed": 3,
+        "ready": 640
+      }
+    },
+    "bmw-x5-2025": {
+      "2015": {
+        "failed": 9,
+        "ready": 611
+      },
+      "2016": {
+        "failed": 14,
+        "ready": 990
+      },
+      "2017": {
+        "failed": 4,
+        "ready": 560
+      },
+      "2018": {
+        "failed": 6,
+        "ready": 1164
+      },
+      "2020": {
+        "failed": 11,
+        "ready": 1155
+      }
+    },
+    "chevrolet-colorado-2025": {
+      "2016": {
+        "failed": 14,
+        "ready": 1052
+      },
+      "2018": {
+        "failed": 12,
+        "ready": 1328
+      },
+      "2019": {
+        "failed": 3,
+        "ready": 500
+      },
+      "2020": {
+        "failed": 3,
+        "ready": 767
+      }
+    },
+    "chevrolet-equinox-2021": {
+      "2015": {
+        "failed": 24,
+        "ready": 889
+      },
+      "2016": {
+        "failed": 18,
+        "ready": 1878
+      },
+      "2017": {
+        "failed": 21,
+        "ready": 931
+      },
+      "2018": {
+        "failed": 38,
+        "ready": 3742
+      },
+      "2019": {
+        "failed": 23,
+        "ready": 1746
+      },
+      "2020": {
+        "failed": 40,
+        "ready": 4699
+      }
+    },
+    "chevrolet-malibu-2021": {
+      "2016": {
+        "failed": 44,
+        "ready": 1092
+      },
+      "2018": {
+        "failed": 30,
+        "ready": 1228
+      },
+      "2020": {
+        "failed": 35,
+        "ready": 876
+      }
+    },
+    "chevrolet-silverado-2021": {
+      "2015": {
+        "failed": 19,
+        "ready": 1054
+      },
+      "2016": {
+        "failed": 16,
+        "ready": 1924
+      },
+      "2017": {
+        "failed": 10,
+        "ready": 741
+      },
+      "2018": {
+        "failed": 27,
+        "ready": 2352
+      },
+      "2019": {
+        "failed": 12,
+        "ready": 848
+      },
+      "2020": {
+        "failed": 14,
+        "ready": 2604
+      }
+    },
+    "chevrolet-suburban-2025": {
+      "2016": {
+        "failed": 7,
+        "ready": 520
+      },
+      "2018": {
+        "failed": 7,
+        "ready": 571
+      }
+    },
+    "chevrolet-tahoe-2025": {
+      "2015": {
+        "failed": 8,
+        "ready": 456
+      },
+      "2016": {
+        "failed": 7,
+        "ready": 720
+      },
+      "2018": {
+        "failed": 3,
+        "ready": 962
+      },
+      "2020": {
+        "failed": 5,
+        "ready": 710
+      }
+    },
+    "chevrolet-traverse-2025": {
+      "2016": {
+        "failed": 15,
+        "ready": 781
+      },
+      "2017": {
+        "failed": 11,
+        "ready": 496
+      },
+      "2018": {
+        "failed": 32,
+        "ready": 1567
+      },
+      "2019": {
+        "failed": 19,
+        "ready": 884
+      },
+      "2020": {
+        "failed": 9,
+        "ready": 2614
+      }
+    },
+    "chevrolet-trax-2025": {
+      "2016": {
+        "failed": 33,
+        "ready": 718
+      },
+      "2018": {
+        "failed": 31,
+        "ready": 1340
+      },
+      "2020": {
+        "failed": 14,
+        "ready": 1734
+      }
+    },
+    "ford-escape-2021": {
+      "2015": {
+        "failed": 26,
+        "ready": 931
+      },
+      "2016": {
+        "failed": 66,
+        "ready": 2580
+      },
+      "2017": {
+        "failed": 33,
+        "ready": 2261
+      },
+      "2018": {
+        "failed": 43,
+        "ready": 4326
+      },
+      "2019": {
+        "failed": 17,
+        "ready": 1048
+      },
+      "2020": {
+        "failed": 34,
+        "ready": 2508
+      }
+    },
+    "ford-explorer-2025": {
+      "2015": {
+        "failed": 20,
+        "ready": 1456
+      },
+      "2016": {
+        "failed": 53,
+        "ready": 3292
+      },
+      "2017": {
+        "failed": 46,
+        "ready": 2408
+      },
+      "2018": {
+        "failed": 34,
+        "ready": 4604
+      },
+      "2019": {
+        "failed": 6,
+        "ready": 684
+      },
+      "2020": {
+        "failed": 32,
+        "ready": 4703
+      }
+    },
+    "ford-f-150-2021": {
+      "2015": {
+        "failed": 30,
+        "ready": 1309
+      },
+      "2016": {
+        "failed": 51,
+        "ready": 3373
+      },
+      "2017": {
+        "failed": 15,
+        "ready": 1065
+      },
+      "2018": {
+        "failed": 77,
+        "ready": 5232
+      },
+      "2019": {
+        "failed": 20,
+        "ready": 1709
+      },
+      "2020": {
+        "failed": 32,
+        "ready": 3504
+      }
+    },
+    "ford-mustang-2020": {
+      "2016": {
+        "failed": 9,
+        "ready": 708
+      },
+      "2018": {
+        "failed": 6,
+        "ready": 482
+      },
+      "2020": {
+        "failed": 7,
+        "ready": 607
+      }
+    },
+    "ford-ranger-2025": {
+      "2020": {
+        "failed": 4,
+        "ready": 897
+      }
+    },
+    "honda-accord-2021": {
+      "2015": {
+        "failed": 36,
+        "ready": 2781
+      },
+      "2016": {
+        "failed": 70,
+        "ready": 6382
+      },
+      "2017": {
+        "failed": 38,
+        "ready": 3835
+      },
+      "2018": {
+        "failed": 38,
+        "ready": 7347
+      },
+      "2019": {
+        "failed": 8,
+        "ready": 1546
+      },
+      "2020": {
+        "failed": 13,
+        "ready": 5241
+      }
+    },
+    "honda-civic-2022": {
+      "2015": {
+        "failed": 15,
+        "ready": 2856
+      },
+      "2016": {
+        "failed": 26,
+        "ready": 6870
+      },
+      "2017": {
+        "failed": 15,
+        "ready": 2939
+      },
+      "2018": {
+        "failed": 21,
+        "ready": 7855
+      },
+      "2019": {
+        "failed": 3,
+        "ready": 2636
+      },
+      "2020": {
+        "failed": 8,
+        "ready": 7668
+      }
+    },
+    "honda-cr-v-2021": {
+      "2015": {
+        "failed": 29,
+        "ready": 3663
+      },
+      "2016": {
+        "failed": 49,
+        "ready": 10015
+      },
+      "2017": {
+        "failed": 22,
+        "ready": 2386
+      },
+      "2018": {
+        "failed": 34,
+        "ready": 11933
+      },
+      "2019": {
+        "failed": 5,
+        "ready": 3233
+      },
+      "2020": {
+        "failed": 13,
+        "ready": 9698
+      }
+    },
+    "honda-hr-v-2025": {
+      "2016": {
+        "failed": 3,
+        "ready": 2189
+      },
+      "2018": {
+        "failed": 7,
+        "ready": 3023
+      },
+      "2019": {
+        "failed": 4,
+        "ready": 1598
+      },
+      "2020": {
+        "failed": 1,
+        "ready": 2513
+      }
+    },
+    "honda-odyssey-2025": {
+      "2015": {
+        "failed": 6,
+        "ready": 1084
+      },
+      "2016": {
+        "failed": 14,
+        "ready": 3096
+      },
+      "2018": {
+        "failed": 8,
+        "ready": 2016
+      },
+      "2019": {
+        "failed": 8,
+        "ready": 1381
+      },
+      "2020": {
+        "failed": 12,
+        "ready": 1742
+      }
+    },
+    "honda-passport-2025": {
+      "2020": {
+        "failed": 2,
+        "ready": 776
+      }
+    },
+    "honda-pilot-2025": {
+      "2015": {
+        "failed": 10,
+        "ready": 1194
+      },
+      "2016": {
+        "failed": 27,
+        "ready": 3999
+      },
+      "2017": {
+        "failed": 10,
+        "ready": 1402
+      },
+      "2018": {
+        "failed": 10,
+        "ready": 3086
+      },
+      "2019": {
+        "failed": 2,
+        "ready": 1300
+      },
+      "2020": {
+        "failed": 2,
+        "ready": 2718
+      },
+      "2021": {
+        "failed": 2,
+        "ready": 941
+      }
+    },
+    "honda-ridgeline-2025": {
+      "2020": {
+        "failed": 0,
+        "ready": 505
+      }
+    },
+    "hyundai-elantra-2022": {
+      "2015": {
+        "failed": 16,
+        "ready": 771
+      },
+      "2016": {
+        "failed": 11,
+        "ready": 1503
+      },
+      "2017": {
+        "failed": 30,
+        "ready": 2075
+      },
+      "2018": {
+        "failed": 22,
+        "ready": 3789
+      },
+      "2019": {
+        "failed": 2,
+        "ready": 568
+      },
+      "2020": {
+        "failed": 13,
+        "ready": 4331
+      }
+    },
+    "hyundai-kona-2025": {
+      "2018": {
+        "failed": 10,
+        "ready": 888
+      },
+      "2020": {
+        "failed": 4,
+        "ready": 1599
+      }
+    },
+    "hyundai-palisade-2025": {
+      "2020": {
+        "failed": 12,
+        "ready": 1239
+      }
+    },
+    "hyundai-santa-fe-2025": {
+      "2019": {
+        "failed": 8,
+        "ready": 738
+      },
+      "2020": {
+        "failed": 7,
+        "ready": 2896
+      }
+    },
+    "hyundai-sonata-2021": {
+      "2015": {
+        "failed": 29,
+        "ready": 1373
+      },
+      "2016": {
+        "failed": 27,
+        "ready": 2014
+      },
+      "2017": {
+        "failed": 12,
+        "ready": 1011
+      },
+      "2018": {
+        "failed": 12,
+        "ready": 2328
+      },
+      "2019": {
+        "failed": 6,
+        "ready": 853
+      },
+      "2020": {
+        "failed": 16,
+        "ready": 1512
+      }
+    },
+    "hyundai-tucson-2022": {
+      "2016": {
+        "failed": 13,
+        "ready": 1439
+      },
+      "2017": {
+        "failed": 15,
+        "ready": 1293
+      },
+      "2018": {
+        "failed": 18,
+        "ready": 3072
+      },
+      "2019": {
+        "failed": 16,
+        "ready": 905
+      },
+      "2020": {
+        "failed": 32,
+        "ready": 3466
+      },
+      "2021": {
+        "failed": 1,
+        "ready": 736
+      }
+    },
+    "jeep-grand-cherokee-2025": {
+      "2015": {
+        "failed": 113,
+        "ready": 2974
+      },
+      "2016": {
+        "failed": 69,
+        "ready": 2210
+      },
+      "2017": {
+        "failed": 55,
+        "ready": 1814
+      },
+      "2018": {
+        "failed": 160,
+        "ready": 5367
+      },
+      "2019": {
+        "failed": 11,
+        "ready": 1758
+      },
+      "2020": {
+        "failed": 16,
+        "ready": 6559
+      },
+      "2021": {
+        "failed": 3,
+        "ready": 679
+      }
+    },
+    "jeep-wrangler-2025": {
+      "2015": {
+        "failed": 34,
+        "ready": 1392
+      },
+      "2016": {
+        "failed": 72,
+        "ready": 2832
+      },
+      "2017": {
+        "failed": 36,
+        "ready": 1363
+      },
+      "2018": {
+        "failed": 29,
+        "ready": 2923
+      },
+      "2019": {
+        "failed": 3,
+        "ready": 816
+      },
+      "2020": {
+        "failed": 12,
+        "ready": 3135
+      },
+      "2021": {
+        "failed": 3,
+        "ready": 689
+      }
+    },
+    "kia-forte-2021": {
+      "2016": {
+        "failed": 6,
+        "ready": 590
+      },
+      "2017": {
+        "failed": 4,
+        "ready": 461
+      },
+      "2018": {
+        "failed": 7,
+        "ready": 986
+      },
+      "2019": {
+        "failed": 3,
+        "ready": 637
+      },
+      "2020": {
+        "failed": 2,
+        "ready": 1649
+      }
+    },
+    "kia-seltos-2025": {
+      "2021": {
+        "failed": 1,
+        "ready": 706
+      }
+    },
+    "kia-sorento-2025": {
+      "2015": {
+        "failed": 15,
+        "ready": 699
+      },
+      "2016": {
+        "failed": 21,
+        "ready": 1285
+      },
+      "2017": {
+        "failed": 12,
+        "ready": 759
+      },
+      "2018": {
+        "failed": 4,
+        "ready": 1027
+      },
+      "2019": {
+        "failed": 9,
+        "ready": 1146
+      },
+      "2020": {
+        "failed": 9,
+        "ready": 1410
+      }
+    },
+    "kia-sportage-2022": {
+      "2016": {
+        "failed": 9,
+        "ready": 538
+      },
+      "2017": {
+        "failed": 4,
+        "ready": 773
+      },
+      "2018": {
+        "failed": 5,
+        "ready": 1157
+      },
+      "2019": {
+        "failed": 2,
+        "ready": 820
+      },
+      "2020": {
+        "failed": 5,
+        "ready": 2780
+      }
+    },
+    "kia-telluride-2025": {
+      "2020": {
+        "failed": 6,
+        "ready": 1215
+      },
+      "2021": {
+        "failed": 6,
+        "ready": 620
+      }
+    },
+    "mazda-cx-30-2022": {
+      "2020": {
+        "failed": 0,
+        "ready": 814
+      }
+    },
+    "mazda-cx-5-2021": {
+      "2015": {
+        "failed": 9,
+        "ready": 1130
+      },
+      "2016": {
+        "failed": 9,
+        "ready": 3579
+      },
+      "2017": {
+        "failed": 3,
+        "ready": 950
+      },
+      "2018": {
+        "failed": 14,
+        "ready": 3734
+      },
+      "2019": {
+        "failed": 5,
+        "ready": 1218
+      },
+      "2020": {
+        "failed": 4,
+        "ready": 3628
+      }
+    },
+    "mazda-mazda3-2021": {
+      "2015": {
+        "failed": 1,
+        "ready": 662
+      },
+      "2016": {
+        "failed": 5,
+        "ready": 1561
+      },
+      "2018": {
+        "failed": 8,
+        "ready": 1582
+      },
+      "2020": {
+        "failed": 2,
+        "ready": 580
+      }
+    },
+    "nissan-altima-2021": {
+      "2015": {
+        "failed": 57,
+        "ready": 2736
+      },
+      "2016": {
+        "failed": 79,
+        "ready": 2745
+      },
+      "2017": {
+        "failed": 36,
+        "ready": 1335
+      },
+      "2018": {
+        "failed": 22,
+        "ready": 2396
+      },
+      "2019": {
+        "failed": 46,
+        "ready": 875
+      },
+      "2020": {
+        "failed": 35,
+        "ready": 2835
+      }
+    },
+    "nissan-frontier-2025": {
+      "2016": {
+        "failed": 5,
+        "ready": 756
+      },
+      "2018": {
+        "failed": 5,
+        "ready": 539
+      }
+    },
+    "nissan-kicks-2025": {
+      "2020": {
+        "failed": 7,
+        "ready": 562
+      }
+    },
+    "nissan-murano-2025": {
+      "2015": {
+        "failed": 16,
+        "ready": 617
+      },
+      "2016": {
+        "failed": 20,
+        "ready": 925
+      },
+      "2018": {
+        "failed": 11,
+        "ready": 1394
+      },
+      "2020": {
+        "failed": 5,
+        "ready": 1295
+      }
+    },
+    "nissan-pathfinder-2025": {
+      "2015": {
+        "failed": 13,
+        "ready": 606
+      },
+      "2016": {
+        "failed": 15,
+        "ready": 846
+      },
+      "2017": {
+        "failed": 16,
+        "ready": 547
+      },
+      "2018": {
+        "failed": 9,
+        "ready": 1158
+      },
+      "2019": {
+        "failed": 5,
+        "ready": 553
+      },
+      "2020": {
+        "failed": 3,
+        "ready": 1294
+      }
+    },
+    "nissan-rogue-2021": {
+      "2015": {
+        "failed": 32,
+        "ready": 1971
+      },
+      "2016": {
+        "failed": 58,
+        "ready": 5883
+      },
+      "2017": {
+        "failed": 29,
+        "ready": 2273
+      },
+      "2018": {
+        "failed": 50,
+        "ready": 7442
+      },
+      "2019": {
+        "failed": 14,
+        "ready": 1633
+      },
+      "2020": {
+        "failed": 29,
+        "ready": 5363
+      }
+    },
+    "nissan-sentra-2021": {
+      "2015": {
+        "failed": 28,
+        "ready": 1225
+      },
+      "2016": {
+        "failed": 32,
+        "ready": 1814
+      },
+      "2017": {
+        "failed": 21,
+        "ready": 1277
+      },
+      "2018": {
+        "failed": 32,
+        "ready": 2464
+      },
+      "2019": {
+        "failed": 13,
+        "ready": 1800
+      },
+      "2020": {
+        "failed": 7,
+        "ready": 2076
+      }
+    },
+    "ram-1500-2025": {
+      "2015": {
+        "failed": 27,
+        "ready": 837
+      },
+      "2016": {
+        "failed": 54,
+        "ready": 2760
+      },
+      "2017": {
+        "failed": 29,
+        "ready": 1461
+      },
+      "2018": {
+        "failed": 23,
+        "ready": 2806
+      },
+      "2019": {
+        "failed": 26,
+        "ready": 2287
+      },
+      "2020": {
+        "failed": 20,
+        "ready": 3536
+      }
+    },
+    "subaru-ascent-2025": {
+      "2019": {
+        "failed": 2,
+        "ready": 695
+      },
+      "2020": {
+        "failed": 1,
+        "ready": 1340
+      }
+    },
+    "subaru-crosstrek-2021": {
+      "2016": {
+        "failed": 3,
+        "ready": 1746
+      },
+      "2018": {
+        "failed": 8,
+        "ready": 2891
+      },
+      "2019": {
+        "failed": 2,
+        "ready": 1658
+      },
+      "2020": {
+        "failed": 1,
+        "ready": 1845
+      },
+      "2021": {
+        "failed": 1,
+        "ready": 1082
+      }
+    },
+    "subaru-forester-2021": {
+      "2015": {
+        "failed": 9,
+        "ready": 2626
+      },
+      "2016": {
+        "failed": 4,
+        "ready": 2863
+      },
+      "2017": {
+        "failed": 5,
+        "ready": 2111
+      },
+      "2018": {
+        "failed": 4,
+        "ready": 4491
+      },
+      "2019": {
+        "failed": 3,
+        "ready": 1348
+      },
+      "2020": {
+        "failed": 11,
+        "ready": 5199
+      },
+      "2021": {
+        "failed": 0,
+        "ready": 704
+      }
+    },
+    "subaru-impreza-2025": {
+      "2015": {
+        "failed": 4,
+        "ready": 506
+      },
+      "2016": {
+        "failed": 5,
+        "ready": 1361
+      },
+      "2017": {
+        "failed": 2,
+        "ready": 540
+      },
+      "2018": {
+        "failed": 6,
+        "ready": 1635
+      },
+      "2019": {
+        "failed": 1,
+        "ready": 949
+      },
+      "2020": {
+        "failed": 3,
+        "ready": 1421
+      }
+    },
+    "subaru-outback-2021": {
+      "2015": {
+        "failed": 4,
+        "ready": 957
+      },
+      "2016": {
+        "failed": 2,
+        "ready": 1889
+      },
+      "2017": {
+        "failed": 3,
+        "ready": 1462
+      },
+      "2018": {
+        "failed": 2,
+        "ready": 2878
+      },
+      "2019": {
+        "failed": 1,
+        "ready": 1073
+      },
+      "2020": {
+        "failed": 6,
+        "ready": 2816
+      },
+      "2021": {
+        "failed": 1,
+        "ready": 550
+      }
+    },
+    "toyota-4runner-2025": {
+      "2016": {
+        "failed": 3,
+        "ready": 1079
+      },
+      "2018": {
+        "failed": 3,
+        "ready": 1091
+      },
+      "2020": {
+        "failed": 2,
+        "ready": 850
+      }
+    },
+    "toyota-camry-2022": {
+      "2015": {
+        "failed": 13,
+        "ready": 1715
+      },
+      "2016": {
+        "failed": 26,
+        "ready": 4587
+      },
+      "2017": {
+        "failed": 12,
+        "ready": 2902
+      },
+      "2018": {
+        "failed": 12,
+        "ready": 5873
+      },
+      "2019": {
+        "failed": 6,
+        "ready": 1481
+      },
+      "2020": {
+        "failed": 6,
+        "ready": 4189
+      }
+    },
+    "toyota-corolla-2022": {
+      "2015": {
+        "failed": 7,
+        "ready": 1579
+      },
+      "2016": {
+        "failed": 16,
+        "ready": 4521
+      },
+      "2017": {
+        "failed": 2,
+        "ready": 1349
+      },
+      "2018": {
+        "failed": 8,
+        "ready": 3285
+      },
+      "2019": {
+        "failed": 3,
+        "ready": 1178
+      },
+      "2020": {
+        "failed": 4,
+        "ready": 3650
+      },
+      "2021": {
+        "failed": 0,
+        "ready": 825
+      }
+    },
+    "toyota-highlander-2025": {
+      "2015": {
+        "failed": 5,
+        "ready": 1356
+      },
+      "2016": {
+        "failed": 2,
+        "ready": 3061
+      },
+      "2017": {
+        "failed": 2,
+        "ready": 1001
+      },
+      "2018": {
+        "failed": 5,
+        "ready": 4617
+      },
+      "2019": {
+        "failed": 2,
+        "ready": 2205
+      },
+      "2020": {
+        "failed": 3,
+        "ready": 2507
+      }
+    },
+    "toyota-prius-2025": {
+      "2016": {
+        "failed": 0,
+        "ready": 772
+      },
+      "2018": {
+        "failed": 0,
+        "ready": 668
+      }
+    },
+    "toyota-rav4-2021": {
+      "2015": {
+        "failed": 16,
+        "ready": 2281
+      },
+      "2016": {
+        "failed": 15,
+        "ready": 5509
+      },
+      "2017": {
+        "failed": 6,
+        "ready": 2283
+      },
+      "2018": {
+        "failed": 14,
+        "ready": 9462
+      },
+      "2019": {
+        "failed": 1,
+        "ready": 1769
+      },
+      "2020": {
+        "failed": 3,
+        "ready": 7142
+      },
+      "2021": {
+        "failed": 0,
+        "ready": 1476
+      }
+    },
+    "toyota-sienna-2025": {
+      "2015": {
+        "failed": 5,
+        "ready": 1729
+      },
+      "2016": {
+        "failed": 6,
+        "ready": 1812
+      },
+      "2017": {
+        "failed": 8,
+        "ready": 1439
+      },
+      "2018": {
+        "failed": 6,
+        "ready": 1513
+      },
+      "2019": {
+        "failed": 0,
+        "ready": 458
+      },
+      "2020": {
+        "failed": 2,
+        "ready": 1221
+      }
+    },
+    "toyota-tacoma-2025": {
+      "2015": {
+        "failed": 0,
+        "ready": 569
+      },
+      "2016": {
+        "failed": 1,
+        "ready": 1287
+      },
+      "2017": {
+        "failed": 2,
+        "ready": 914
+      },
+      "2018": {
+        "failed": 3,
+        "ready": 1715
+      },
+      "2019": {
+        "failed": 2,
+        "ready": 601
+      },
+      "2020": {
+        "failed": 1,
+        "ready": 1782
+      }
+    },
+    "toyota-tundra-2025": {
+      "2016": {
+        "failed": 2,
+        "ready": 777
+      },
+      "2018": {
+        "failed": 3,
+        "ready": 833
+      },
+      "2020": {
+        "failed": 0,
+        "ready": 749
+      }
+    },
+    "volkswagen-atlas-2025": {
+      "2018": {
+        "failed": 17,
+        "ready": 1415
+      },
+      "2019": {
+        "failed": 9,
+        "ready": 824
+      }
+    },
+    "volkswagen-jetta-2021": {
+      "2015": {
+        "failed": 22,
+        "ready": 618
+      },
+      "2016": {
+        "failed": 37,
+        "ready": 1683
+      },
+      "2017": {
+        "failed": 19,
+        "ready": 1011
+      },
+      "2018": {
+        "failed": 21,
+        "ready": 672
+      },
+      "2019": {
+        "failed": 69,
+        "ready": 2025
+      },
+      "2020": {
+        "failed": 28,
+        "ready": 1366
+      }
+    },
+    "volkswagen-passat-2020": {
+      "2016": {
+        "failed": 9,
+        "ready": 859
+      },
+      "2018": {
+        "failed": 14,
+        "ready": 843
+      },
+      "2020": {
+        "failed": 1,
+        "ready": 521
+      }
+    },
+    "volkswagen-tiguan-2021": {
+      "2016": {
+        "failed": 12,
+        "ready": 531
+      },
+      "2017": {
+        "failed": 10,
+        "ready": 539
+      },
+      "2018": {
+        "failed": 16,
+        "ready": 2126
+      },
+      "2019": {
+        "failed": 8,
+        "ready": 843
+      },
+      "2020": {
+        "failed": 15,
+        "ready": 2349
+      }
+    },
+    "volvo-xc60-2025": {
+      "2018": {
+        "failed": 12,
+        "ready": 830
+      },
+      "2020": {
+        "failed": 2,
+        "ready": 948
+      }
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "scope": "2025 NJ first noncommercial tests, engine/emissions only. Filtered to exact catalog names and years, fields reduced. Excluded from AAS.",
+  "sha256": "d4bbbe180b0c66b0e0ca156a2decd5af7654b04f2b82037400453bac59216b2a",
+  "source": "When Cars Fail, Numbers Publishing, method-verdicts.csv v1.2",
+  "url": "https://whencarsfail.com/data/"
+}

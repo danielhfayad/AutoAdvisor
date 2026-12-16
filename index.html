@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AutoAdvisor | Research, Compare, and Choose Smarter</title>
-  <meta name="description" content="AutoAdvisor helps users search, compare, and shortlist practical cars using estimated pricing, mileage life, reliability, and the AutoAdvisor Score." />
+  <meta name="description" content="Explore 100+ car models by year, compare fuel economy and estimated costs, and see the editorial AutoAdvisor Score." />
   <link id="tabIcon" rel="icon" type="image/svg+xml" sizes="any" href="images/living-a.svg" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=AA-112-editorial" />
 </head>
 <body>
   <header class="header">
@@ -39,7 +39,7 @@
         <div class="container intro">
           <div>
             <h1>Find your <em>next car.</em></h1>
-            <p>Compare prices, fuel economy and reliability across <span id="inventoryCount">36</span> models.</p>
+            <p>Compare editorial ratings, prices and fuel economy across <span id="inventoryCount">100+</span> models.</p>
             <form id="lookup" role="search">
               <input id="searchInput" role="combobox" autocomplete="off" aria-autocomplete="list" aria-expanded="false" aria-controls="suggestions" aria-label="Search by make, model, body or year" type="search" placeholder="Try 2021 Honda Civic or SUV" />
               <button class="btn primary" type="submit">Search</button>
@@ -54,7 +54,7 @@
             </button>
             <div>
               <h2>AutoAdvisor Score</h2>
-              <p id="dialCaption" aria-live="polite">Search for one model to see its demo rating.</p>
+              <p id="dialCaption" aria-live="polite">Search for one model to see its score.</p>
               <button id="scoreGuide" type="button">How AAS works →</button>
             </div>
           </aside>
@@ -112,7 +112,7 @@
           <button class="chip-btn" data-filter="favorites" type="button">Favorites</button>
         </div>
 
-        <p class="notice">Demo estimates only. Budget filters use the low end of each range. Photos may show a different year.</p>
+        <p class="notice">Demo estimates only. Budget filters use the low end of each range. Images may show a different year.</p>
         <div class="grid" id="cards"></div>
 
         <div class="empty-state" id="emptyState" hidden>
@@ -192,7 +192,7 @@
         </article>
         <article class="card about-card">
           <h3>Before you buy</h3>
-          <p>Prices and ownership notes are estimates for research and demo purposes. Model years and specifications are simulated from one sample record per model. Some years may be unavailable. Users should verify current market prices, history reports, inspections, and official specs before purchase.</p>
+          <p>Prices and ownership notes are estimates for research and demo purposes. Engine and fuel records cover selected years and configurations. Demo grades and prices are simulated. Users should verify current market prices, history reports, inspections, and official specs before purchase.</p>
         </article>
       </div>
     </section>
@@ -284,7 +284,7 @@
         <button class="btn icon-btn" id="carModalClose" type="button" aria-label="Close car details">×</button>
       </div>
       <div class="modalBody detail-layout">
-        <div class="modal-image-block"><img class="modal-img" id="carModalImg" src="" alt="" /><p class="image-year-note modal-note">Image shown: 2026 model</p></div>
+        <div class="modal-image-block"><img class="modal-img" id="carModalImg" src="" alt="" /><p class="image-year-note modal-note"></p></div>
         <div class="detail-content">
           <div id="carModalScore"></div>
           <div class="fact-grid" id="carModalFacts"></div>
@@ -308,9 +308,10 @@
 
   <div class="aas-popover" id="aasPopover" hidden></div>
 
-  <script src="scoring.js"></script>
-  <script src="search.js"></script>
-  <script src="features.js"></script>
-  <script src="app.js"></script>
+  <script src="scoring.js?v=AA-112-editorial"></script>
+  <script src="search.js?v=AA-125"></script>
+  <script src="features.js?v=AA-112-editorial"></script>
+  <script src="ownership.js?v=AA-106"></script>
+  <script src="app.js?v=AA-125"></script>
 </body>
 </html>

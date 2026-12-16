@@ -20,7 +20,7 @@ function renderLibrary() {
     const title = escapeHtml([car.year, car.make, car.model].join(" "));
     return `<article class="library-row">
       <button type="button" data-open="${car.id}"><img alt="" src="${escapeHtml(car.imageUrl)}">
-        <span><b>${title}</b><small>${priceRange(car)} · AAS ${aasScore(car)} ${letterGrade(car.aas)}</small></span>
+        <span><b>${title}</b><small>${priceRange(car)} · ${car.estimate?.label || ""} AAS ${aasScore(car)} ${car.estimate?.grade ?? letterGrade(car.aas)}</small></span>
       </button>
       ${saved ? `<button class="btn" data-remove="${car.modelId}" aria-label="Remove ${title}">Remove</button>` : ""}
     </article>`;
@@ -124,33 +124,26 @@ function bindSuggestions() {
   };
 }
 
-// Illustrative configurations for the simulated catalog, not trim-specific specifications.
 function quickFacts(car) {
-  const id = car.modelId;
-  const truck = car.body === "Truck";
-  const drive = truck ? "4WD" : id.startsWith("subaru-") || id === "acura-rdx" ? "AWD" :
-    ["ford-mustang","lexus-is"].includes(id) ? "RWD" : "FWD";
-  const engine = id === "chevrolet-silverado" ? "V8" :
-    ["ford-f-150","lexus-es","lexus-rx","lexus-is"].includes(id) ? "V6" : "4-cylinder";
-  return `<h3>Example configuration</h3><p>Illustrative only. Equipment varies by year and trim.</p>
-    <div class="fact-grid">${factItem("Drivetrain",drive)}${factItem("Seats",id === "ford-mustang" ? 4 : 5)}
-    ${factItem("Engine",engine)}${factItem("Fuel","Gasoline")}</div>`;
+  return `<h3>Example configuration</h3><p>${escapeHtml(car.engines[0][1])} · ${escapeHtml(car.engines[0][0])} · ${escapeHtml(car.engines[0][2])}</p>`;
 }
 function comparisonSummary(a,b) {
   const metrics = [
-    ["AAS",a.aas,b.aas,false],
+    ["AAS",a.estimate?.aas ?? a.aas,b.estimate?.aas ?? b.aas,false],
     ["Starting price",a.priceEstimateMin,b.priceEstimateMin,true],
     ["Avg MPG",avgMpg(a),avgMpg(b),false],
-    ["Reliability",a.reliabilityScore,b.reliabilityScore,false]
+    ...(a.evidence ? [] : [["Reliability",a.reliabilityScore,b.reliabilityScore,false]])
   ];
   const title = c => escapeHtml(c.year+" "+c.make+" "+c.model);
   return `<table><thead><tr><th>Estimates</th><th>${title(a)}</th><th>${title(b)}</th></tr></thead>
     <tbody>${metrics.map(([name,x,y,lower]) => {
-      const cell = (v,other) => {
+      const cell = (v,other,car) => {
+        if (v == null) return `<td>${name === "AAS" ? "Pending" : "Unavailable"}</td>`;
+        if (name === "AAS" && a.estimate) return `<td>${v.toFixed(1)} · ${car.estimate.grade}<small>${car.estimate.group}</small></td>`;
         const win = lower ? v < other : v > other;
         return `<td class="${win ? "lead" : ""}">${lower ? money.format(v) : v}
           <small>${win ? lower ? "Lower" : "Higher" : v === other ? "Tie" : ""}</small></td>`;
       };
-      return `<tr><th>${name}</th>${cell(x,y)}${cell(y,x)}</tr>`;
+      return `<tr><th>${name}</th>${cell(x,y,a)}${cell(y,x,b)}</tr>`;
     }).join("")}</tbody></table>`;
 }

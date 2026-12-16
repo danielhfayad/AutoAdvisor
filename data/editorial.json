@@ -1,0 +1,1052 @@
+{
+  "toyota-camry": {
+    "group": "Midsize sedan",
+    "reliability": 9.4,
+    "longevity": 9.4,
+    "upkeep": 9.1,
+    "driving": 8.1,
+    "comfort": 8.9,
+    "value": 9.3,
+    "summary": "A strong long-term commuter with a comfortable ride. Steering feel takes a back seat to everyday ease."
+  },
+  "toyota-corolla": {
+    "group": "Compact car",
+    "reliability": 9.4,
+    "longevity": 9.3,
+    "upkeep": 9.5,
+    "driving": 6.9,
+    "comfort": 7.6,
+    "value": 9.2,
+    "summary": "Low expected upkeep and easy parking stand out. Passing power is a weaker point."
+  },
+  "toyota-rav4": {
+    "group": "Compact SUV",
+    "reliability": 9.0,
+    "longevity": 9.2,
+    "upkeep": 8.7,
+    "driving": 7.7,
+    "comfort": 8.2,
+    "value": 8.9,
+    "summary": "A practical cargo area and strong durability outlook make this a good all-rounder. Cabin refinement is average."
+  },
+  "honda-civic": {
+    "group": "Compact car",
+    "reliability": 8.8,
+    "longevity": 9.1,
+    "upkeep": 9.0,
+    "driving": 8.6,
+    "comfort": 8.2,
+    "value": 9.1,
+    "summary": "Nimble handling and manageable running costs make a strong daily driver. Road noise is a trade-off."
+  },
+  "honda-accord": {
+    "group": "Midsize sedan",
+    "reliability": 8.5,
+    "longevity": 8.9,
+    "upkeep": 8.5,
+    "driving": 8.7,
+    "comfort": 9.0,
+    "value": 8.9,
+    "summary": "Generous rear space and responsive steering suit family trips. Engine choice matters for upkeep."
+  },
+  "honda-cr-v": {
+    "group": "Compact SUV",
+    "reliability": 8.5,
+    "longevity": 8.9,
+    "upkeep": 8.5,
+    "driving": 8.1,
+    "comfort": 8.8,
+    "value": 8.9,
+    "summary": "Easy loading and a roomy rear seat make family use a strength. We give it less credit for sporty handling."
+  },
+  "mazda-mazda3": {
+    "group": "Compact car",
+    "reliability": 8.6,
+    "longevity": 8.7,
+    "upkeep": 8.3,
+    "driving": 9.1,
+    "comfort": 8.5,
+    "value": 8.4,
+    "summary": "Sharp steering and a polished interior stand out. Rear passenger room is tight."
+  },
+  "mazda-cx-5": {
+    "group": "Compact SUV",
+    "reliability": 8.7,
+    "longevity": 8.7,
+    "upkeep": 8.3,
+    "driving": 9.0,
+    "comfort": 8.6,
+    "value": 8.6,
+    "summary": "We like its cornering balance and cabin quality. Cargo space is a compromise."
+  },
+  "mazda-cx-30": {
+    "group": "Small SUV",
+    "reliability": 8.5,
+    "longevity": 8.6,
+    "upkeep": 8.3,
+    "driving": 8.9,
+    "comfort": 8.2,
+    "value": 8.3,
+    "summary": "A well-finished cabin and precise handling suit solo commuters. Rear visibility limits practicality."
+  },
+  "hyundai-elantra": {
+    "group": "Compact car",
+    "reliability": 7.5,
+    "longevity": 7.6,
+    "upkeep": 8.4,
+    "driving": 7.7,
+    "comfort": 8.3,
+    "value": 8.9,
+    "summary": "Strong equipment value and affordable servicing help. Our long-term durability outlook is more cautious."
+  },
+  "hyundai-sonata": {
+    "group": "Midsize sedan",
+    "reliability": 7.3,
+    "longevity": 7.5,
+    "upkeep": 8.0,
+    "driving": 7.8,
+    "comfort": 8.7,
+    "value": 8.7,
+    "summary": "Comfort and equipment are compelling for the money. Long-term upkeep deserves a closer look."
+  },
+  "hyundai-tucson": {
+    "group": "Compact SUV",
+    "reliability": 7.5,
+    "longevity": 7.7,
+    "upkeep": 7.9,
+    "driving": 7.5,
+    "comfort": 8.6,
+    "value": 8.5,
+    "summary": "A useful family cabin carries the score. Acceleration is less of a selling point."
+  },
+  "kia-forte": {
+    "group": "Compact car",
+    "reliability": 7.5,
+    "longevity": 7.6,
+    "upkeep": 8.5,
+    "driving": 7.3,
+    "comfort": 7.7,
+    "value": 8.7,
+    "summary": "Straightforward commuting and low service costs appeal. Ride refinement trails the best small cars."
+  },
+  "kia-k5": {
+    "group": "Midsize sedan",
+    "reliability": 7.7,
+    "longevity": 7.8,
+    "upkeep": 7.9,
+    "driving": 8.4,
+    "comfort": 8.6,
+    "value": 8.5,
+    "summary": "Responsive road manners and a comfortable front cabin earn credit. We are more cautious about long-term running costs."
+  },
+  "kia-sportage": {
+    "group": "Compact SUV",
+    "reliability": 7.6,
+    "longevity": 7.7,
+    "upkeep": 8.0,
+    "driving": 7.6,
+    "comfort": 8.4,
+    "value": 8.6,
+    "summary": "Practical storage and equipment value help families. Handling is more relaxed than athletic."
+  },
+  "nissan-sentra": {
+    "group": "Compact car",
+    "reliability": 6.9,
+    "longevity": 7.1,
+    "upkeep": 7.9,
+    "driving": 7.1,
+    "comfort": 8.1,
+    "value": 8.3,
+    "summary": "Comfortable seats and accessible pricing help. We put extra weight on transmission service history here."
+  },
+  "nissan-altima": {
+    "group": "Midsize sedan",
+    "reliability": 7.0,
+    "longevity": 7.2,
+    "upkeep": 7.6,
+    "driving": 7.6,
+    "comfort": 8.3,
+    "value": 8.1,
+    "summary": "A comfortable highway cruiser with a more cautious transmission durability outlook."
+  },
+  "nissan-rogue": {
+    "group": "Compact SUV",
+    "reliability": 6.8,
+    "longevity": 7.2,
+    "upkeep": 7.5,
+    "driving": 7.5,
+    "comfort": 8.5,
+    "value": 8.0,
+    "summary": "Good seating comfort and clever storage help. Powertrain upkeep is our main reservation."
+  },
+  "subaru-crosstrek": {
+    "group": "Small SUV",
+    "reliability": 8.2,
+    "longevity": 8.5,
+    "upkeep": 7.7,
+    "driving": 7.9,
+    "comfort": 8.0,
+    "value": 8.7,
+    "summary": "Ground clearance and all-weather versatility earn credit. Passing power depends heavily on the engine."
+  },
+  "subaru-forester": {
+    "group": "Compact SUV",
+    "reliability": 8.2,
+    "longevity": 8.6,
+    "upkeep": 7.7,
+    "driving": 7.6,
+    "comfort": 8.5,
+    "value": 8.6,
+    "summary": "Excellent visibility and a square cargo area suit outdoor use. We would budget for drivetrain upkeep."
+  },
+  "subaru-outback": {
+    "group": "Midsize SUV",
+    "reliability": 8.2,
+    "longevity": 8.6,
+    "upkeep": 7.6,
+    "driving": 8.1,
+    "comfort": 8.8,
+    "value": 8.7,
+    "summary": "A comfortable ride and long load floor suit road trips. Service costs temper our enthusiasm."
+  },
+  "ford-f-150": {
+    "group": "Full-size pickup",
+    "reliability": 7.7,
+    "longevity": 8.4,
+    "upkeep": 7.3,
+    "driving": 8.9,
+    "comfort": 8.5,
+    "value": 8.4,
+    "summary": "Versatility for towing and daily use stands out. The wide range of powertrains makes service history important."
+  },
+  "ford-escape": {
+    "group": "Compact SUV",
+    "reliability": 6.9,
+    "longevity": 7.2,
+    "upkeep": 7.4,
+    "driving": 8.2,
+    "comfort": 7.9,
+    "value": 7.7,
+    "summary": "Easy maneuvering is a plus in town. We are more conservative about long-term powertrain costs."
+  },
+  "ford-mustang": {
+    "group": "Sports car",
+    "reliability": 7.9,
+    "longevity": 8.2,
+    "upkeep": 7.5,
+    "driving": 9.3,
+    "comfort": 7.8,
+    "value": 9.0,
+    "summary": "Strong straight-line performance for the money. Limited back-seat space reduces everyday flexibility."
+  },
+  "chevrolet-silverado": {
+    "group": "Full-size pickup",
+    "reliability": 7.6,
+    "longevity": 8.4,
+    "upkeep": 7.4,
+    "driving": 8.5,
+    "comfort": 8.0,
+    "value": 8.2,
+    "summary": "Work capability and long-term utility carry the score. We would allow extra room for drivetrain repairs."
+  },
+  "chevrolet-malibu": {
+    "group": "Midsize sedan",
+    "reliability": 7.2,
+    "longevity": 7.5,
+    "upkeep": 7.9,
+    "driving": 7.4,
+    "comfort": 8.0,
+    "value": 8.1,
+    "summary": "An easy ride and manageable service budget appeal. Steering response is less engaging."
+  },
+  "chevrolet-equinox": {
+    "group": "Compact SUV",
+    "reliability": 7.1,
+    "longevity": 7.4,
+    "upkeep": 7.7,
+    "driving": 7.3,
+    "comfort": 8.0,
+    "value": 8.0,
+    "summary": "A convenient size and comfortable ride suit daily errands. Our durability estimate is modest."
+  },
+  "volkswagen-jetta": {
+    "group": "Compact car",
+    "reliability": 7.6,
+    "longevity": 7.9,
+    "upkeep": 7.2,
+    "driving": 8.2,
+    "comfort": 8.2,
+    "value": 8.4,
+    "summary": "Relaxed highway manners and useful trunk space help. Scheduled service can cost more than simpler rivals."
+  },
+  "volkswagen-passat": {
+    "group": "Midsize sedan",
+    "reliability": 7.4,
+    "longevity": 7.9,
+    "upkeep": 7.0,
+    "driving": 7.9,
+    "comfort": 8.6,
+    "value": 8.2,
+    "summary": "Rear legroom and highway stability are strengths. We expect a higher upkeep burden."
+  },
+  "volkswagen-tiguan": {
+    "group": "Compact SUV",
+    "reliability": 7.2,
+    "longevity": 7.6,
+    "upkeep": 6.8,
+    "driving": 8.2,
+    "comfort": 8.5,
+    "value": 8.0,
+    "summary": "Flexible passenger space and composed handling appeal. Long-term service costs reduce the score."
+  },
+  "lexus-es": {
+    "group": "Luxury sedan",
+    "reliability": 9.2,
+    "longevity": 9.4,
+    "upkeep": 8.4,
+    "driving": 7.6,
+    "comfort": 9.4,
+    "value": 9.1,
+    "summary": "Quiet cruising and a strong longevity outlook suit long ownership. Handling favors comfort."
+  },
+  "lexus-is": {
+    "group": "Luxury sedan",
+    "reliability": 8.9,
+    "longevity": 9.1,
+    "upkeep": 7.9,
+    "driving": 8.7,
+    "comfort": 8.1,
+    "value": 8.2,
+    "summary": "A durable sport-sedan pick with precise steering. Rear-seat space is a trade-off."
+  },
+  "lexus-rx": {
+    "group": "Luxury SUV",
+    "reliability": 8.9,
+    "longevity": 9.2,
+    "upkeep": 7.9,
+    "driving": 7.8,
+    "comfort": 9.3,
+    "value": 8.7,
+    "summary": "Ride quality and an encouraging durability outlook stand out. Performance leans toward relaxed cruising."
+  },
+  "acura-integra": {
+    "group": "Compact car",
+    "reliability": 8.3,
+    "longevity": 8.4,
+    "upkeep": 7.7,
+    "driving": 8.8,
+    "comfort": 8.3,
+    "value": 8.1,
+    "summary": "A useful hatch and lively chassis add versatility. Premium pricing reduces the value advantage."
+  },
+  "acura-tlx": {
+    "group": "Luxury sedan",
+    "reliability": 8.0,
+    "longevity": 8.4,
+    "upkeep": 7.2,
+    "driving": 8.8,
+    "comfort": 8.5,
+    "value": 8.3,
+    "summary": "Confident handling and supportive seating help. Rear room is modest for its footprint."
+  },
+  "acura-rdx": {
+    "group": "Luxury SUV",
+    "reliability": 8.1,
+    "longevity": 8.5,
+    "upkeep": 7.3,
+    "driving": 8.7,
+    "comfort": 8.6,
+    "value": 8.6,
+    "summary": "Responsive handling and usable cargo space work well together. Luxury service costs hold it back."
+  },
+  "toyota-highlander": {
+    "group": "Midsize SUV",
+    "reliability": 8.9,
+    "longevity": 9.2,
+    "upkeep": 8.4,
+    "driving": 7.8,
+    "comfort": 8.7,
+    "value": 8.7,
+    "summary": "A strong long-term family choice with a comfortable ride. The back row suits shorter trips."
+  },
+  "toyota-tundra": {
+    "group": "Full-size pickup",
+    "reliability": 8.0,
+    "longevity": 8.6,
+    "upkeep": 7.3,
+    "driving": 8.7,
+    "comfort": 8.5,
+    "value": 8.1,
+    "summary": "Towing response and cabin comfort help. Large-truck running costs need a generous budget."
+  },
+  "toyota-sienna": {
+    "group": "Minivan",
+    "reliability": 9.0,
+    "longevity": 9.2,
+    "upkeep": 8.4,
+    "driving": 7.5,
+    "comfort": 8.8,
+    "value": 8.9,
+    "summary": "Sliding doors and family-friendly seating make daily life easier. Driving excitement is secondary."
+  },
+  "toyota-gr-supra": {
+    "group": "Sports car",
+    "reliability": 8.0,
+    "longevity": 8.2,
+    "upkeep": 6.5,
+    "driving": 9.6,
+    "comfort": 7.9,
+    "value": 8.3,
+    "summary": "Agile handling and strong acceleration come with a higher specialist service budget."
+  },
+  "honda-hr-v": {
+    "group": "Small SUV",
+    "reliability": 8.5,
+    "longevity": 8.7,
+    "upkeep": 8.6,
+    "driving": 7.1,
+    "comfort": 7.8,
+    "value": 8.4,
+    "summary": "A useful small footprint and approachable upkeep suit city driving. Acceleration is modest."
+  },
+  "honda-ridgeline": {
+    "group": "Light pickup",
+    "reliability": 8.4,
+    "longevity": 8.8,
+    "upkeep": 7.9,
+    "driving": 8.3,
+    "comfort": 9.0,
+    "value": 8.4,
+    "summary": "Car-like ride comfort and clever bed storage suit everyday use. Heavy towing is less of a strength."
+  },
+  "ford-ranger": {
+    "group": "Light pickup",
+    "reliability": 7.8,
+    "longevity": 8.2,
+    "upkeep": 7.5,
+    "driving": 8.5,
+    "comfort": 7.6,
+    "value": 8.2,
+    "summary": "Useful towing capability in a manageable footprint. Ride comfort is more truck-like."
+  },
+  "ford-explorer": {
+    "group": "Midsize SUV",
+    "reliability": 7.0,
+    "longevity": 7.6,
+    "upkeep": 6.9,
+    "driving": 8.6,
+    "comfort": 8.5,
+    "value": 7.8,
+    "summary": "Passing power and family space appeal. We would leave room in the budget for unexpected repairs."
+  },
+  "chevrolet-corvette": {
+    "group": "Sports car",
+    "reliability": 8.0,
+    "longevity": 8.3,
+    "upkeep": 6.3,
+    "driving": 9.8,
+    "comfort": 8.0,
+    "value": 9.4,
+    "summary": "Exceptional performance for the price. Tires and specialized maintenance can be costly."
+  },
+  "chevrolet-tahoe": {
+    "group": "Large SUV",
+    "reliability": 7.6,
+    "longevity": 8.5,
+    "upkeep": 6.8,
+    "driving": 8.3,
+    "comfort": 8.7,
+    "value": 7.9,
+    "summary": "Passenger capacity and towing flexibility help large families. Size makes city use demanding."
+  },
+  "chevrolet-colorado": {
+    "group": "Light pickup",
+    "reliability": 7.4,
+    "longevity": 7.9,
+    "upkeep": 7.4,
+    "driving": 8.4,
+    "comfort": 7.7,
+    "value": 8.1,
+    "summary": "A versatile bed and capable road manners help. We rate long-term ownership costs more cautiously."
+  },
+  "nissan-z": {
+    "group": "Sports car",
+    "reliability": 7.8,
+    "longevity": 8.1,
+    "upkeep": 7.0,
+    "driving": 9.1,
+    "comfort": 7.7,
+    "value": 8.0,
+    "summary": "Strong acceleration and a compact two-seat layout appeal. Everyday storage is limited."
+  },
+  "nissan-pathfinder": {
+    "group": "Midsize SUV",
+    "reliability": 7.4,
+    "longevity": 7.9,
+    "upkeep": 7.5,
+    "driving": 8.0,
+    "comfort": 8.4,
+    "value": 8.2,
+    "summary": "A comfortable family cabin with useful pulling power. Transmission choice matters for long ownership."
+  },
+  "subaru-wrx": {
+    "group": "Sports car",
+    "reliability": 7.2,
+    "longevity": 7.6,
+    "upkeep": 6.7,
+    "driving": 9.3,
+    "comfort": 7.4,
+    "value": 8.5,
+    "summary": "Traction and handling make a strong case for enthusiasts. Hard use can make upkeep expensive."
+  },
+  "subaru-impreza": {
+    "group": "Compact car",
+    "reliability": 8.1,
+    "longevity": 8.4,
+    "upkeep": 7.7,
+    "driving": 7.9,
+    "comfort": 7.7,
+    "value": 8.4,
+    "summary": "All-weather versatility earns points. Straight-line performance is modest."
+  },
+  "mazda-cx-50": {
+    "group": "Compact SUV",
+    "reliability": 8.3,
+    "longevity": 8.5,
+    "upkeep": 8.0,
+    "driving": 8.8,
+    "comfort": 8.5,
+    "value": 8.4,
+    "summary": "Responsive steering and a broad cargo floor suit active households. The ride is on the firm side."
+  },
+  "kia-telluride": {
+    "group": "Midsize SUV",
+    "reliability": 7.8,
+    "longevity": 8.0,
+    "upkeep": 7.6,
+    "driving": 8.0,
+    "comfort": 9.2,
+    "value": 9.0,
+    "summary": "Passenger space and cabin finish offer strong family value. Long-term costs are less certain."
+  },
+  "hyundai-santa-fe": {
+    "group": "Midsize SUV",
+    "reliability": 7.4,
+    "longevity": 7.6,
+    "upkeep": 7.6,
+    "driving": 7.8,
+    "comfort": 8.7,
+    "value": 8.5,
+    "summary": "Passenger comfort and equipment help its case. Powertrain complexity varies by year."
+  },
+  "jeep-grand-cherokee": {
+    "group": "Midsize SUV",
+    "reliability": 6.5,
+    "longevity": 7.3,
+    "upkeep": 6.2,
+    "driving": 8.7,
+    "comfort": 8.9,
+    "value": 7.6,
+    "summary": "Trail ability and comfort score well. More complex drivetrains can stretch a repair budget."
+  },
+  "bmw-x5": {
+    "group": "Luxury SUV",
+    "reliability": 7.6,
+    "longevity": 8.1,
+    "upkeep": 5.6,
+    "driving": 9.4,
+    "comfort": 9.4,
+    "value": 8.0,
+    "summary": "Strong road performance blends with excellent cabin comfort. Specialist labor is a major trade-off."
+  },
+  "mercedes-benz-c-300": {
+    "group": "Luxury sedan",
+    "reliability": 7.3,
+    "longevity": 7.8,
+    "upkeep": 5.7,
+    "driving": 8.6,
+    "comfort": 9.1,
+    "value": 7.7,
+    "summary": "A refined cabin and smooth highway feel appeal. Premium parts raise our cost estimate."
+  },
+  "mercedes-benz-glc-300": {
+    "group": "Luxury SUV",
+    "reliability": 7.4,
+    "longevity": 7.8,
+    "upkeep": 5.8,
+    "driving": 8.4,
+    "comfort": 9.1,
+    "value": 7.8,
+    "summary": "Comfort and manageable dimensions suit city use. We expect higher maintenance costs."
+  },
+  "audi-a3": {
+    "group": "Luxury sedan",
+    "reliability": 7.5,
+    "longevity": 7.9,
+    "upkeep": 6.5,
+    "driving": 8.5,
+    "comfort": 8.2,
+    "value": 8.0,
+    "summary": "Compact dimensions and responsive steering make parking and commuting easy. Rear legroom is tight."
+  },
+  "audi-q5": {
+    "group": "Luxury SUV",
+    "reliability": 7.4,
+    "longevity": 7.9,
+    "upkeep": 6.0,
+    "driving": 8.6,
+    "comfort": 8.9,
+    "value": 7.9,
+    "summary": "A composed ride and quiet cabin help on long drives. We would budget for specialist service."
+  },
+  "porsche-911": {
+    "group": "Sports car",
+    "reliability": 8.4,
+    "longevity": 8.8,
+    "upkeep": 5.1,
+    "driving": 9.9,
+    "comfort": 8.5,
+    "value": 7.7,
+    "summary": "Exceptional handling and everyday usability for a sports car. Maintenance requires a substantial budget."
+  },
+  "volvo-xc60": {
+    "group": "Luxury SUV",
+    "reliability": 7.3,
+    "longevity": 7.9,
+    "upkeep": 6.1,
+    "driving": 8.1,
+    "comfort": 9.4,
+    "value": 8.0,
+    "summary": "Seat comfort and cabin design stand out. Complex equipment raises our repair-cost estimate."
+  },
+  "gmc-sierra-1500": {
+    "group": "Full-size pickup",
+    "reliability": 7.6,
+    "longevity": 8.4,
+    "upkeep": 7.3,
+    "driving": 8.5,
+    "comfort": 8.4,
+    "value": 8.0,
+    "summary": "Useful towing performance and cabin comfort come with a higher parts and service budget."
+  },
+  "ram-1500": {
+    "group": "Full-size pickup",
+    "reliability": 7.1,
+    "longevity": 7.9,
+    "upkeep": 6.9,
+    "driving": 8.6,
+    "comfort": 9.2,
+    "value": 8.2,
+    "summary": "Ride comfort is a standout among pickups. Optional equipment can add long-term complexity."
+  },
+  "lexus-nx": {
+    "group": "Luxury SUV",
+    "reliability": 8.8,
+    "longevity": 9.0,
+    "upkeep": 7.8,
+    "driving": 8.1,
+    "comfort": 8.8,
+    "value": 8.5,
+    "summary": "A reassuring long-term outlook and easy city manners appeal. Cargo capacity is modest."
+  },
+  "toyota-tacoma": {
+    "group": "Light pickup",
+    "reliability": 8.8,
+    "longevity": 9.3,
+    "upkeep": 8.3,
+    "driving": 8.0,
+    "comfort": 7.4,
+    "value": 8.7,
+    "summary": "Durability and trail utility carry the score. Ride comfort is less polished than road-focused pickups."
+  },
+  "toyota-4runner": {
+    "group": "Off-road SUV",
+    "reliability": 9.1,
+    "longevity": 9.5,
+    "upkeep": 8.1,
+    "driving": 7.8,
+    "comfort": 7.5,
+    "value": 8.5,
+    "summary": "Rugged utility and longevity are the draw. The truck-like ride is a compromise on pavement."
+  },
+  "toyota-prius": {
+    "group": "Compact car",
+    "reliability": 9.0,
+    "longevity": 9.1,
+    "upkeep": 8.8,
+    "driving": 7.5,
+    "comfort": 8.0,
+    "value": 9.1,
+    "summary": "Fuel savings and a useful hatch support long-term value. Cabin refinement is a secondary priority."
+  },
+  "toyota-gr86": {
+    "group": "Sports car",
+    "reliability": 8.0,
+    "longevity": 8.2,
+    "upkeep": 7.8,
+    "driving": 9.4,
+    "comfort": 7.0,
+    "value": 9.2,
+    "summary": "Light, balanced handling makes a strong case for the price. Space and ride comfort are limited."
+  },
+  "honda-pilot": {
+    "group": "Midsize SUV",
+    "reliability": 8.2,
+    "longevity": 8.7,
+    "upkeep": 7.7,
+    "driving": 8.3,
+    "comfort": 8.7,
+    "value": 8.5,
+    "summary": "Passenger space and smooth power delivery suit family travel. We would plan ahead for major services."
+  },
+  "honda-odyssey": {
+    "group": "Minivan",
+    "reliability": 8.1,
+    "longevity": 8.7,
+    "upkeep": 7.6,
+    "driving": 8.8,
+    "comfort": 8.9,
+    "value": 8.6,
+    "summary": "Flexible seating and responsive handling stand out for a van. Powered door hardware adds upkeep."
+  },
+  "ford-bronco": {
+    "group": "Off-road SUV",
+    "reliability": 7.1,
+    "longevity": 7.7,
+    "upkeep": 6.9,
+    "driving": 9.0,
+    "comfort": 7.5,
+    "value": 8.0,
+    "summary": "Trail performance and versatility are strong. Highway noise and repair costs temper the score."
+  },
+  "mazda-mx-5-miata": {
+    "group": "Sports car",
+    "reliability": 8.9,
+    "longevity": 8.9,
+    "upkeep": 8.8,
+    "driving": 9.6,
+    "comfort": 6.9,
+    "value": 9.3,
+    "summary": "Lightweight handling and approachable maintenance make a compelling pair. Storage is minimal."
+  },
+  "bmw-330i": {
+    "group": "Luxury sedan",
+    "reliability": 8.0,
+    "longevity": 8.3,
+    "upkeep": 6.5,
+    "driving": 9.4,
+    "comfort": 8.9,
+    "value": 8.5,
+    "summary": "Balanced handling and responsive acceleration suit enthusiasts. Service costs are the main compromise."
+  },
+  "jeep-wrangler": {
+    "group": "Off-road SUV",
+    "reliability": 6.6,
+    "longevity": 7.8,
+    "upkeep": 6.6,
+    "driving": 8.5,
+    "comfort": 6.6,
+    "value": 7.7,
+    "summary": "Off-road versatility is its best argument. Steering feel and highway comfort take a hit."
+  },
+  "toyota-corolla-cross": {
+    "group": "Small SUV",
+    "reliability": 8.8,
+    "longevity": 8.9,
+    "upkeep": 8.9,
+    "driving": 7.3,
+    "comfort": 7.8,
+    "value": 8.7,
+    "summary": "Practical dimensions and expected running costs favor everyday use. Acceleration is a weaker point."
+  },
+  "toyota-crown": {
+    "group": "Luxury sedan",
+    "reliability": 8.3,
+    "longevity": 8.5,
+    "upkeep": 7.5,
+    "driving": 8.5,
+    "comfort": 9.0,
+    "value": 8.2,
+    "summary": "A high seating position and smooth ride suit touring. A complex powertrain adds ownership uncertainty."
+  },
+  "toyota-sequoia": {
+    "group": "Large SUV",
+    "reliability": 8.5,
+    "longevity": 9.0,
+    "upkeep": 7.2,
+    "driving": 8.6,
+    "comfort": 8.5,
+    "value": 8.0,
+    "summary": "Towing ability and durability potential are strong. Its size and upkeep demand planning."
+  },
+  "toyota-grand-highlander": {
+    "group": "Midsize SUV",
+    "reliability": 8.2,
+    "longevity": 8.5,
+    "upkeep": 7.7,
+    "driving": 8.3,
+    "comfort": 9.1,
+    "value": 8.6,
+    "summary": "Third-row space is a strong selling point. Long-term durability is still an early judgment."
+  },
+  "honda-passport": {
+    "group": "Midsize SUV",
+    "reliability": 8.4,
+    "longevity": 8.7,
+    "upkeep": 7.9,
+    "driving": 8.4,
+    "comfort": 8.3,
+    "value": 8.4,
+    "summary": "A roomy cargo area and confident passing power suit road trips. It lacks a third row."
+  },
+  "mazda-cx-90": {
+    "group": "Midsize SUV",
+    "reliability": 7.1,
+    "longevity": 7.7,
+    "upkeep": 6.9,
+    "driving": 9.1,
+    "comfort": 9.0,
+    "value": 8.3,
+    "summary": "Driving balance and cabin quality score well. A complex powertrain makes long-term costs harder to predict."
+  },
+  "mazda-cx-70": {
+    "group": "Midsize SUV",
+    "reliability": 7.3,
+    "longevity": 7.8,
+    "upkeep": 7.0,
+    "driving": 9.0,
+    "comfort": 8.9,
+    "value": 8.0,
+    "summary": "Strong road manners and generous cargo room appeal. Two rows limit seating for its size."
+  },
+  "hyundai-kona": {
+    "group": "Small SUV",
+    "reliability": 7.6,
+    "longevity": 7.7,
+    "upkeep": 8.1,
+    "driving": 8.1,
+    "comfort": 8.1,
+    "value": 8.5,
+    "summary": "Easy parking and useful features make a good city combination. Rear space varies by generation."
+  },
+  "hyundai-palisade": {
+    "group": "Midsize SUV",
+    "reliability": 7.8,
+    "longevity": 8.0,
+    "upkeep": 7.5,
+    "driving": 7.9,
+    "comfort": 9.3,
+    "value": 8.8,
+    "summary": "Quiet cruising and passenger comfort are key strengths. Long-term upkeep is less certain."
+  },
+  "hyundai-santa-cruz": {
+    "group": "Light pickup",
+    "reliability": 7.4,
+    "longevity": 7.7,
+    "upkeep": 7.5,
+    "driving": 8.4,
+    "comfort": 8.6,
+    "value": 8.0,
+    "summary": "Comfortable commuting and an open bed suit light hauling. Bed length limits larger jobs."
+  },
+  "kia-carnival": {
+    "group": "Minivan",
+    "reliability": 7.7,
+    "longevity": 8.0,
+    "upkeep": 7.6,
+    "driving": 8.0,
+    "comfort": 9.1,
+    "value": 8.8,
+    "summary": "Generous passenger room and technology offer family value. Service costs are a more cautious estimate."
+  },
+  "kia-sorento": {
+    "group": "Midsize SUV",
+    "reliability": 7.2,
+    "longevity": 7.5,
+    "upkeep": 7.4,
+    "driving": 8.0,
+    "comfort": 8.4,
+    "value": 8.4,
+    "summary": "Flexible seating in a manageable size helps. Third-row comfort is limited."
+  },
+  "kia-seltos": {
+    "group": "Small SUV",
+    "reliability": 7.6,
+    "longevity": 7.8,
+    "upkeep": 8.1,
+    "driving": 7.8,
+    "comfort": 8.1,
+    "value": 8.7,
+    "summary": "Good interior space for the footprint boosts value. Ride isolation could be better."
+  },
+  "kia-k4": {
+    "group": "Compact car",
+    "reliability": 7.6,
+    "longevity": 7.8,
+    "upkeep": 8.2,
+    "driving": 7.8,
+    "comfort": 8.7,
+    "value": 8.8,
+    "summary": "Room and technology are competitive for the money. Long-term ownership remains an early estimate."
+  },
+  "nissan-frontier": {
+    "group": "Light pickup",
+    "reliability": 8.3,
+    "longevity": 8.8,
+    "upkeep": 8.1,
+    "driving": 8.0,
+    "comfort": 7.4,
+    "value": 8.4,
+    "summary": "Straightforward work capability and a solid longevity outlook help. Cabin refinement is modest."
+  },
+  "nissan-murano": {
+    "group": "Midsize SUV",
+    "reliability": 7.3,
+    "longevity": 7.7,
+    "upkeep": 7.3,
+    "driving": 7.5,
+    "comfort": 8.9,
+    "value": 7.8,
+    "summary": "Supportive seats and a relaxed ride favor touring. Cargo versatility is less impressive."
+  },
+  "nissan-kicks": {
+    "group": "Small SUV",
+    "reliability": 7.4,
+    "longevity": 7.6,
+    "upkeep": 8.3,
+    "driving": 6.9,
+    "comfort": 7.7,
+    "value": 8.5,
+    "summary": "Affordable running costs and easy parking suit short trips. Passing power is limited."
+  },
+  "subaru-ascent": {
+    "group": "Midsize SUV",
+    "reliability": 7.2,
+    "longevity": 7.7,
+    "upkeep": 7.0,
+    "driving": 8.1,
+    "comfort": 8.5,
+    "value": 8.2,
+    "summary": "All-weather family versatility earns credit. We take a cautious view of long-term drivetrain expenses."
+  },
+  "subaru-brz": {
+    "group": "Sports car",
+    "reliability": 8.0,
+    "longevity": 8.2,
+    "upkeep": 7.7,
+    "driving": 9.4,
+    "comfort": 7.1,
+    "value": 9.1,
+    "summary": "Precise handling and approachable performance are strengths. Rear seating is best for occasional use."
+  },
+  "ford-maverick": {
+    "group": "Light pickup",
+    "reliability": 7.7,
+    "longevity": 8.0,
+    "upkeep": 8.1,
+    "driving": 8.1,
+    "comfort": 7.8,
+    "value": 9.2,
+    "summary": "A practical bed in a city-friendly package delivers value. Heavy hauling is outside its sweet spot."
+  },
+  "ford-expedition": {
+    "group": "Large SUV",
+    "reliability": 7.3,
+    "longevity": 8.1,
+    "upkeep": 6.5,
+    "driving": 8.8,
+    "comfort": 9.1,
+    "value": 8.0,
+    "summary": "Passenger space and towing performance are appealing. Large components and drivetrain service add expense."
+  },
+  "chevrolet-trax": {
+    "group": "Small SUV",
+    "reliability": 7.1,
+    "longevity": 7.4,
+    "upkeep": 8.0,
+    "driving": 7.2,
+    "comfort": 7.7,
+    "value": 8.7,
+    "summary": "Accessible pricing and easy maneuvering are strengths. Power delivery is more suited to city speeds."
+  },
+  "chevrolet-traverse": {
+    "group": "Midsize SUV",
+    "reliability": 7.2,
+    "longevity": 7.7,
+    "upkeep": 7.1,
+    "driving": 8.0,
+    "comfort": 8.7,
+    "value": 8.4,
+    "summary": "Passenger and luggage space suit big families. Our repair-cost outlook is more cautious."
+  },
+  "chevrolet-suburban": {
+    "group": "Large SUV",
+    "reliability": 7.7,
+    "longevity": 8.6,
+    "upkeep": 6.7,
+    "driving": 8.3,
+    "comfort": 8.9,
+    "value": 8.1,
+    "summary": "Room for people and luggage together is a standout. Parking and service costs are compromises."
+  },
+  "volkswagen-atlas": {
+    "group": "Midsize SUV",
+    "reliability": 6.9,
+    "longevity": 7.4,
+    "upkeep": 6.6,
+    "driving": 7.9,
+    "comfort": 8.9,
+    "value": 8.2,
+    "summary": "A spacious third row and accessible cargo area help. We would budget more for long-term service."
+  },
+  "volkswagen-taos": {
+    "group": "Small SUV",
+    "reliability": 6.8,
+    "longevity": 7.3,
+    "upkeep": 7.0,
+    "driving": 8.1,
+    "comfort": 8.2,
+    "value": 8.0,
+    "summary": "Good passenger room and lively road manners appeal. Powertrain upkeep weighs on the score."
+  },
+  "lexus-gx": {
+    "group": "Luxury SUV",
+    "reliability": 8.9,
+    "longevity": 9.3,
+    "upkeep": 7.1,
+    "driving": 8.3,
+    "comfort": 8.7,
+    "value": 8.2,
+    "summary": "Long-term durability and trail capability are strengths. Large-truck maintenance and a firm ride are trade-offs."
+  },
+  "acura-mdx": {
+    "group": "Luxury SUV",
+    "reliability": 8.3,
+    "longevity": 8.8,
+    "upkeep": 7.4,
+    "driving": 8.9,
+    "comfort": 9.0,
+    "value": 8.6,
+    "summary": "Strong handling and flexible seating give families options. Major services can be expensive."
+  },
+  "bmw-x3": {
+    "group": "Luxury SUV",
+    "reliability": 7.8,
+    "longevity": 8.2,
+    "upkeep": 6.3,
+    "driving": 9.3,
+    "comfort": 8.8,
+    "value": 8.4,
+    "summary": "Responsive handling and useful everyday space work well together. Specialist service raises ownership costs."
+  },
+  "audi-q7": {
+    "group": "Luxury SUV",
+    "reliability": 7.1,
+    "longevity": 7.8,
+    "upkeep": 5.4,
+    "driving": 8.8,
+    "comfort": 9.4,
+    "value": 7.7,
+    "summary": "A quiet cabin and composed ride favor long trips. Complex systems merit a larger repair budget."
+  }
+}

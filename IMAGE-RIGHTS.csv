@@ -1,0 +1,106 @@
+Make,Model,Asset,Origin,Source URL or record,Author or provider,License or permission,Credit requirements,Review status
+Toyota,Camry,images/toyota-camry.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Toyota,Corolla,images/toyota-corolla.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Toyota,RAV4,images/toyota-rav4.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Honda,Civic,images/honda-civic.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Honda,Accord,images/honda-accord.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Honda,CR-V,images/honda-cr-v.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Mazda,Mazda3,images/mazda-mazda3.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Mazda,CX-5,images/mazda-cx-5.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Mazda,CX-30,images/mazda-cx-30.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Hyundai,Elantra,images/hyundai-elantra.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Hyundai,Sonata,images/hyundai-sonata.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Hyundai,Tucson,images/hyundai-tucson.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Kia,Forte,images/kia-forte.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Kia,K5,images/kia-k5.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Kia,Sportage,images/kia-sportage.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Nissan,Sentra,images/nissan-sentra.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Nissan,Altima,images/nissan-altima.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Nissan,Rogue,images/nissan-rogue.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Subaru,Crosstrek,images/subaru-crosstrek.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Subaru,Forester,images/subaru-forester.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Subaru,Outback,images/subaru-outback.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Ford,F-150,images/ford-f-150.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Ford,Escape,images/ford-escape.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Ford,Mustang,images/ford-mustang.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Chevrolet,Silverado,images/chevrolet-silverado.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Chevrolet,Malibu,images/chevrolet-malibu.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Chevrolet,Equinox,images/chevrolet-equinox.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Volkswagen,Jetta,images/volkswagen-jetta.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Volkswagen,Passat,images/volkswagen-passat.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Volkswagen,Tiguan,images/volkswagen-tiguan.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Lexus,ES,images/lexus-es.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Lexus,IS,images/lexus-is.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Lexus,RX,images/lexus-rx.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Acura,Integra,images/acura-integra.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Acura,TLX,images/acura-tlx.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Acura,RDX,images/acura-rdx.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Toyota,Highlander,images/pilot/toyota-highlander.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Toyota,Tundra,images/pilot/toyota-tundra.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Toyota,Sienna,images/pilot/toyota-sienna.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Toyota,GR Supra,images/pilot/toyota-gr-supra.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Honda,HR-V,images/pilot/honda-hr-v.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Honda,Ridgeline,images/pilot/honda-ridgeline.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Ford,Ranger,images/pilot/ford-ranger.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Ford,Explorer,images/pilot/ford-explorer.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Chevrolet,Corvette,images/pilot/chevrolet-corvette.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Chevrolet,Tahoe,images/pilot/chevrolet-tahoe.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Chevrolet,Colorado,images/pilot/chevrolet-colorado.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Nissan,Z,images/pilot/nissan-z.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Nissan,Pathfinder,images/pilot/nissan-pathfinder.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Subaru,WRX,images/pilot/subaru-wrx.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Subaru,Impreza,images/pilot/subaru-impreza.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Mazda,CX-50,images/pilot/mazda-cx-50.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Kia,Telluride,images/pilot/kia-telluride.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Hyundai,Santa Fe,images/pilot/hyundai-santa-fe.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Jeep,Grand Cherokee,images/pilot/jeep-grand-cherokee.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+BMW,X5,images/pilot/bmw-x5.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Mercedes-Benz,C 300,images/pilot/mercedes-benz-c-300.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Mercedes-Benz,GLC 300,images/pilot/mercedes-benz-glc-300.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Audi,A3,images/pilot/audi-a3.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Audi,Q5,images/pilot/audi-q5.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Porsche,911,images/pilot/porsche-911.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Volvo,XC60,images/pilot/volvo-xc60.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+GMC,Sierra 1500,images/pilot/gmc-sierra-1500.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Ram,1500,images/pilot/ram-1500.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Lexus,NX,images/pilot/lexus-nx.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Toyota,Tacoma,images/pilot/toyota-tacoma.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Toyota,4Runner,images/pilot/toyota-4runner.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Toyota,Prius,images/pilot/toyota-prius.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Toyota,GR86,images/pilot/toyota-gr86.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Honda,Pilot,images/pilot/honda-pilot.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Honda,Odyssey,images/pilot/honda-odyssey.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Ford,Bronco,images/pilot/ford-bronco.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Mazda,MX-5 Miata,images/pilot/mazda-mx-5-miata.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+BMW,330i,images/pilot/bmw-330i.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Jeep,Wrangler,images/pilot/jeep-wrangler.webp,AI studio render,AutoAdvisor 2025 preview batch,OpenAI image generation,,,Review output accuracy and third-party rights
+Toyota,Corolla Cross,images/pilot/toyota-corolla-cross.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Toyota,Crown,images/pilot/toyota-crown.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Toyota,Sequoia,images/pilot/toyota-sequoia.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Toyota,Grand Highlander,images/pilot/toyota-grand-highlander.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Honda,Passport,images/pilot/honda-passport.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Mazda,CX-90,images/pilot/mazda-cx-90.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Mazda,CX-70,images/pilot/mazda-cx-70.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Hyundai,Kona,images/pilot/hyundai-kona.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Hyundai,Palisade,images/pilot/hyundai-palisade.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Hyundai,Santa Cruz,images/pilot/hyundai-santa-cruz.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Kia,Carnival,images/pilot/kia-carnival.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Kia,Sorento,images/pilot/kia-sorento.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Kia,Seltos,images/pilot/kia-seltos.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Kia,K4,images/pilot/kia-k4.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Nissan,Frontier,images/pilot/nissan-frontier.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Nissan,Murano,images/pilot/nissan-murano.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Nissan,Kicks,images/pilot/nissan-kicks.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Subaru,Ascent,images/pilot/subaru-ascent.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Subaru,BRZ,images/pilot/subaru-brz.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Ford,Maverick,images/pilot/ford-maverick.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Ford,Expedition,images/pilot/ford-expedition.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Chevrolet,Trax,images/pilot/chevrolet-trax.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Chevrolet,Traverse,images/pilot/chevrolet-traverse.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Chevrolet,Suburban,images/pilot/chevrolet-suburban.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Volkswagen,Atlas,images/pilot/volkswagen-atlas.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Volkswagen,Taos,images/pilot/volkswagen-taos.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Lexus,GX,images/pilot/lexus-gx.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Acura,MDX,images/pilot/acura-mdx.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+BMW,X3,images/pilot/bmw-x3.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights
+Audi,Q7,images/pilot/audi-q7.webp,AI studio render,STUDIO-PROMPTS.md,OpenAI image generation,,,Review output accuracy and third-party rights

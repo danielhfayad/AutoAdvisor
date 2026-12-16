@@ -1,0 +1,2087 @@
+{
+  "toyota-camry-2022": {
+    "year": 2022,
+    "fuel": {
+      "source": "EPA",
+      "id": 44348,
+      "configuration": "Camry LE/SE \u00b7 2.5 L \u00b7 Automatic (S8)",
+      "city": 28,
+      "hwy": 39
+    },
+    "safety": [
+      {
+        "id": 16662,
+        "description": "2022 Toyota CAMRY 4 DR AWD",
+        "stars": 5
+      },
+      {
+        "id": 16632,
+        "description": "2022 Toyota CAMRY 4 DR FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "toyota-corolla-2022": {
+    "year": 2022,
+    "fuel": {
+      "source": "EPA",
+      "id": 44070,
+      "configuration": "Corolla \u00b7 1.8 L \u00b7 Automatic (variable gear ratios)",
+      "city": 30,
+      "hwy": 38
+    },
+    "safety": [
+      {
+        "id": 16634,
+        "description": "2022 Toyota COROLLA 4 DR FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "toyota-rav4-2021": {
+    "year": 2021,
+    "fuel": {
+      "source": "EPA",
+      "id": 42959,
+      "configuration": "RAV4 \u00b7 2.5 L \u00b7 Automatic (S8)",
+      "city": 27,
+      "hwy": 35
+    },
+    "safety": [
+      {
+        "id": 15849,
+        "description": "2021 Toyota RAV4 SUV AWD",
+        "stars": 5
+      },
+      {
+        "id": 15825,
+        "description": "2021 Toyota RAV4 SUV FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "honda-civic-2022": {
+    "year": 2022,
+    "fuel": {
+      "source": "EPA",
+      "id": 44131,
+      "configuration": "Civic 4Dr \u00b7 1.5 L \u00b7 Automatic (variable gear ratios)",
+      "city": 33,
+      "hwy": 42
+    },
+    "safety": [
+      {
+        "id": 16478,
+        "description": "2022 Honda CIVIC 4 DR FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "honda-accord-2021": {
+    "year": 2021,
+    "fuel": {
+      "source": "EPA",
+      "id": 43361,
+      "configuration": "Accord \u00b7 1.5 L \u00b7 Automatic (variable gear ratios)",
+      "city": 30,
+      "hwy": 38
+    },
+    "safety": [
+      {
+        "id": 15895,
+        "description": "2021 Honda ACCORD 4 DR FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "honda-cr-v-2021": {
+    "year": 2021,
+    "fuel": {
+      "source": "EPA",
+      "id": 43472,
+      "configuration": "CR-V FWD \u00b7 1.5 L \u00b7 Automatic (variable gear ratios)",
+      "city": 28,
+      "hwy": 34
+    },
+    "safety": [
+      {
+        "id": 15738,
+        "description": "2021 Honda CR-V SUV AWD",
+        "stars": 5
+      },
+      {
+        "id": 15733,
+        "description": "2021 Honda CR-V SUV FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "mazda-mazda3-2021": {
+    "year": 2021,
+    "fuel": {
+      "source": "EPA",
+      "id": 43053,
+      "configuration": "3 5-Door 2WD \u00b7 2.5 L \u00b7 Automatic (S6)",
+      "city": 26,
+      "hwy": 34
+    },
+    "safety": [
+      {
+        "id": 15169,
+        "description": "2021 Mazda Mazda3 5 HB AWD",
+        "stars": 5
+      },
+      {
+        "id": 15162,
+        "description": "2021 Mazda Mazda3 5 HB FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "mazda-cx-5-2021": {
+    "year": 2021,
+    "fuel": {
+      "source": "EPA",
+      "id": 43125,
+      "configuration": "CX-5 2WD \u00b7 2.5 L \u00b7 Automatic (S6)",
+      "city": 25,
+      "hwy": 31
+    },
+    "safety": [
+      {
+        "id": 15172,
+        "description": "2021 Mazda CX-5 SUV AWD",
+        "stars": 5
+      },
+      {
+        "id": 15166,
+        "description": "2021 Mazda CX-5 SUV FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "mazda-cx-30-2022": {
+    "year": 2022,
+    "fuel": {
+      "source": "EPA",
+      "id": 45114,
+      "configuration": "CX-30 4WD \u00b7 2.5 L \u00b7 Automatic (S6)",
+      "city": 24,
+      "hwy": 31
+    },
+    "safety": [
+      {
+        "id": 16099,
+        "description": "2022 Mazda CX-30 SUV AWD",
+        "stars": 5
+      },
+      {
+        "id": 16093,
+        "description": "2022 Mazda CX-30 SUV FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "hyundai-elantra-2022": {
+    "year": 2022,
+    "fuel": {
+      "source": "EPA",
+      "id": 43971,
+      "configuration": "Elantra \u00b7 1.6 L \u00b7 Automatic (AM-S7)",
+      "city": 28,
+      "hwy": 36
+    },
+    "safety": [
+      {
+        "id": 15976,
+        "description": "2022 Hyundai Elantra 4 DR FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "hyundai-sonata-2021": {
+    "year": 2021,
+    "fuel": {
+      "source": "EPA",
+      "id": 42790,
+      "configuration": "Sonata \u00b7 1.6 L \u00b7 Automatic (S8)",
+      "city": 27,
+      "hwy": 37
+    },
+    "safety": [
+      {
+        "id": 15694,
+        "description": "2021 Hyundai Sonata 4 DR FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "hyundai-tucson-2022": {
+    "year": 2022,
+    "fuel": {
+      "source": "EPA",
+      "id": 43704,
+      "configuration": "Tucson FWD \u00b7 2.5 L \u00b7 Automatic (S8)",
+      "city": 26,
+      "hwy": 33
+    },
+    "safety": [
+      {
+        "id": 17102,
+        "description": "2022 Hyundai Tucson SUV FWD Later Release",
+        "stars": 5
+      },
+      {
+        "id": 17101,
+        "description": "2022 Hyundai Tucson SUV AWD Later Release",
+        "stars": 4
+      },
+      {
+        "id": 15989,
+        "description": "2022 Hyundai Tucson SUV AWD Early Release",
+        "stars": 4
+      },
+      {
+        "id": 15964,
+        "description": "2022 Hyundai Tucson SUV FWD Early Release",
+        "stars": 4
+      }
+    ]
+  },
+  "kia-forte-2021": {
+    "year": 2021,
+    "fuel": {
+      "source": "EPA",
+      "id": 42781,
+      "configuration": "Forte \u00b7 1.6 L \u00b7 Automatic (AM-S7)",
+      "city": 27,
+      "hwy": 35
+    },
+    "safety": [
+      {
+        "id": 15637,
+        "description": "2021 Kia Forte 4 DR FWD",
+        "stars": 4
+      }
+    ]
+  },
+  "kia-k5-2022": {
+    "year": 2022,
+    "fuel": {
+      "source": "EPA",
+      "id": 43897,
+      "configuration": "K5 \u00b7 1.6 L \u00b7 Automatic (S8)",
+      "city": 29,
+      "hwy": 38
+    },
+    "safety": [
+      {
+        "id": 15951,
+        "description": "2022 Kia K5 4 DR FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "kia-sportage-2022": {
+    "year": 2022,
+    "fuel": {
+      "source": "EPA",
+      "id": 43749,
+      "configuration": "Sportage FWD \u00b7 2.0 L \u00b7 Automatic (S6)",
+      "city": 20,
+      "hwy": 28
+    },
+    "safety": [
+      {
+        "id": 16607,
+        "description": "2022 Kia Sportage SUV AWD",
+        "stars": 5
+      },
+      {
+        "id": 16604,
+        "description": "2022 Kia Sportage SUV FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "nissan-sentra-2021": {
+    "year": 2021,
+    "fuel": {
+      "source": "EPA",
+      "id": 43539,
+      "configuration": "Sentra \u00b7 2.0 L \u00b7 Automatic (variable gear ratios)",
+      "city": 29,
+      "hwy": 39
+    },
+    "safety": [
+      {
+        "id": 15524,
+        "description": "2021 Nissan Sentra 4 DR FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "nissan-altima-2021": {
+    "year": 2021,
+    "fuel": {
+      "source": "EPA",
+      "id": 43390,
+      "configuration": "Altima \u00b7 2.5 L \u00b7 Automatic (variable gear ratios)",
+      "city": 28,
+      "hwy": 39
+    },
+    "safety": [
+      {
+        "id": 15545,
+        "description": "2021 Nissan Altima 4 DR AWD",
+        "stars": 5
+      },
+      {
+        "id": 15525,
+        "description": "2021 Nissan Altima 4 DR FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "nissan-rogue-2021": {
+    "year": 2021,
+    "fuel": {
+      "source": "EPA",
+      "id": 43770,
+      "configuration": "Rogue FWD \u00b7 1.5 L \u00b7 Automatic (AV-S8)",
+      "city": 30,
+      "hwy": 37
+    },
+    "safety": [
+      {
+        "id": 16050,
+        "description": "2021 Nissan Rogue SUV FWD Later Release",
+        "stars": 4
+      },
+      {
+        "id": 16049,
+        "description": "2021 Nissan Rogue SUV AWD Later Release",
+        "stars": 4
+      },
+      {
+        "id": 15551,
+        "description": "2021 Nissan Rogue SUV AWD Earlier Release",
+        "stars": 4
+      },
+      {
+        "id": 15539,
+        "description": "2021 Nissan Rogue SUV FWD Earlier Release",
+        "stars": 4
+      }
+    ]
+  },
+  "subaru-crosstrek-2021": {
+    "year": 2021,
+    "fuel": {
+      "source": "EPA",
+      "id": 42606,
+      "configuration": "Crosstrek AWD \u00b7 2.0 L \u00b7 Automatic (AV-S8)",
+      "city": 28,
+      "hwy": 33
+    },
+    "safety": [
+      {
+        "id": 15632,
+        "description": "2021 Subaru Crosstrek SW AWD",
+        "stars": 5
+      }
+    ]
+  },
+  "subaru-forester-2021": {
+    "year": 2021,
+    "fuel": {
+      "source": "EPA",
+      "id": 42792,
+      "configuration": "Forester AWD \u00b7 2.5 L \u00b7 Automatic (AV-S7)",
+      "city": 26,
+      "hwy": 33
+    },
+    "safety": [
+      {
+        "id": 15635,
+        "description": "2021 Subaru Forester SUV AWD",
+        "stars": 5
+      }
+    ]
+  },
+  "subaru-outback-2021": {
+    "year": 2021,
+    "fuel": {
+      "source": "EPA",
+      "id": 42859,
+      "configuration": "Outback AWD \u00b7 2.4 L \u00b7 Automatic (AV-S8)",
+      "city": 23,
+      "hwy": 30
+    },
+    "safety": [
+      {
+        "id": 15629,
+        "description": "2021 Subaru Outback SUV AWD",
+        "stars": 5
+      }
+    ]
+  },
+  "ford-f-150-2021": {
+    "year": 2021,
+    "fuel": {
+      "source": "EPA",
+      "id": 43464,
+      "configuration": "F150 Pickup 4WD \u00b7 2.7 L \u00b7 Automatic (S10)",
+      "city": 19,
+      "hwy": 24
+    },
+    "safety": [
+      {
+        "id": 15428,
+        "description": "2021 Ford F-150 Super Crew PU/CC 4WD",
+        "stars": 5
+      },
+      {
+        "id": 15384,
+        "description": "2021 Ford F-150 Super Crew PU/CC 2WD",
+        "stars": 5
+      }
+    ]
+  },
+  "ford-escape-2021": {
+    "year": 2021,
+    "fuel": {
+      "source": "EPA",
+      "id": 43645,
+      "configuration": "Escape FWD \u00b7 1.5 L \u00b7 Automatic 8-spd",
+      "city": 28,
+      "hwy": 34
+    },
+    "safety": [
+      {
+        "id": 15420,
+        "description": "2021 Ford Escape SUV AWD",
+        "stars": 5
+      },
+      {
+        "id": 15375,
+        "description": "2021 Ford Escape SUV FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "ford-mustang-2020": {
+    "year": 2020,
+    "fuel": {
+      "source": "EPA",
+      "id": 41952,
+      "configuration": "Mustang \u00b7 2.3 L \u00b7 Automatic (S10)",
+      "city": 21,
+      "hwy": 32
+    },
+    "safety": [
+      {
+        "id": 14883,
+        "description": "2020 Ford Mustang 2 DR RWD",
+        "stars": 5
+      }
+    ]
+  },
+  "chevrolet-silverado-2021": {
+    "year": 2021,
+    "fuel": {
+      "source": "EPA",
+      "id": 43098,
+      "configuration": "Silverado 4WD \u00b7 5.3 L \u00b7 Automatic 6-spd",
+      "city": 14,
+      "hwy": 18
+    },
+    "safety": [
+      {
+        "id": 15363,
+        "description": "2021 Chevrolet Silverado 1500 PU/CC 4WD",
+        "stars": 4
+      },
+      {
+        "id": 15361,
+        "description": "2021 Chevrolet Silverado 1500 PU/EC 4WD",
+        "stars": 5
+      },
+      {
+        "id": 15359,
+        "description": "2021 Chevrolet Silverado 1500 PU/RC 4WD",
+        "stars": 5
+      },
+      {
+        "id": 15333,
+        "description": "2021 Chevrolet Silverado 1500 PU/CC 2WD",
+        "stars": 4
+      },
+      {
+        "id": 15331,
+        "description": "2021 Chevrolet Silverado 1500 PU/EC 2WD",
+        "stars": 5
+      },
+      {
+        "id": 15329,
+        "description": "2021 Chevrolet Silverado 1500 PU/RC 2WD",
+        "stars": 5
+      }
+    ]
+  },
+  "chevrolet-malibu-2021": {
+    "year": 2021,
+    "fuel": {
+      "source": "EPA",
+      "id": 42822,
+      "configuration": "Malibu \u00b7 1.5 L \u00b7 Automatic (variable gear ratios)",
+      "city": 29,
+      "hwy": 36
+    },
+    "safety": [
+      {
+        "id": 15292,
+        "description": "2021 Chevrolet Malibu 4 DR FWD",
+        "stars": 4
+      }
+    ]
+  },
+  "chevrolet-equinox-2021": {
+    "year": 2021,
+    "fuel": {
+      "source": "EPA",
+      "id": 43200,
+      "configuration": "Equinox FWD \u00b7 1.5 L \u00b7 Automatic 6-spd",
+      "city": 26,
+      "hwy": 31
+    },
+    "safety": [
+      {
+        "id": 15338,
+        "description": "2021 Chevrolet Equinox SUV AWD",
+        "stars": 5
+      },
+      {
+        "id": 15298,
+        "description": "2021 Chevrolet Equinox SUV FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "volkswagen-jetta-2021": {
+    "year": 2021,
+    "fuel": {
+      "source": "EPA",
+      "id": 43248,
+      "configuration": "Jetta \u00b7 1.4 L \u00b7 Automatic (S8)",
+      "city": 29,
+      "hwy": 39
+    },
+    "safety": [
+      {
+        "id": 15575,
+        "description": "2021 Volkswagen Jetta 4 DR FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "volkswagen-passat-2020": {
+    "year": 2020,
+    "fuel": {
+      "source": "EPA",
+      "id": 42297,
+      "configuration": "Passat \u00b7 2.0 L \u00b7 Automatic (S6)",
+      "city": 23,
+      "hwy": 34
+    },
+    "safety": [
+      {
+        "id": 15025,
+        "description": "2020 Volkswagen Passat 4 DR FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "volkswagen-tiguan-2021": {
+    "year": 2021,
+    "fuel": {
+      "source": "EPA",
+      "id": 43019,
+      "configuration": "Tiguan \u00b7 2.0 L \u00b7 Automatic (S8)",
+      "city": 23,
+      "hwy": 29
+    },
+    "safety": [
+      {
+        "id": 15584,
+        "description": "2021 Volkswagen Tiguan SUV AWD",
+        "stars": 5
+      },
+      {
+        "id": 15578,
+        "description": "2021 Volkswagen Tiguan SUV FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "lexus-es-2021": {
+    "year": 2021,
+    "fuel": {
+      "source": "EPA",
+      "id": 43076,
+      "configuration": "ES 350 \u00b7 3.5 L \u00b7 Automatic (S8)",
+      "city": 22,
+      "hwy": 32
+    },
+    "safety": [
+      {
+        "id": 15801,
+        "description": "2021 Lexus ES 350 4 DR FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "lexus-is-2021": {
+    "year": 2021,
+    "fuel": {
+      "source": "EPA",
+      "id": 43346,
+      "configuration": "IS 300 \u00b7 2.0 L \u00b7 Automatic (S8)",
+      "city": 21,
+      "hwy": 31
+    },
+    "safety": [
+      {
+        "id": 15838,
+        "description": "2021 Lexus IS 300 4 DR AWD",
+        "stars": 5
+      },
+      {
+        "id": 15803,
+        "description": "2021 Lexus IS 300 4 DR RWD",
+        "stars": 5
+      }
+    ]
+  },
+  "lexus-rx-2021": {
+    "year": 2021,
+    "fuel": {
+      "source": "EPA",
+      "id": 43124,
+      "configuration": "RX 350 \u00b7 3.5 L \u00b7 Automatic (S8)",
+      "city": 20,
+      "hwy": 27
+    },
+    "safety": [
+      {
+        "id": 15959,
+        "description": "2021 Lexus RX 350 SUV FWD Later Release",
+        "stars": 4
+      },
+      {
+        "id": 15958,
+        "description": "2021 Lexus RX 350 SUV AWD Later Release",
+        "stars": 4
+      },
+      {
+        "id": 15842,
+        "description": "2021 Lexus RX 350 SUV AWD Early Release",
+        "stars": 5
+      },
+      {
+        "id": 15808,
+        "description": "2021 Lexus RX 350 SUV FWD Early Release",
+        "stars": 4
+      }
+    ]
+  },
+  "acura-integra-2023": {
+    "year": 2023,
+    "fuel": {
+      "source": "EPA",
+      "id": 45337,
+      "configuration": "Integra \u00b7 1.5 L \u00b7 Automatic (AV-S7)",
+      "city": 30,
+      "hwy": 37
+    },
+    "safety": [
+      {
+        "id": 17140,
+        "description": "2023 Acura INTEGRA 5 HB FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "acura-tlx-2021": {
+    "year": 2021,
+    "fuel": {
+      "source": "EPA",
+      "id": 43236,
+      "configuration": "TLX AWD \u00b7 2.0 L \u00b7 Automatic (S10)",
+      "city": 21,
+      "hwy": 29
+    },
+    "safety": [
+      {
+        "id": 15740,
+        "description": "2021 Acura TLX 4 DR AWD",
+        "stars": 5
+      },
+      {
+        "id": 15737,
+        "description": "2021 Acura TLX 4 DR FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "acura-rdx-2021": {
+    "year": 2021,
+    "fuel": {
+      "source": "EPA",
+      "id": 42798,
+      "configuration": "RDX FWD \u00b7 2.0 L \u00b7 Automatic (S10)",
+      "city": 22,
+      "hwy": 28
+    },
+    "safety": [
+      {
+        "id": 15144,
+        "description": "2021 Acura RDX SUV FWD",
+        "stars": 5
+      },
+      {
+        "id": 15142,
+        "description": "2021 Acura RDX SUV AWD",
+        "stars": 5
+      }
+    ]
+  },
+  "toyota-highlander-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "NRCan",
+      "configuration": "Highlander AWD \u00b7 2.4 L \u00b7 AS8",
+      "litres": [
+        11.0,
+        8.4
+      ],
+      "city": 21,
+      "hwy": 28
+    },
+    "safety": [
+      {
+        "id": 20270,
+        "description": "2025 Toyota HIGHLANDER SUV AWD",
+        "stars": 5
+      },
+      {
+        "id": 20269,
+        "description": "2025 Toyota HIGHLANDER SUV FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "toyota-tundra-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48516,
+      "configuration": "Tundra 4WD \u00b7 3.4 L \u00b7 Automatic (S10)",
+      "city": 17,
+      "hwy": 22
+    },
+    "safety": [
+      {
+        "id": 20275,
+        "description": "2025 Toyota TUNDRA PU/CC 4WD",
+        "stars": 5
+      },
+      {
+        "id": 20274,
+        "description": "2025 Toyota TUNDRA PU/CC RWD",
+        "stars": 5
+      }
+    ]
+  },
+  "toyota-sienna-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "NRCan",
+      "configuration": "Sienna \u00b7 2.5 L \u00b7 AV",
+      "litres": [
+        6.6,
+        6.5
+      ],
+      "city": 36,
+      "hwy": 36
+    },
+    "safety": [
+      {
+        "id": 20266,
+        "description": "2025 Toyota SIENNA HYBRID VAN AWD",
+        "stars": 5
+      },
+      {
+        "id": 20265,
+        "description": "2025 Toyota SIENNA HYBRID VAN FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "toyota-gr-supra-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 47967,
+      "configuration": "GR Supra \u00b7 3.0 L \u00b7 Automatic (S8)",
+      "city": 23,
+      "hwy": 31
+    },
+    "safety": []
+  },
+  "honda-hr-v-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 47783,
+      "configuration": "HR-V FWD \u00b7 2.0 L \u00b7 Automatic (variable gear ratios)",
+      "city": 26,
+      "hwy": 32
+    },
+    "safety": [
+      {
+        "id": 20071,
+        "description": "2025 Honda HR-V SUV AWD",
+        "stars": 5
+      },
+      {
+        "id": 20070,
+        "description": "2025 Honda HR-V SUV FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "honda-ridgeline-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48246,
+      "configuration": "Ridgeline AWD \u00b7 3.5 L \u00b7 Automatic (S9)",
+      "city": 18,
+      "hwy": 24
+    },
+    "safety": [
+      {
+        "id": 20102,
+        "description": "2025 Honda RIDGELINE PU/CC AWD",
+        "stars": 5
+      },
+      {
+        "id": 20101,
+        "description": "2025 Honda RIDGELINE PU/CC FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "ford-ranger-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "NRCan",
+      "configuration": "Ranger 4WD \u00b7 2.3 L \u00b7 AS10",
+      "litres": [
+        12.2,
+        9.0
+      ],
+      "city": 19,
+      "hwy": 26
+    },
+    "safety": [
+      {
+        "id": 20344,
+        "description": "2025 Ford Ranger (Super Crew) PU/CC 4WD",
+        "stars": 4
+      },
+      {
+        "id": 20343,
+        "description": "2025 Ford Ranger (Super Crew) PU/CC RWD",
+        "stars": 4
+      }
+    ]
+  },
+  "ford-explorer-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48283,
+      "configuration": "Explorer RWD \u00b7 2.3 L \u00b7 Automatic 10-spd",
+      "city": 20,
+      "hwy": 29
+    },
+    "safety": [
+      {
+        "id": 20049,
+        "description": "2025 Ford Explorer SUV 4WD",
+        "stars": 5
+      },
+      {
+        "id": 20048,
+        "description": "2025 Ford Explorer SUV RWD",
+        "stars": 5
+      }
+    ]
+  },
+  "chevrolet-corvette-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48477,
+      "configuration": "Corvette \u00b7 6.2 L \u00b7 Automatic (S8)",
+      "city": 16,
+      "hwy": 25
+    },
+    "safety": []
+  },
+  "chevrolet-tahoe-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48623,
+      "configuration": "Tahoe 2WD \u00b7 5.3 L \u00b7 Automatic 10-spd",
+      "city": 15,
+      "hwy": 20
+    },
+    "safety": [
+      {
+        "id": 20434,
+        "description": "2025 Chevrolet Tahoe SUV 4WD",
+        "stars": 5
+      },
+      {
+        "id": 20433,
+        "description": "2025 Chevrolet Tahoe SUV RWD",
+        "stars": 5
+      }
+    ]
+  },
+  "chevrolet-colorado-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "NRCan",
+      "configuration": "Colorado 4WD \u00b7 2.7 L \u00b7 A8",
+      "litres": [
+        13.6,
+        11.0
+      ],
+      "city": 17,
+      "hwy": 21
+    },
+    "safety": [
+      {
+        "id": 20501,
+        "description": "2025 Chevrolet Colorado PU/CC 4WD",
+        "stars": 4
+      },
+      {
+        "id": 20500,
+        "description": "2025 Chevrolet Colorado PU/CC RWD",
+        "stars": 4
+      }
+    ]
+  },
+  "nissan-z-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "NRCan",
+      "configuration": "Z \u00b7 3.0 L \u00b7 AS9",
+      "litres": [
+        12.3,
+        8.6
+      ],
+      "city": 19,
+      "hwy": 27
+    },
+    "safety": []
+  },
+  "nissan-pathfinder-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48606,
+      "configuration": "Pathfinder 2WD \u00b7 3.5 L \u00b7 Automatic (S9)",
+      "city": 20,
+      "hwy": 27
+    },
+    "safety": [
+      {
+        "id": 20746,
+        "description": "2025 Nissan Pathfinder SUV AWD",
+        "stars": 5
+      },
+      {
+        "id": 20745,
+        "description": "2025 Nissan Pathfinder SUV FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "subaru-wrx-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "NRCan",
+      "configuration": "WRX AWD \u00b7 2.4 L \u00b7 AV8",
+      "litres": [
+        12.7,
+        9.4
+      ],
+      "city": 19,
+      "hwy": 25
+    },
+    "safety": [
+      {
+        "id": 20207,
+        "description": "2025 Subaru WRX 4 DR AWD",
+        "stars": 5
+      }
+    ]
+  },
+  "subaru-impreza-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48507,
+      "configuration": "Impreza \u00b7 2.0 L \u00b7 Automatic (AV-S8)",
+      "city": 27,
+      "hwy": 34
+    },
+    "safety": [
+      {
+        "id": 20204,
+        "description": "2025 Subaru Impreza SW AWD",
+        "stars": 5
+      }
+    ]
+  },
+  "mazda-cx-50-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48273,
+      "configuration": "CX-50 4WD \u00b7 2.5 L \u00b7 Automatic (S6)",
+      "city": 25,
+      "hwy": 31
+    },
+    "safety": [
+      {
+        "id": 20110,
+        "description": "2025 Mazda CX-50 SUV AWD",
+        "stars": 5
+      }
+    ]
+  },
+  "kia-telluride-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48521,
+      "configuration": "Telluride FWD \u00b7 3.8 L \u00b7 Automatic (S8)",
+      "city": 20,
+      "hwy": 26
+    },
+    "safety": [
+      {
+        "id": 20731,
+        "description": "2025 Kia Telluride SUV AWD",
+        "stars": 5
+      },
+      {
+        "id": 20730,
+        "description": "2025 Kia Telluride SUV FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "hyundai-santa-fe-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48258,
+      "configuration": "Santa Fe FWD \u00b7 2.5 L \u00b7 Automatic (AM-S8)",
+      "city": 20,
+      "hwy": 29
+    },
+    "safety": [
+      {
+        "id": 20570,
+        "description": "2025 HYUNDAI SANTA FE SUV  AWD",
+        "stars": 4
+      },
+      {
+        "id": 20569,
+        "description": "2025 HYUNDAI SANTA FE SUV  FWD",
+        "stars": 4
+      }
+    ]
+  },
+  "jeep-grand-cherokee-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48564,
+      "configuration": "Grand Cherokee 4WD \u00b7 3.6 L \u00b7 Automatic 8-spd",
+      "city": 19,
+      "hwy": 26
+    },
+    "safety": [
+      {
+        "id": 20165,
+        "description": "2025 Jeep Grand Cherokee SUV 4WD",
+        "stars": 5
+      },
+      {
+        "id": 20164,
+        "description": "2025 Jeep Grand Cherokee SUV RWD",
+        "stars": 5
+      }
+    ]
+  },
+  "bmw-x5-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 47743,
+      "configuration": "X5 xDrive40i \u00b7 3.0 L \u00b7 Automatic (S8)",
+      "city": 23,
+      "hwy": 27
+    },
+    "safety": [
+      {
+        "id": 20089,
+        "description": "2025 BMW X5 SUV AWD",
+        "stars": 4
+      }
+    ]
+  },
+  "mercedes-benz-c-300-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 47992,
+      "configuration": "C300 \u00b7 2.0 L \u00b7 Automatic 9-spd",
+      "city": 25,
+      "hwy": 35
+    },
+    "safety": []
+  },
+  "mercedes-benz-glc-300-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48275,
+      "configuration": "GLC300 4matic \u00b7 2.0 L \u00b7 Automatic 9-spd",
+      "city": 23,
+      "hwy": 31
+    },
+    "safety": []
+  },
+  "audi-a3-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 47969,
+      "configuration": "A3 quattro \u00b7 2.0 L \u00b7 Automatic (AM-S7)",
+      "city": 24,
+      "hwy": 34
+    },
+    "safety": []
+  },
+  "audi-q5-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48076,
+      "configuration": "Q5 quattro \u00b7 2.0 L \u00b7 Automatic (AM-S7)",
+      "city": 23,
+      "hwy": 29
+    },
+    "safety": [
+      {
+        "id": 20611,
+        "description": "2025 Audi Q5 SUV AWD",
+        "stars": 5
+      }
+    ]
+  },
+  "porsche-911-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48589,
+      "configuration": "911 Carrera \u00b7 3.0 L \u00b7 Automatic (AM-S8)",
+      "city": 18,
+      "hwy": 25
+    },
+    "safety": []
+  },
+  "volvo-xc60-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48108,
+      "configuration": "XC60 B5 AWD \u00b7 2.0 L \u00b7 Automatic (S8)",
+      "city": 23,
+      "hwy": 30
+    },
+    "safety": [
+      {
+        "id": 20131,
+        "description": "2025 Volvo XC60 B5 SUV AWD",
+        "stars": 5
+      }
+    ]
+  },
+  "gmc-sierra-1500-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48235,
+      "configuration": "Sierra 4WD \u00b7 5.3 L \u00b7 Automatic 10-spd",
+      "city": 15,
+      "hwy": 19
+    },
+    "safety": [
+      {
+        "id": 20529,
+        "description": "2025 GMC Sierra 1500 PU/CC 4WD",
+        "stars": 5
+      },
+      {
+        "id": 20528,
+        "description": "2025 GMC Sierra 1500 PU/CC RWD",
+        "stars": 5
+      },
+      {
+        "id": 20525,
+        "description": "2025 GMC Sierra 1500 PU/EC 4WD",
+        "stars": 5
+      },
+      {
+        "id": 20524,
+        "description": "2025 GMC Sierra 1500 PU/EC RWD",
+        "stars": 5
+      },
+      {
+        "id": 20521,
+        "description": "2025 GMC Sierra 1500 PU/RC 4WD",
+        "stars": 5
+      },
+      {
+        "id": 20520,
+        "description": "2025 GMC Sierra 1500 PU/RC RWD",
+        "stars": 5
+      }
+    ]
+  },
+  "ram-1500-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 47725,
+      "configuration": "1500 4WD \u00b7 3.0 L \u00b7 Automatic 8-spd",
+      "city": 17,
+      "hwy": 24
+    },
+    "safety": [
+      {
+        "id": 20043,
+        "description": "2025 Ram Ram 1500 Crew Cab PU/CC 4WD",
+        "stars": 4
+      },
+      {
+        "id": 20042,
+        "description": "2025 Ram Ram 1500 Crew Cab PU/CC RWD",
+        "stars": 4
+      }
+    ]
+  },
+  "lexus-nx-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 47797,
+      "configuration": "NX 350 AWD \u00b7 2.4 L \u00b7 Automatic (S8)",
+      "city": 21,
+      "hwy": 28
+    },
+    "safety": []
+  },
+  "toyota-tacoma-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "NRCan",
+      "configuration": "Tacoma 4WD \u00b7 2.4 L \u00b7 M6",
+      "litres": [
+        13.2,
+        10.3
+      ],
+      "city": 18,
+      "hwy": 23
+    },
+    "safety": [
+      {
+        "id": 20279,
+        "description": "2025 Toyota TACOMA PU/CC 4WD",
+        "stars": 4
+      },
+      {
+        "id": 20278,
+        "description": "2025 Toyota TACOMA PU/CC RWD",
+        "stars": 4
+      }
+    ]
+  },
+  "toyota-4runner-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "NRCan",
+      "configuration": "4Runner 4WD (Part-Time 4WD) \u00b7 2.4 L \u00b7 AS8",
+      "litres": [
+        12.4,
+        9.6
+      ],
+      "city": 19,
+      "hwy": 25
+    },
+    "safety": [
+      {
+        "id": 20832,
+        "description": "2025 Toyota 4Runner SUV AWD",
+        "stars": 4
+      },
+      {
+        "id": 20831,
+        "description": "2025 Toyota 4Runner SUV 4WD",
+        "stars": 4
+      },
+      {
+        "id": 20830,
+        "description": "2025 Toyota 4Runner SUV RWD",
+        "stars": 4
+      }
+    ]
+  },
+  "toyota-prius-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "NRCan",
+      "configuration": "Prius AWD \u00b7 2.0 L \u00b7 AV",
+      "litres": [
+        4.8,
+        4.7
+      ],
+      "city": 49,
+      "hwy": 50
+    },
+    "safety": [
+      {
+        "id": 20258,
+        "description": "2025 Toyota PRIUS 5 HB AWD",
+        "stars": 5
+      },
+      {
+        "id": 20257,
+        "description": "2025 Toyota PRIUS 5 HB FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "toyota-gr86-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "NRCan",
+      "configuration": "GR86 \u00b7 2.4 L \u00b7 AS6",
+      "litres": [
+        11.2,
+        7.8
+      ],
+      "city": 21,
+      "hwy": 30
+    },
+    "safety": []
+  },
+  "honda-pilot-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 47728,
+      "configuration": "Pilot FWD \u00b7 3.5 L \u00b7 Automatic (S10)",
+      "city": 19,
+      "hwy": 27
+    },
+    "safety": [
+      {
+        "id": 20047,
+        "description": "2025 Honda PILOT SUV AWD",
+        "stars": 5
+      },
+      {
+        "id": 20046,
+        "description": "2025 Honda PILOT SUV FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "honda-odyssey-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48254,
+      "configuration": "Odyssey \u00b7 3.5 L \u00b7 Automatic (S10)",
+      "city": 19,
+      "hwy": 28
+    },
+    "safety": [
+      {
+        "id": 20095,
+        "description": "2025 Honda ODYSSEY PV FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "ford-bronco-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "NRCan",
+      "configuration": "Bronco 4WD \u00b7 2.3 L \u00b7 AS10",
+      "litres": [
+        12.9,
+        10.9
+      ],
+      "city": 18,
+      "hwy": 22
+    },
+    "safety": []
+  },
+  "mazda-mx-5-miata-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "NRCan",
+      "configuration": "MX-5 \u00b7 2.0 L \u00b7 AS6",
+      "litres": [
+        9.0,
+        6.7
+      ],
+      "city": 26,
+      "hwy": 35
+    },
+    "safety": []
+  },
+  "bmw-330i-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48163,
+      "configuration": "330i Sedan \u00b7 2.0 L \u00b7 Automatic (S8)",
+      "city": 28,
+      "hwy": 35
+    },
+    "safety": []
+  },
+  "jeep-wrangler-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48533,
+      "configuration": "Wrangler 4dr 4WD \u00b7 3.6 L \u00b7 Manual 6-spd",
+      "city": 16,
+      "hwy": 22
+    },
+    "safety": []
+  },
+  "toyota-corolla-cross-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "NRCan",
+      "configuration": "Corolla Cross \u00b7 2.0 L \u00b7 AV10",
+      "litres": [
+        7.6,
+        7.2
+      ],
+      "city": 31,
+      "hwy": 33
+    },
+    "safety": [
+      {
+        "id": 20255,
+        "description": "2025 Toyota COROLLA CROSS SUV AWD",
+        "stars": 5
+      },
+      {
+        "id": 20254,
+        "description": "2025 Toyota COROLLA CROSS SUV FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "toyota-crown-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 47937,
+      "configuration": "Crown AWD \u00b7 2.4 L \u00b7 Automatic (AV-S6)",
+      "city": 29,
+      "hwy": 32
+    },
+    "safety": [
+      {
+        "id": 20284,
+        "description": "2025 Toyota CROWN HYBRID 4 DR AWD",
+        "stars": 5
+      }
+    ]
+  },
+  "toyota-sequoia-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48575,
+      "configuration": "Sequoia 4WD \u00b7 3.4 L \u00b7 Automatic (S10)",
+      "city": 19,
+      "hwy": 22
+    },
+    "safety": []
+  },
+  "toyota-grand-highlander-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "NRCan",
+      "configuration": "Grand Highlander AWD XLE \u00b7 2.4 L \u00b7 AS8",
+      "litres": [
+        11.2,
+        8.6
+      ],
+      "city": 21,
+      "hwy": 27
+    },
+    "safety": [
+      {
+        "id": 20287,
+        "description": "2025 Toyota GRAND HIGHLANDER SUV AWD",
+        "stars": 5
+      }
+    ]
+  },
+  "honda-passport-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48092,
+      "configuration": "Passport AWD \u00b7 3.5 L \u00b7 Automatic (S9)",
+      "city": 19,
+      "hwy": 24
+    },
+    "safety": [
+      {
+        "id": 20097,
+        "description": "2025 Honda PASSPORT SUV AWD",
+        "stars": 5
+      },
+      {
+        "id": 20096,
+        "description": "2025 Honda PASSPORT SUV FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "mazda-cx-90-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48568,
+      "configuration": "CX-90 4WD \u00b7 3.3 L \u00b7 Automatic (S8)",
+      "city": 24,
+      "hwy": 28
+    },
+    "safety": [
+      {
+        "id": 20113,
+        "description": "2025 Mazda CX-90 SUV AWD",
+        "stars": 5
+      }
+    ]
+  },
+  "mazda-cx-70-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48133,
+      "configuration": "CX-70 4WD \u00b7 3.3 L \u00b7 Automatic (S8)",
+      "city": 23,
+      "hwy": 28
+    },
+    "safety": [
+      {
+        "id": 20115,
+        "description": "2025 Mazda CX-70 SUV AWD",
+        "stars": 5
+      }
+    ]
+  },
+  "hyundai-kona-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48064,
+      "configuration": "Kona FWD \u00b7 1.6 L \u00b7 Automatic (S8)",
+      "city": 26,
+      "hwy": 32
+    },
+    "safety": [
+      {
+        "id": 20567,
+        "description": "2025 Hyundai Kona SUV AWD",
+        "stars": 4
+      },
+      {
+        "id": 20566,
+        "description": "2025 Hyundai Kona SUV FWD",
+        "stars": 4
+      }
+    ]
+  },
+  "hyundai-palisade-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 47951,
+      "configuration": "Palisade FWD \u00b7 3.8 L \u00b7 Automatic (S8)",
+      "city": 19,
+      "hwy": 26
+    },
+    "safety": [
+      {
+        "id": 20587,
+        "description": "2025 Hyundai Palisade SUV AWD",
+        "stars": 5
+      },
+      {
+        "id": 20586,
+        "description": "2025 Hyundai Palisade SUV FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "hyundai-santa-cruz-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48257,
+      "configuration": "Santa Cruz FWD \u00b7 2.5 L \u00b7 Automatic (S8)",
+      "city": 22,
+      "hwy": 30
+    },
+    "safety": [
+      {
+        "id": 20589,
+        "description": "2025 Hyundai Santa Cruz PU/CC AWD",
+        "stars": 5
+      },
+      {
+        "id": 20588,
+        "description": "2025 Hyundai Santa Cruz PU/CC FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "kia-carnival-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 47784,
+      "configuration": "Carnival \u00b7 3.5 L \u00b7 Automatic (S8)",
+      "city": 18,
+      "hwy": 26
+    },
+    "safety": []
+  },
+  "kia-sorento-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48068,
+      "configuration": "Sorento FWD \u00b7 2.5 L \u00b7 Automatic (S8)",
+      "city": 23,
+      "hwy": 31
+    },
+    "safety": [
+      {
+        "id": 20728,
+        "description": "2025 Kia Sorento SUV AWD",
+        "stars": 5
+      },
+      {
+        "id": 20727,
+        "description": "2025 Kia Sorento SUV FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "kia-seltos-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 47961,
+      "configuration": "Seltos AWD \u00b7 1.6 L \u00b7 Automatic (S8)",
+      "city": 24,
+      "hwy": 27
+    },
+    "safety": [
+      {
+        "id": 20716,
+        "description": "2025 Kia Seltos SUV AWD",
+        "stars": 5
+      },
+      {
+        "id": 20715,
+        "description": "2025 Kia Seltos SUV FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "kia-k4-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48179,
+      "configuration": "K4 \u00b7 2.0 L \u00b7 Automatic (AV-S1)",
+      "city": 29,
+      "hwy": 39
+    },
+    "safety": [
+      {
+        "id": 20718,
+        "description": "2025 KIA K4 4 DR  FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "nissan-frontier-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48514,
+      "configuration": "Frontier 4WD \u00b7 3.8 L \u00b7 Automatic (S9)",
+      "city": 17,
+      "hwy": 21
+    },
+    "safety": [
+      {
+        "id": 20750,
+        "description": "2025 Nissan Frontier Crew Cab PU/CC 4WD",
+        "stars": 4
+      },
+      {
+        "id": 20749,
+        "description": "2025 Nissan Frontier Crew Cab PU/CC RWD",
+        "stars": 4
+      }
+    ]
+  },
+  "nissan-murano-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "NRCan",
+      "configuration": "Murano AWD \u00b7 2.0 L \u00b7 AS9",
+      "litres": [
+        10.6,
+        8.6
+      ],
+      "city": 22,
+      "hwy": 27
+    },
+    "safety": [
+      {
+        "id": 20756,
+        "description": "2025 Nissan Murano SUV AWD",
+        "stars": 5
+      },
+      {
+        "id": 20755,
+        "description": "2025 Nissan Murano SUV FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "nissan-kicks-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48259,
+      "configuration": "Kicks \u00b7 2.0 L \u00b7 Automatic (variable gear ratios)",
+      "city": 28,
+      "hwy": 35
+    },
+    "safety": [
+      {
+        "id": 20760,
+        "description": "2025 Nissan Kicks SUV AWD",
+        "stars": 4
+      },
+      {
+        "id": 20759,
+        "description": "2025 Nissan Kicks SUV FWD",
+        "stars": 4
+      }
+    ]
+  },
+  "subaru-ascent-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48573,
+      "configuration": "Ascent \u00b7 2.4 L \u00b7 Automatic (AV-S8)",
+      "city": 20,
+      "hwy": 26
+    },
+    "safety": [
+      {
+        "id": 20210,
+        "description": "2025 Subaru Ascent SUV AWD",
+        "stars": 5
+      }
+    ]
+  },
+  "subaru-brz-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48485,
+      "configuration": "BRZ \u00b7 2.4 L \u00b7 Automatic (S6)",
+      "city": 21,
+      "hwy": 30
+    },
+    "safety": []
+  },
+  "ford-maverick-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "NRCan",
+      "configuration": "Maverick Hybrid \u00b7 2.5 L \u00b7 AV",
+      "litres": [
+        5.6,
+        6.7
+      ],
+      "city": 42,
+      "hwy": 35
+    },
+    "safety": [
+      {
+        "id": 20338,
+        "description": "2025 Ford Maverick HEV Later Release PU/CC AWD",
+        "stars": 4
+      },
+      {
+        "id": 20337,
+        "description": "2025 Ford Maverick HEV Later Release PU/CC FWD",
+        "stars": 4
+      }
+    ]
+  },
+  "ford-expedition-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "NRCan",
+      "configuration": "Expedition 4WD \u00b7 3.5 L \u00b7 AS10",
+      "litres": [
+        15.4,
+        10.7
+      ],
+      "city": 15,
+      "hwy": 22
+    },
+    "safety": [
+      {
+        "id": 20306,
+        "description": "2025 FORD EXPEDITION SUV  4WD",
+        "stars": 5
+      },
+      {
+        "id": 20305,
+        "description": "2025 FORD EXPEDITION SUV  RWD",
+        "stars": 5
+      }
+    ]
+  },
+  "chevrolet-trax-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 47721,
+      "configuration": "Trax \u00b7 1.2 L \u00b7 Automatic 6-spd",
+      "city": 28,
+      "hwy": 32
+    },
+    "safety": [
+      {
+        "id": 20410,
+        "description": "2025 Chevrolet Trax Early Release SUV FWD",
+        "stars": 4
+      }
+    ]
+  },
+  "chevrolet-traverse-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48110,
+      "configuration": "Traverse FWD \u00b7 2.5 L \u00b7 Automatic 8-spd",
+      "city": 20,
+      "hwy": 27
+    },
+    "safety": [
+      {
+        "id": 20418,
+        "description": "2025 Chevrolet Traverse SUV AWD",
+        "stars": 5
+      },
+      {
+        "id": 20417,
+        "description": "2025 Chevrolet Traverse SUV FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "chevrolet-suburban-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48633,
+      "configuration": "Suburban 4WD \u00b7 5.3 L \u00b7 Automatic 10-spd",
+      "city": 14,
+      "hwy": 19
+    },
+    "safety": [
+      {
+        "id": 20440,
+        "description": "2025 Chevrolet Suburban SUV 4WD",
+        "stars": 5
+      },
+      {
+        "id": 20439,
+        "description": "2025 Chevrolet Suburban SUV RWD",
+        "stars": 5
+      }
+    ]
+  },
+  "volkswagen-atlas-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48547,
+      "configuration": "Atlas SE 4motion \u00b7 2.0 L \u00b7 Automatic (S8)",
+      "city": 19,
+      "hwy": 26
+    },
+    "safety": [
+      {
+        "id": 20368,
+        "description": "2025 Volkswagen Atlas SUV AWD",
+        "stars": 5
+      },
+      {
+        "id": 20367,
+        "description": "2025 Volkswagen Atlas SUV FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "volkswagen-taos-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "NRCan",
+      "configuration": "Taos \u00b7 1.5 L \u00b7 AS8",
+      "litres": [
+        8.4,
+        6.5
+      ],
+      "city": 28,
+      "hwy": 36
+    },
+    "safety": [
+      {
+        "id": 20382,
+        "description": "2025 Volkswagen Taos SUV AWD",
+        "stars": 4
+      },
+      {
+        "id": 20381,
+        "description": "2025 Volkswagen Taos SUV FWD",
+        "stars": 4
+      }
+    ]
+  },
+  "lexus-gx-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "NRCan",
+      "configuration": "GX 550 \u00b7 3.4 L \u00b7 AS10",
+      "litres": [
+        15.3,
+        11.2
+      ],
+      "city": 15,
+      "hwy": 21
+    },
+    "safety": []
+  },
+  "acura-mdx-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48070,
+      "configuration": "MDX AWD \u00b7 3.5 L \u00b7 Automatic (S10)",
+      "city": 19,
+      "hwy": 25
+    },
+    "safety": [
+      {
+        "id": 20068,
+        "description": "2025 Acura MDX SUV FWD",
+        "stars": 5
+      }
+    ]
+  },
+  "bmw-x3-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 48077,
+      "configuration": "X3 xDrive30i \u00b7 2.0 L \u00b7 Automatic (S8)",
+      "city": 27,
+      "hwy": 33
+    },
+    "safety": [
+      {
+        "id": 20809,
+        "description": "2025 BMW X3 SUV AWD",
+        "stars": 4
+      }
+    ]
+  },
+  "audi-q7-2025": {
+    "year": 2025,
+    "fuel": {
+      "source": "EPA",
+      "id": 47804,
+      "configuration": "Q7 \u00b7 2.0 L \u00b7 Automatic (S8)",
+      "city": 20,
+      "hwy": 26
+    },
+    "safety": [
+      {
+        "id": 20059,
+        "description": "2025 Audi Q7 SUV AWD",
+        "stars": 5
+      }
+    ]
+  }
+}

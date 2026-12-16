@@ -49,9 +49,13 @@ const els = {
 };
 
 const CURRENT_YEAR = 2026;
-const MIN_DEFAULT_YEAR = 2015;
+
 
 let rawCars = [];
+let evidence = null;
+let configurations = {};
+let profiles;
+let reports;
 let models = [];
 let activeQuickFilter = "";
 let favorites = loadFavorites();
@@ -63,11 +67,6 @@ const money = new Intl.NumberFormat("en-US", {
   maximumFractionDigits: 0
 });
 
-const launchYears = {
-  "mazda-cx-30": 2020,
-  "kia-k5": 2021,
-  "acura-integra": 2023
-};
 
 function loadFavorites() {
   try {
@@ -107,18 +106,31 @@ function roundTo(value, nearest) {
   return Math.round(value / nearest) * nearest;
 }
 
-function allYearsForModel(car) {
-  const id = modelIdFromCar(car);
-  const minYear = launchYears[id] || MIN_DEFAULT_YEAR;
-  const years = [];
-  for (let year = CURRENT_YEAR; year >= minYear; year--) years.push(year);
-  return years;
+function imageCaption(model) {
+  return `AI-generated illustration · ${model.base.imageModelYear} model · Year, color and trim may differ`;
 }
 
 function buildModels(cars) {
+  const medians = evidence && classBenchmarks(cars, configurations, profiles);
   return cars.map(car => {
     const id = modelIdFromCar(car);
-    const yearData = allYearsForModel(car).map(year => makeYearVariant(car, year));
+    const records = configurations[car.id];
+    const yearData = Object.keys(records).map(Number).sort((a,b) => b-a).map(year => {
+      const engines = records[year];
+      const [engine, name, transmission, city, hwy, source] = engines[0];
+      const fuel = { engine, configuration: name, transmission, city, hwy, source };
+      const variant = makeYearVariant(car, year, fuel);
+      if (!evidence) return { ...variant, engines };
+      // Crash tests only apply to their documented model year.
+      const original = evidence[car.id];
+      const safety = original?.year === year ? original.safety : [];
+      const record = {year, fuel, safety};
+      const research = researchVariant({ ...variant, engines, report: reports?.models?.[car.id]?.[year] }, record, id);
+      const profile = profiles[id];
+      const estimates = engines.map(([engine,,,city,hwy]) => estimateAAS(variant,
+        {...record, fuel:{engine,city,hwy}}, original?.reliabilityHistory, profile, medians[profile.group+year]));
+      return {...research, estimate:estimates[0], estimates};
+    });
     return {
       id,
       make: car.make,
@@ -126,13 +138,12 @@ function buildModels(cars) {
       body: car.body,
       base: car,
       yearData,
-      imageUrl: car.imageUrl,
-      hasRealPhoto: Boolean(car.hasRealPhoto)
+      imageUrl: car.imageUrl
     };
   });
 }
 
-function makeYearVariant(base, year) {
+function makeYearVariant(base, year, fuel) {
   const baseYear = Number(base.year || 2022);
   const yearOffset = year - baseYear;
   const age = CURRENT_YEAR - year;
@@ -140,10 +151,8 @@ function makeYearVariant(base, year) {
   const priceMin = roundTo(Math.max(3500, (base.priceEstimateMin || base.price || 15000) * depreciationFactor), 500);
   const priceMax = roundTo(Math.max(priceMin + 2500, (base.priceEstimateMax || base.price || 22000) * depreciationFactor), 500);
 
-  const olderMpgPenalty = year <= 2018 ? 1 : 0;
-  const newerMpgBonus = year >= 2024 ? 1 : 0;
-  const mpgCity = base.mpgCity ? Math.max(8, base.mpgCity + newerMpgBonus - olderMpgPenalty) : 0;
-  const mpgHwy = base.mpgHwy ? Math.max(10, base.mpgHwy + newerMpgBonus - olderMpgPenalty) : 0;
+  const mpgCity = fuel.city;
+  const mpgHwy = fuel.hwy;
   const horsepower = base.horsepower ? Math.max(70, Math.round(base.horsepower + Math.max(0, yearOffset) * 2 - Math.max(0, -yearOffset) * 1.2)) : 0;
 
   const reliabilityAdjustment = year >= 2022 ? 0.1 : year <= 2017 ? -0.4 : -0.1;
@@ -173,7 +182,15 @@ function makeYearVariant(base, year) {
     notes: `${year} estimates for the ${base.make} ${base.model}. Select another year to update price, MPG, AAS, and ownership details.`,
     imageUrl: base.imageUrl
   };
-  return { ...variant, ...calculateAAS(variant) };
+  if (base.pilot) {
+    // Hold unrated factors constant in the design preview.
+    Object.assign(variant, {
+      maintenanceCost: "Medium",
+      reliabilityScore: 7, mileageLife: null,
+      ratings: {safety: 3, comfort: 3, performance: 3, longevity: 3, value: 3, resale: 3}
+    });
+  }
+  return evidence ? variant : { ...variant, ...calculateAAS(variant) };
 }
 
 function latestVariant(model) {
@@ -207,12 +224,153 @@ function modelPriceRange(model) {
 }
 
 function aasScore(car) {
-  return typeof car.aas === "number" ? car.aas.toFixed(1) : "-/";
+  const value = car.estimate?.aas ?? car.aas;
+  return Number.isFinite(value) ? value.toFixed(1) : "Pending";
+}
+
+function fuelSource(source) {
+  if (Number.isInteger(source)) return "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=" + source;
+  if (source === "Nissan") return "https://usa.nissannews.com/en-US/releases/2026-nissan-altima-press-kit";
+  if (source === "Kia") return "https://www.edmunds.com/kia/k5/2026/st-402073296/features-specs/";
+  return "https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64";
+}
+
+function sourcePanel(car) {
+  const safety = car.evidence?.safety || [];
+  const rows = car.engines.map(([engine,name,gear,city,hwy]) =>
+    `<li><div><strong>${escapeHtml(engine)}</strong><small>${escapeHtml(name)} · ${escapeHtml(gear)}</small></div><b>${city}/${hwy}</b></li>`).join("");
+  const references = car.engines.map(([engine,,,,source]) =>
+    `<li><a target="_blank" rel="noopener noreferrer" href="${fuelSource(source)}">${escapeHtml(engine)} fuel record ↗</a></li>`).join("");
+  const links = safety.map(s =>
+    `<li><a target="_blank" rel="noopener noreferrer" href="https://api.nhtsa.gov/SafetyRatings/VehicleId/${s.id}">${escapeHtml(s.description)} ↗</a> · ${s.stars}/5</li>`).join("");
+  return `<div class="sources">
+    <div class="spec-heading"><strong>${car.year} engines</strong><small>MPG city/hwy</small></div>
+    <ul class="engine-list">${rows}</ul>
+    <p>One example per engine listed. Cards and comparisons use the first configuration. Equipment varies by trim.</p>
+    ${safety.length ? '<p>Overall safety · '+ [...new Set(safety.map(s=>s.stars+'/5'))].join(' or ')+' by configuration</p>' : ''}
+    ${car.evidence ? recallBullet(car) : ""}
+    <details><summary>Sources and test details</summary><ul>${references}${links}</ul>
+      <a href="https://www.nhtsa.gov/vehicle/${car.year}/${encodeURIComponent(car.make)}/${encodeURIComponent(car.model)}" target="_blank" rel="noopener noreferrer">View ${car.year} NHTSA records ↗</a>
+      <br><a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener noreferrer">Check open recalls by VIN ↗</a>
+      <br><a href="https://www.nhtsa.gov/nhtsa-datasets-and-apis" target="_blank" rel="noopener noreferrer">NHTSA report data ↗</a>
+      <p>Check the exact configuration. Safety tests can cover different trims.</p>
+      <a href="https://www.energy.gov/sites/default/files/2022-10/VTO_2021_APR_ANALYSIS_REPORT_FINAL_compliant.pdf#page=24" target="_blank" rel="noopener noreferrer">Vehicle class lifespan study ↗</a>
+      <br><a href="https://www.energy.gov/cmei/vehicles/articles/fotw-1190-june-14-2021-battery-electric-vehicles-have-lower-scheduled" target="_blank" rel="noopener noreferrer">Scheduled maintenance study ↗</a>
+    </details>
+  </div>`;
+}
+
+function classLife(car) {
+  return car.body === "Truck" ? 22.1 : car.body === "SUV" ? 18.6 : 16.2;
+}
+
+function recallBullet(car) {
+  const count = car.report?.recalls;
+  const label = count == null ? "Recall data couldn’t load"
+    : count === 0 ? "No recall campaigns matched"
+    : `${count} recall campaign${count === 1 ? "" : "s"}`;
+  return `<ul class="recall-note"><li>${label} for the ${car.year} model year.</li></ul>`;
+}
+
+const startingPlan = {annualMiles:12000, cityShare:55, gasPrice:3.50, serviceRate:10.1, reserve:0, years:5};
+let plan = {...startingPlan};
+
+function ownershipContext(car) {
+  const field = (key,label,max,step=1) => `<label>${label}
+    <input type="number" required id="${key}" min="${key==="years"?1:0}" max="${max}" step="${step}" value="${plan[key]}"></label>`;
+  return `<div class="planner">
+    <h3>Ownership planning</h3>
+    <p>Estimate running costs for the ${car.year} ${escapeHtml(car.model)}. Adjust the examples to fit your driving.</p>
+    <label>Engine · city/highway MPG
+      <select id="planEngine">${car.engines.map(([name,,,city,hwy],i) =>
+        `<option value="${i}">${escapeHtml(name)} · ${city}/${hwy}</option>`).join("")}</select>
+    </label>
+    <div class="plan-fields">
+      <label>Annual driving
+        <select id="annualMiles">${[5000,7500,10000,12000,15000,20000,25000,30000].map(n =>
+          `<option value="${n}" ${plan.annualMiles === n ? "selected" : ""}>${n.toLocaleString("en-US")} miles</option>`).join("")}</select>
+      </label>
+      ${field("years","Years to keep",30)}
+      ${field("cityShare","City driving (%)",100)}
+      ${field("gasPrice","Fuel ($/gal)",50,0.01)}
+      ${field("serviceRate","Service (¢/mile)",200,0.1)}
+      ${field("reserve","Repair fund ($/mo)",5000,0.01)}
+    </div>
+    <div id="ownershipFigures" aria-live="polite" aria-atomic="true"></div>
+    <p>Service starts at a 2021 conventional-engine benchmark. Adjust for your vehicle. The repair fund is savings you choose. Excludes purchase, financing, insurance, taxes and depreciation.</p>
+    <details><summary>Vehicle class lifespan</summary><p>Historical median from new for this class · ${classLife(car)} years. Individual mileage, condition and service history matter.</p></details>
+    <button type="button" id="resetPlan">Reset estimates</button>
+  </div>`;
+}
+
+function bindPlanner(car) {
+  const panel = byId("quickFacts").querySelector(".planner");
+  const output = byId("ownershipFigures");
+  function refresh() {
+    const invalid = panel.querySelector(":invalid");
+    if (invalid) {
+      output.textContent = invalid.labels[0].textContent.trim() + " · " + invalid.validationMessage;
+      return;
+    }
+    for (const key of Object.keys(plan)) plan[key] = Number(byId(key).value);
+    const [,,,city,highway] = car.engines[byId("planEngine").selectedIndex];
+    const costs = planOwnership(plan,city,highway);
+    output.innerHTML = `<div class="plan-totals"><strong>${money.format(costs.monthly)} / month</strong>
+      <span>${money.format(costs.annual)} / year</span></div>
+      <div class="plan-line">Annual fuel <b>${money.format(costs.fuel)}</b></div>
+      <div class="plan-line">Scheduled service <b>${money.format(costs.service)}</b></div>
+      <div class="plan-line">Repair fund <b>${money.format(costs.repairs)}</b></div>
+      <div class="plan-line horizon">${costs.miles.toLocaleString("en-US")} miles over ${plan.years} ${plan.years===1?"year":"years"} <b>${money.format(costs.total)}</b></div>`;
+  }
+  panel.oninput = refresh;
+  byId("resetPlan").onclick = () => {
+    plan = {...startingPlan};
+    for (const key of Object.keys(plan)) byId(key).value = plan[key];
+    byId("planEngine").selectedIndex = 0;
+    refresh();
+  };
+  refresh();
+}
+
+function configureResearchView(records) {
+  const count = Object.values(records).filter(r => r.safety.length).length;
+  const notice = document.querySelector(".notice");
+  notice.textContent = "AAS 2.0 is an editorial rating. Tap ⓘ for our take on each car. Prices are estimates.";
+  els.searchInput.placeholder = "Try 2025 Honda Pilot or SUV";
+  document.querySelector("#pageCompare .hero-subtitle").textContent =
+    "Compare editorial scores, estimated prices and fuel economy. Each score reflects the vehicle’s class.";
+  document.querySelector("#pageAbout .hero-subtitle").textContent =
+    "AAS 2.0 is our editorial assessment of a car within its class. It reflects our judgment about everyday ownership.";
+  const cards = els.pageAbout.querySelectorAll(".about-card");
+  cards[0].innerHTML = `<h3>How AAS 2.0 works</h3>
+    <p>Reliability 25%, longevity 15%, maintenance and repairs 15%, safety 15%, performance and handling 10%, comfort and technology 10%, fuel efficiency 5% and value for money 5%.</p>
+    <details class="breakdown"><summary>See the calculation</summary>
+      <p>Each category scores up to 10. Multiply each score by its weight, divide the sum by the included weights and round once to one decimal.</p>
+      <p>We double the NHTSA overall stars when the available tests for that model year agree. Otherwise we omit safety and rescale the remaining weights. Check the tested trim.</p>
+      <p>We divide average city and highway MPG by the median for that class and year, multiply by 8 and cap at 10. Each model contributes its first listed engine to the median.</p>
+      <p>Grade thresholds are A+ 9.5, A 9, A− 8.5, B+ 8, B 7.5, B− 7, C 6 and D 5. Below 5 earns F.</p>
+    </details>`;
+  cards[1].innerHTML = `<h3>What’s behind a rating?</h3>
+    <p>We have fuel records for ${rawCars.length} models and overall safety ratings for at least one year of ${count}. Other factors are editorial estimates. We have no verified repair histories.</p>
+    <p>Most judgments apply across a model’s years. Selected powertrain changes have separate assessments. Search filters and quiz answers never change the rating.</p>`;
+  cards[2].querySelector("p").textContent = "Check the exact engine, trim, vehicle history, price and condition. AAS cannot predict an individual vehicle’s lifespan or repair bills.";
+  els.sortSelect.querySelector('[value="reliabilityDesc"]').remove();
+  els.sortSelect.value = "recommended";
+  for (const option of ["safety","reliability","performance"]) els.qPriority.querySelector('[value="'+option+'"]').remove();
+  els.qReliability.closest("label").remove();
+  document.querySelector('[data-filter="reliable"]').remove();
+  els.carModalRatings.closest("section").hidden = true;
+  els.carModalLists.closest("section").hidden = true;
+  els.carModalReasons.closest("section").hidden = true;
 }
 
 function aasDescription(model, car) {
   if (!car) return "Choose a year to see the AutoAdvisor Score.";
 
+  if (car.estimate) {
+    const {aas,grade,summary,group} = car.estimate;
+    return `${car.year} ${model.make} ${model.model} · Editorial AAS ${aas.toFixed(1)}/10 (${grade}) · ${group}. ${summary}`;
+  }
   const ranked = [...car.factors].sort((a, b) => b.score - a.score);
   const best = ranked[0];
   const weakest = ranked[ranked.length - 1];
@@ -233,10 +391,12 @@ function scoreBreakdown(car) {
 function paintLogo(icon, first, second) {
   for (const [selector, car] of [[".blueArc", first], [".whiteArc", second]]) {
     const arc = icon.querySelector(selector);
-    arc.style.opacity = car ? 1 : 0;
-    arc.style.strokeDashoffset = car ? 100 - car.aas * 10 : 100;
+    const score = car?.estimate?.aas ?? car?.aas;
+    arc.style.opacity = Number.isFinite(score) ? 1 : 0;
+    arc.style.strokeDashoffset = Number.isFinite(score) ? 100 - score * 10 : 100;
   }
-  icon.querySelector(".needle").style.transform = `rotate(${first ? 10 - 4 * first.aas : 0}deg)`;
+  const primary = first?.estimate?.aas ?? first?.aas;
+  icon.querySelector(".needle").style.transform = `rotate(${Number.isFinite(primary) ? 10 - 4 * primary : 0}deg)`;
 }
 
 // Use the painted SVG's target values, independent of the header's CSS transitions.
@@ -267,7 +427,7 @@ function refreshLogo() {
     const a = getCompareSelection("A")?.variant;
     const b = getCompareSelection("B")?.variant;
     paintLogo(icon, a || b, a && b && a.id !== b.id ? b : null);
-    els.brandHome.title = a && b && a.id !== b.id
+    els.brandHome.title = !evidence && a && b && a.id !== b.id
       ? `Blue · Car A ${aasScore(a)} / White · Car B ${aasScore(b)}` : "AutoAdvisor home";
   } else {
     paintLogo(icon, !els.pageHome.hidden && suggestions.length === 1 ? suggestions[0] : null);
@@ -281,19 +441,21 @@ function updateGauge(model) {
   const dial = document.querySelector(".dial");
   const car = model && latestVariant(model);
   const name = car && `${car.year} ${model.make} ${model.model}`;
+  const value = car?.estimate?.aas ?? car?.aas;
+  const status = car?.estimate?.label || "Demo";
   dial.disabled = !car;
-  dial.style.setProperty("--score", car ? car.aas * 10 + "%" : "0%");
+  dial.style.setProperty("--score", car ? value * 10 + "%" : "0%");
   document.getElementById("dialValue").textContent = car ? aasScore(car) : "—";
-  dial.querySelector("strong").textContent = car ? "AAS " + letterGrade(car.aas) : "AAS";
+  dial.querySelector("strong").textContent = car ? "AAS " + (car.estimate?.grade ?? letterGrade(value)) : "AAS";
   document.getElementById("dialCaption").textContent = car
-    ? `${name} · Tap the gauge for details.`
-    : "Search for one model to see its demo rating.";
-  dial.setAttribute("aria-label", car ? `Open ${name}, demo AAS ${aasScore(car)} out of 10` : "No model selected");
+    ? `${name} · ${status} AAS. Tap for details.`
+    : "Search for one model to see its score.";
+  dial.setAttribute("aria-label", car ? `Open ${name}, ${status} AAS ${aasScore(car)} out of 10` : "No model selected");
   dial.onclick = car ? () => openCarModal(models.find(item => item.id === model.id), car.year) : null;
 }
 
 function aasPill(model, variant = null, label = "AAS") {
-  const scoreCore = variant ? `${aasScore(variant)}/10 · ${letterGrade(variant.aas)}` : "-";
+  const scoreCore = variant ? `${aasScore(variant)}/10 · ${variant.estimate?.grade ?? letterGrade(variant.aas)}` : "-";
   const scoreText = label ? `${label}: ${scoreCore}` : scoreCore;
   const yearAttr = variant ? ` data-aas-year="${variant.year}"` : "";
   return `
@@ -364,7 +526,11 @@ function populateControls() {
   els.compareB.innerHTML = `<option value="">Select Car B</option>${options}`;
   populateYearSelect(els.compareYearA, [], "Select year");
   populateYearSelect(els.compareYearB, [], "Select year");
-  els.inventoryCount.textContent = models.length;
+  els.inventoryCount.textContent = models.length >= 100 ? "100+" : models.length;
+  if (evidence && models.length >= 100) {
+    els.inventoryCount.parentElement.replaceChildren("Compare editorial ratings, prices and fuel economy across ", els.inventoryCount, " models.");
+    document.title = "AutoAdvisor | Compare 100+ car models";
+  }
 
 }
 
@@ -383,6 +549,7 @@ function applyFilters() {
 function sortModels(list, sort) {
   const sorted = list.slice();
   const sorters = {
+    preview: (a, b) => Number(!!b.base.pilot) - Number(!!a.base.pilot),
     recommended: (a, b) => Number(aasScore(latestVariant(b))) - Number(aasScore(latestVariant(a))),
     priceAsc: (a, b) => Math.min(...a.yearData.map(item => item.priceEstimateMin)) - Math.min(...b.yearData.map(item => item.priceEstimateMin)),
     priceDesc: (a, b) => latestVariant(b).priceEstimateMin - latestVariant(a).priceEstimateMin,
@@ -411,10 +578,9 @@ function renderCards(list) {
     card.setAttribute("role", "button");
     card.setAttribute("aria-label", `View details for ${model.make} ${model.model}`);
     card.innerHTML = `
-      <div class="card-img-wrap">
+      <div class="card-img-wrap studio-preview">
         <img src="${escapeHtml(model.imageUrl)}" alt="${escapeHtml(model.make)} ${escapeHtml(model.model)}" loading="lazy">
         <div class="score-tag">${aasPill(model, latest)}</div>
-        ${model.hasRealPhoto ? "" : `<span class="photo-badge">Photo pending</span>`}
         <button class="favorite-btn ${favorites.has(model.id) ? "active" : ""}" type="button" data-favorite="${model.id}" aria-label="Save ${escapeHtml(model.make)} ${escapeHtml(model.model)} to favorites">♥</button>
       </div>
       <div class="card-body">
@@ -422,8 +588,9 @@ function renderCards(list) {
         <p class="price">${priceRange(latest)}</p>
         <div class="card-stats">
           <div><strong>${displayMpg(latest)}</strong><span>MPG city/hwy</span></div>
-          <div><strong>${latest.reliabilityScore}/10</strong><span>Reliability</span></div>
-          <div><strong>${latest.horsepower}</strong><span>Horsepower</span></div>
+          ${evidence ? `<div><strong>${latest.engines.length}</strong><span>Engines</span></div>`
+            : `<div><strong>${latest.reliabilityScore}/10</strong><span>Reliability</span></div>`}
+          ${evidence ? `<div><strong>${latest.body}</strong><span>Body</span></div>` : `<div><strong>${latest.horsepower}</strong><span>Horsepower</span></div>`}
         </div>
       </div>
     `;
@@ -540,9 +707,9 @@ function getRecommendation(model, answers) {
     }
   }
   if (use === "family") {
-    if (bodyText === "suv") {
+    if (["suv","minivan"].includes(bodyText)) {
       score += 24;
-      reasons.push("SUV layout gives more passenger and cargo flexibility.");
+      reasons.push("This layout offers passenger and cargo flexibility.");
     }
     if (car.ratings?.comfort >= 4) score += 8;
   }
@@ -551,7 +718,7 @@ function getRecommendation(model, answers) {
       score += 22;
       reasons.push("SUV/truck layout is better for outdoor or all-weather use.");
     }
-    if (["Subaru", "Toyota"].includes(model.make)) score += 5;
+    if (!evidence && ["Subaru", "Toyota"].includes(model.make)) score += 5;
   }
   if (use === "work") {
     if (bodyText === "truck") {
@@ -599,12 +766,12 @@ function getRecommendation(model, answers) {
     score += (car.reliabilityScore || 0) * 1.7;
     if ((car.reliabilityScore || 0) >= 8) reasons.push("Good fit for a buyer who cares heavily about reliability.");
   }
-  if (space === "high" && ["SUV", "Truck"].includes(model.body)) {
+  if (space === "high" && ["SUV", "Minivan", "Truck"].includes(model.body)) {
     score += 12;
     reasons.push("Better fit for extra passenger or cargo room.");
   }
 
-  score += Number(aasScore(car)) * 3;
+  if (Number.isFinite(car.aas)) score += car.aas * 3;
   return { model, car, score: Math.max(0, Math.round(score)), reasons: [...new Set(reasons)].slice(0, 4) };
 }
 
@@ -637,7 +804,7 @@ function recommendCars() {
     <article class="card car-card recommend-card" data-year="${car.year}" data-id="${model.id}" tabindex="0" role="button" aria-label="Open ${escapeHtml(model.make)} ${escapeHtml(model.model)} details">
       <div class="recommend-image-block">
         <img src="${escapeHtml(model.imageUrl)}" alt="${escapeHtml(model.make)} ${escapeHtml(model.model)}" loading="lazy">
-        <p class="image-year-note compact">Image shown: 2026 model</p>
+        <p class="image-year-note compact">${imageCaption(model)}</p>
       </div>
       <div>
         <p class="match-score">#${index + 1} match • Match score: ${score}</p>
@@ -660,12 +827,15 @@ function renderCarModalDetails(model, selectedYear) {
   const car = variantForYear(model, selectedYear);
   hideAasPopover();
   remember(car);
-  byId("quickFacts").innerHTML = quickFacts(car);
+  byId("quickFacts").hidden = false;
+  byId("quickFacts").innerHTML = car.evidence ? ownershipContext(car) : quickFacts(car);
+  if (car.evidence) bindPlanner(car);
   if (location.hash.startsWith("#car/")) history.replaceState(null,"",vehicleLink(car));
   const emblem = els.carModalTitle.querySelector("svg") || els.brandHome.querySelector("svg").cloneNode(true);
   paintLogo(emblem, car);
   updateTabIcon(emblem);
   els.carModalTitle.replaceChildren(emblem, `${model.make} ${model.model}`);
+  document.querySelector(".modal-note").textContent = imageCaption(model);
   els.carModalImg.src = model.imageUrl;
   els.carModalImg.alt = `${model.make} ${model.model}`;
   els.carModalScore.innerHTML = `
@@ -680,11 +850,24 @@ function renderCarModalDetails(model, selectedYear) {
       </div>
       <div class="large-score">${aasPill(model, car, "AAS")}</div>
 
-      <details class="breakdown">
+      ${car.estimate ? `<div class="editorial-review">
+        <small>Editorial review · ${escapeHtml(car.estimate.group)} · ${escapeHtml(car.engines[0][0])}</small>
+        <p>${escapeHtml(car.estimate.summary)}</p>
+        <details class="breakdown">
+        <summary>What shapes this score?</summary>
+        ${car.estimate.factors.map(f => `<div class="factor">
+          <span>${f.name}</span><strong>${f.score===null ? "—" : f.score.toFixed(1)+"/10"}</strong>
+          ${f.score===null ? "" : `<meter min="0" max="10" value="${f.score}" aria-label="${f.name}"></meter>`}
+          <small>${escapeHtml(f.input)}</small></div>`).join("")}
+        <p>Ownership ratings are estimates. Safety ratings cover tested configurations only.</p>
+        ${car.engines.length>1 ? `<h4>By engine</h4>${car.estimates.map((e,i)=>`<div class="factor"><span>${escapeHtml(car.engines[i][0])}</span><strong>${e.aas.toFixed(1)} · ${e.grade}</strong></div>`).join("")}` : ""}
+      </details></div>` : ""}
+      ${sourcePanel(car)}
+      ${car.evidence ? "" : `<details class="breakdown">
         <summary>What shapes this score?</summary>
         ${scoreBreakdown(car)}
       </details>
-      <p>Demo estimates only. Safety is a sample rating. Verify specs and crash tests for this year and trim.</p>
+      <p>Demo estimates only. Safety is a sample rating. Verify specs and crash tests for this year and trim.</p>`}
       <button class="btn" id="copyCar" type="button">Copy link</button>
       <input hidden readonly id="linkFallback" aria-label="Vehicle link">
       <a class="btn" target="_blank" rel="noopener noreferrer" href="https://www.google.com/search?q=${encodeURIComponent([car.year, model.make, model.model, "for sale near me"].join(" "))}">Search Google for listings ↗</a>
@@ -707,13 +890,14 @@ function renderCarModalDetails(model, selectedYear) {
     ${factItem("Estimated price", priceRange(car))}
     ${factItem("Body style", car.body)}
     ${factItem("MPG", `${displayMpg(car)} ${car.mpgCity || car.mpgHwy ? "city/hwy" : ""}`)}
-    ${factItem("Horsepower", `${car.horsepower || "—"} hp`)}
-    ${factItem("Reliability", `${car.reliabilityScore || "—"}/10`)}
-    ${factItem("Mileage life", `${car.mileageLife || "—"}+ miles`)}
-    ${factItem("Maintenance", car.maintenanceCost || "Estimated")}
+    ${car.evidence ? "" : factItem("Horsepower", `${car.horsepower || "—"} hp`)}
+    ${factItem("Engine shown", car.engines[0][0])}
+    ${factItem("Transmission", car.engines[0][2])}
+    ${car.evidence ? "" : factItem("Demo reliability", car.reliabilityScore + "/10") + factItem("Demo maintenance", car.maintenanceCost)}
     ${factItem("Favorite", favorites.has(model.id) ? "Saved" : "Not saved")}
   `;
 
+  if (car.evidence) return;
   const ratings = {
     Comfort: car.ratings?.comfort ?? 3,
     Performance: car.ratings?.performance ?? 3,
@@ -744,6 +928,7 @@ function factItem(label, value) {
 }
 
 function listBlock(title, items = []) {
+  if (!items.length) return "";
   return `
     <div>
       <h4>${escapeHtml(title)}</h4>
@@ -824,13 +1009,13 @@ function compareCard(model, car, other) {
     price: (car.priceEstimateMin || car.price) < (other.priceEstimateMin || other.price),
     mpg: avgMpg(car) > avgMpg(other),
     reliability: (car.reliabilityScore || 0) > (other.reliabilityScore || 0),
-    aas: Number(aasScore(car)) > Number(aasScore(other)),
-    lifespan: (car.mileageLife || 0) > (other.mileageLife || 0)
+    aas: !car.estimate && Number(aasScore(car)) > Number(aasScore(other)),
+    lifespan: car.mileageLife && other.mileageLife && car.mileageLife > other.mileageLife
   };
   return `
     <article class="card car-card compare-card" data-id="${model.id}" data-year="${car.year}" tabindex="0" role="button" aria-label="Open details for ${escapeHtml(model.make)} ${escapeHtml(model.model)}">
       <img class="compare-img" src="${escapeHtml(model.imageUrl)}" alt="${escapeHtml(model.make)} ${escapeHtml(model.model)}" loading="lazy">
-      <p class="image-year-note">Image shown: 2026 model</p>
+      <p class="image-year-note">${imageCaption(model)}</p>
       <div class="card-body">
         <h2>${escapeHtml(model.make)} ${escapeHtml(model.model)}</h2>
         <p class="compare-note">${car.year} · View vehicle details →</p>
@@ -838,11 +1023,12 @@ function compareCard(model, car, other) {
           ${compareRow("AAS", `${aasScore(car)}/10`, wins.aas, true, model, car)}
           ${compareRow("Estimated price", priceRange(car), wins.price)}
           ${compareRow("Body", car.body, false)}
-          ${compareRow("MPG", displayMpg(car), wins.mpg)}
-          ${compareRow("Reliability", `${car.reliabilityScore || "—"}/10`, wins.reliability)}
-          ${compareRow("Mileage life", `${car.mileageLife || "—"}+`, wins.lifespan)}
-          ${compareRow("Maintenance", car.maintenanceCost || "Estimated", false)}
-          ${compareRow("Best for", (car.bestFor || []).slice(0, 2).join(", "), false)}
+          ${compareRow("MPG city/hwy", displayMpg(car), wins.mpg)}
+          ${compareRow("Engine shown", car.engines[0][0], false)}
+          ${compareRow("Transmission", car.engines[0][2], false)}
+          ${compareRow("Class median life", classLife(car) + " years", false)}
+          ${evidence ? "" : compareRow("Demo reliability", car.reliabilityScore + "/10", wins.reliability)}
+          ${evidence ? compareRow("Fuel record", car.evidence.fuel.configuration, false) : compareRow("Best for", (car.bestFor || []).slice(0, 2).join(", "), false)}
         </div>
       </div>
     </article>
@@ -1002,12 +1188,66 @@ function bindEvents() {
   els.compareYearB.addEventListener("change", renderCompare);
 }
 
+function showImageDisclosure() {
+  // Older preview pages may already include a hidden disclosure.
+  const existing = byId("imageDisclosure");
+  if (existing) {
+    existing.hidden = false;
+    return;
+  }
+  const heading = els.pageAbout?.querySelector(".about-card:last-child h3");
+  if (!heading) return;
+  const note = document.createElement("p");
+  note.id = "imageDisclosure";
+  note.textContent = "All vehicle images are AI-generated studio illustrations. Each model uses one image across years. Check the year shown in vehicle details and confirm the actual trim, color and equipment with the seller.";
+  heading.after(note);
+}
+
 async function init() {
   try {
-    const response = await fetch("./data/cars.json");
+    const response = await fetch("./data/cars.json", { cache: "no-cache" });
     if (!response.ok) throw new Error("Could not load car data.");
     rawCars = await response.json();
-    models = buildModels(rawCars);
+    if (new URLSearchParams(location.search).get("pilot") !== "0") {
+      const batch = await fetch("./data/pilot.json", { cache: "no-cache" });
+      if (!batch.ok) throw new Error("Could not load pilot models.");
+      const additions = await batch.json();
+      rawCars = importPilot(rawCars, additions);
+      els.sortSelect.add(new Option("New cars first", "preview"), 0);
+      els.sortSelect.value = "preview";
+      document.querySelector(".notice").textContent =
+        "Demo estimates only. Budget filters use starting prices. New models share sample safety, reliability and maintenance ratings.";
+      if (new URLSearchParams(location.search).get("demo") !== "1") {
+        const sources = await fetch("./data/evidence.json", { cache: "no-cache" });
+        if (!sources.ok) throw new Error("Could not load source records.");
+        evidence = await sources.json();
+        const editorial = await fetch("./data/editorial.json", {cache:"no-cache"});
+        if (!editorial.ok) throw new Error("Could not load editorial reviews.");
+        profiles = await editorial.json();
+        try {
+          const snapshot = await fetch("./data/reports.json", { cache: "no-cache" });
+          if (snapshot.ok) reports = await snapshot.json();
+        } catch (error) {
+          console.warn("Safety report snapshot unavailable", error);
+        }
+        configureResearchView(evidence);
+      } else {
+        document.querySelector(".notice").insertAdjacentHTML("beforeend", ' <a href="?pilot=1">Return to sourced records</a>');
+      }
+      const chip = document.createElement("button");
+      chip.type = "button";
+      chip.className = "chip-btn";
+      chip.dataset.filter = "pilot";
+      chip.textContent = "New models";
+      document.querySelector(".quick-filters").prepend(chip);
+      for (const body of ["Convertible","Minivan"]) els.qBody.add(new Option(body,body));
+    }
+    const years = await fetch("./data/years.json", { cache: "no-cache" });
+    if (!years.ok) throw new Error("Could not load vehicle configurations.");
+    configurations = await years.json();
+    showImageDisclosure();
+    // The studio images replace photos at the same paths. Refresh cached thumbnails.
+    models = buildModels(rawCars.map(car => ({ ...car, imageUrl: car.imageUrl + "?v=studio1" })));
     populateControls();
     bindEvents();
     bindExtras();

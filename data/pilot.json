@@ -1,0 +1,2348 @@
+[
+  {
+    "id": "toyota-highlander-2025",
+    "make": "Toyota",
+    "model": "Highlander",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 37000,
+    "priceEstimateMax": 48000,
+    "mpgCity": 22,
+    "mpgHwy": 29,
+    "horsepower": 265,
+    "configuration": {
+      "drive": "AWD",
+      "seats": 8,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Family trips"
+    ],
+    "pros": [
+      "Three rows for passengers"
+    ],
+    "cons": [
+      "Check cargo space with the third row up"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/toyota-highlander.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "toyota-tundra-2025",
+    "make": "Toyota",
+    "model": "Tundra",
+    "body": "Truck",
+    "year": 2025,
+    "priceEstimateMin": 43000,
+    "priceEstimateMax": 57000,
+    "mpgCity": 17,
+    "mpgHwy": 22,
+    "horsepower": 389,
+    "configuration": {
+      "drive": "4WD",
+      "seats": 5,
+      "engine": "V6"
+    },
+    "bestFor": [
+      "Hauling"
+    ],
+    "pros": [
+      "Open bed and crew cab"
+    ],
+    "cons": [
+      "Check parking space and bed length"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/toyota-tundra.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "toyota-sienna-2025",
+    "make": "Toyota",
+    "model": "Sienna",
+    "body": "Minivan",
+    "year": 2025,
+    "priceEstimateMin": 39000,
+    "priceEstimateMax": 51000,
+    "mpgCity": 36,
+    "mpgHwy": 36,
+    "horsepower": 245,
+    "configuration": {
+      "drive": "FWD",
+      "seats": 8,
+      "engine": "4-cylinder hybrid"
+    },
+    "bestFor": [
+      "Families"
+    ],
+    "pros": [
+      "Sliding doors and flexible seating"
+    ],
+    "cons": [
+      "Check seat layout before choosing a trim"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/toyota-sienna.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "toyota-gr-supra-2025",
+    "make": "Toyota",
+    "model": "GR Supra",
+    "body": "Coupe",
+    "year": 2025,
+    "priceEstimateMin": 52000,
+    "priceEstimateMax": 62000,
+    "mpgCity": 23,
+    "mpgHwy": 31,
+    "horsepower": 382,
+    "configuration": {
+      "drive": "RWD",
+      "seats": 2,
+      "engine": "6-cylinder"
+    },
+    "bestFor": [
+      "Sport driving"
+    ],
+    "pros": [
+      "Compact two-seat cabin"
+    ],
+    "cons": [
+      "Limited space for luggage"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/toyota-gr-supra.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "honda-hr-v-2025",
+    "make": "Honda",
+    "model": "HR-V",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 24000,
+    "priceEstimateMax": 30000,
+    "mpgCity": 26,
+    "mpgHwy": 32,
+    "horsepower": 158,
+    "configuration": {
+      "drive": "FWD",
+      "seats": 5,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "City driving"
+    ],
+    "pros": [
+      "Small footprint for parking"
+    ],
+    "cons": [
+      "Less cargo room than a larger SUV"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/honda-hr-v.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "honda-ridgeline-2025",
+    "make": "Honda",
+    "model": "Ridgeline",
+    "body": "Truck",
+    "year": 2025,
+    "priceEstimateMin": 38000,
+    "priceEstimateMax": 46000,
+    "mpgCity": 18,
+    "mpgHwy": 24,
+    "horsepower": 280,
+    "configuration": {
+      "drive": "AWD",
+      "seats": 5,
+      "engine": "V6"
+    },
+    "bestFor": [
+      "Weekend projects"
+    ],
+    "pros": [
+      "Open bed for bulky items"
+    ],
+    "cons": [
+      "Check payload for your specific trim"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/honda-ridgeline.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "ford-ranger-2025",
+    "make": "Ford",
+    "model": "Ranger",
+    "body": "Truck",
+    "year": 2025,
+    "priceEstimateMin": 32000,
+    "priceEstimateMax": 44000,
+    "mpgCity": 20,
+    "mpgHwy": 24,
+    "horsepower": 270,
+    "configuration": {
+      "drive": "4WD",
+      "seats": 5,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Hauling"
+    ],
+    "pros": [
+      "Pickup bed and rear seats"
+    ],
+    "cons": [
+      "Check bed length for your equipment"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/ford-ranger.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "ford-explorer-2025",
+    "make": "Ford",
+    "model": "Explorer",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 38000,
+    "priceEstimateMax": 52000,
+    "mpgCity": 20,
+    "mpgHwy": 29,
+    "horsepower": 300,
+    "configuration": {
+      "drive": "RWD",
+      "seats": 7,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Family trips"
+    ],
+    "pros": [
+      "Extra seating for longer trips"
+    ],
+    "cons": [
+      "Test access to the back row"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/ford-explorer.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "chevrolet-corvette-2025",
+    "make": "Chevrolet",
+    "model": "Corvette",
+    "body": "Coupe",
+    "year": 2025,
+    "priceEstimateMin": 65000,
+    "priceEstimateMax": 86000,
+    "mpgCity": 16,
+    "mpgHwy": 25,
+    "horsepower": 490,
+    "configuration": {
+      "drive": "RWD",
+      "seats": 2,
+      "engine": "V8"
+    },
+    "bestFor": [
+      "Sport driving"
+    ],
+    "pros": [
+      "Low two-seat driving position"
+    ],
+    "cons": [
+      "Check ground clearance on steep driveways"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/chevrolet-corvette.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "chevrolet-tahoe-2025",
+    "make": "Chevrolet",
+    "model": "Tahoe",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 58000,
+    "priceEstimateMax": 76000,
+    "mpgCity": 15,
+    "mpgHwy": 20,
+    "horsepower": 355,
+    "configuration": {
+      "drive": "RWD",
+      "seats": 8,
+      "engine": "V8"
+    },
+    "bestFor": [
+      "Large families"
+    ],
+    "pros": [
+      "Three rows and a large cabin"
+    ],
+    "cons": [
+      "Check garage fit before purchase"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/chevrolet-tahoe.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "chevrolet-colorado-2025",
+    "make": "Chevrolet",
+    "model": "Colorado",
+    "body": "Truck",
+    "year": 2025,
+    "priceEstimateMin": 32000,
+    "priceEstimateMax": 43000,
+    "mpgCity": 18,
+    "mpgHwy": 23,
+    "horsepower": 310,
+    "configuration": {
+      "drive": "4WD",
+      "seats": 5,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Weekend projects"
+    ],
+    "pros": [
+      "Separate cargo bed"
+    ],
+    "cons": [
+      "Check rear passenger space"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/chevrolet-colorado.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "nissan-z-2025",
+    "make": "Nissan",
+    "model": "Z",
+    "body": "Coupe",
+    "year": 2025,
+    "priceEstimateMin": 40000,
+    "priceEstimateMax": 54000,
+    "mpgCity": 19,
+    "mpgHwy": 28,
+    "horsepower": 400,
+    "configuration": {
+      "drive": "RWD",
+      "seats": 2,
+      "engine": "V6"
+    },
+    "bestFor": [
+      "Sport driving"
+    ],
+    "pros": [
+      "Two-seat layout"
+    ],
+    "cons": [
+      "Limited room for passengers"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/nissan-z.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "nissan-pathfinder-2025",
+    "make": "Nissan",
+    "model": "Pathfinder",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 35000,
+    "priceEstimateMax": 48000,
+    "mpgCity": 20,
+    "mpgHwy": 27,
+    "horsepower": 284,
+    "configuration": {
+      "drive": "FWD",
+      "seats": 8,
+      "engine": "V6"
+    },
+    "bestFor": [
+      "Families"
+    ],
+    "pros": [
+      "Third-row seating"
+    ],
+    "cons": [
+      "Check cargo room behind the back row"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/nissan-pathfinder.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "subaru-wrx-2025",
+    "make": "Subaru",
+    "model": "WRX",
+    "body": "Sedan",
+    "year": 2025,
+    "priceEstimateMin": 32000,
+    "priceEstimateMax": 43000,
+    "mpgCity": 19,
+    "mpgHwy": 26,
+    "horsepower": 271,
+    "configuration": {
+      "drive": "AWD",
+      "seats": 5,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Sport driving"
+    ],
+    "pros": [
+      "Four doors and all-wheel drive"
+    ],
+    "cons": [
+      "Try the ride on uneven pavement"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/subaru-wrx.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "subaru-impreza-2025",
+    "make": "Subaru",
+    "model": "Impreza",
+    "body": "Hatchback",
+    "year": 2025,
+    "priceEstimateMin": 23000,
+    "priceEstimateMax": 30000,
+    "mpgCity": 27,
+    "mpgHwy": 34,
+    "horsepower": 152,
+    "configuration": {
+      "drive": "AWD",
+      "seats": 5,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Commuting"
+    ],
+    "pros": [
+      "Hatchback cargo access"
+    ],
+    "cons": [
+      "Check clearance for rough roads"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/subaru-impreza.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "mazda-cx-50-2025",
+    "make": "Mazda",
+    "model": "CX-50",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 30000,
+    "priceEstimateMax": 42000,
+    "mpgCity": 25,
+    "mpgHwy": 31,
+    "horsepower": 187,
+    "configuration": {
+      "drive": "AWD",
+      "seats": 5,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Outdoor trips"
+    ],
+    "pros": [
+      "All-wheel drive and cargo space"
+    ],
+    "cons": [
+      "Check rear visibility"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/mazda-cx-50.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "kia-telluride-2025",
+    "make": "Kia",
+    "model": "Telluride",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 36000,
+    "priceEstimateMax": 50000,
+    "mpgCity": 20,
+    "mpgHwy": 26,
+    "horsepower": 291,
+    "configuration": {
+      "drive": "FWD",
+      "seats": 8,
+      "engine": "V6"
+    },
+    "bestFor": [
+      "Families"
+    ],
+    "pros": [
+      "Three rows for passengers"
+    ],
+    "cons": [
+      "Check parking space"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/kia-telluride.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "hyundai-santa-fe-2025",
+    "make": "Hyundai",
+    "model": "Santa Fe",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 34000,
+    "priceEstimateMax": 46000,
+    "mpgCity": 20,
+    "mpgHwy": 29,
+    "horsepower": 277,
+    "configuration": {
+      "drive": "FWD",
+      "seats": 7,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Family trips"
+    ],
+    "pros": [
+      "Flexible second and third rows"
+    ],
+    "cons": [
+      "Check headroom in the last row"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/hyundai-santa-fe.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "jeep-grand-cherokee-2025",
+    "make": "Jeep",
+    "model": "Grand Cherokee",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 36000,
+    "priceEstimateMax": 52000,
+    "mpgCity": 19,
+    "mpgHwy": 26,
+    "horsepower": 293,
+    "configuration": {
+      "drive": "4WD",
+      "seats": 5,
+      "engine": "V6"
+    },
+    "bestFor": [
+      "Outdoor trips"
+    ],
+    "pros": [
+      "Room for passenger gear"
+    ],
+    "cons": [
+      "Check fuel costs for long commutes"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/jeep-grand-cherokee.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "bmw-x5-2025",
+    "make": "BMW",
+    "model": "X5",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 62000,
+    "priceEstimateMax": 78000,
+    "mpgCity": 23,
+    "mpgHwy": 27,
+    "horsepower": 375,
+    "configuration": {
+      "drive": "AWD",
+      "seats": 5,
+      "engine": "6-cylinder"
+    },
+    "bestFor": [
+      "Road trips"
+    ],
+    "pros": [
+      "Spacious two-row cabin"
+    ],
+    "cons": [
+      "Budget for upkeep"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/bmw-x5.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "mercedes-benz-c-300-2025",
+    "make": "Mercedes-Benz",
+    "model": "C 300",
+    "body": "Sedan",
+    "year": 2025,
+    "priceEstimateMin": 46000,
+    "priceEstimateMax": 56000,
+    "mpgCity": 25,
+    "mpgHwy": 35,
+    "horsepower": 255,
+    "configuration": {
+      "drive": "RWD",
+      "seats": 5,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Commuting"
+    ],
+    "pros": [
+      "Four doors and a compact shape"
+    ],
+    "cons": [
+      "Check rear legroom"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/mercedes-benz-c-300.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "mercedes-benz-glc-300-2025",
+    "make": "Mercedes-Benz",
+    "model": "GLC 300",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 48000,
+    "priceEstimateMax": 62000,
+    "mpgCity": 24,
+    "mpgHwy": 32,
+    "horsepower": 255,
+    "configuration": {
+      "drive": "RWD",
+      "seats": 5,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Road trips"
+    ],
+    "pros": [
+      "Upright seating and cargo access"
+    ],
+    "cons": [
+      "Review equipment by trim"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/mercedes-benz-glc-300.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "audi-a3-2025",
+    "make": "Audi",
+    "model": "A3",
+    "body": "Sedan",
+    "year": 2025,
+    "priceEstimateMin": 36000,
+    "priceEstimateMax": 45000,
+    "mpgCity": 24,
+    "mpgHwy": 34,
+    "horsepower": 201,
+    "configuration": {
+      "drive": "AWD",
+      "seats": 5,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "City driving"
+    ],
+    "pros": [
+      "Compact sedan footprint"
+    ],
+    "cons": [
+      "Check rear-seat fit"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/audi-a3.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "audi-q5-2025",
+    "make": "Audi",
+    "model": "Q5",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 45000,
+    "priceEstimateMax": 58000,
+    "mpgCity": 22,
+    "mpgHwy": 30,
+    "horsepower": 268,
+    "configuration": {
+      "drive": "AWD",
+      "seats": 5,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Family trips"
+    ],
+    "pros": [
+      "Versatile cargo area"
+    ],
+    "cons": [
+      "Review maintenance costs"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/audi-q5.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "porsche-911-2025",
+    "make": "Porsche",
+    "model": "911",
+    "body": "Coupe",
+    "year": 2025,
+    "priceEstimateMin": 120000,
+    "priceEstimateMax": 150000,
+    "mpgCity": 18,
+    "mpgHwy": 25,
+    "horsepower": 388,
+    "configuration": {
+      "drive": "RWD",
+      "seats": 4,
+      "engine": "6-cylinder"
+    },
+    "bestFor": [
+      "Sport driving"
+    ],
+    "pros": [
+      "Compact coupe profile"
+    ],
+    "cons": [
+      "Check rear-seat availability"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/porsche-911.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "volvo-xc60-2025",
+    "make": "Volvo",
+    "model": "XC60",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 45000,
+    "priceEstimateMax": 58000,
+    "mpgCity": 23,
+    "mpgHwy": 30,
+    "horsepower": 247,
+    "configuration": {
+      "drive": "AWD",
+      "seats": 5,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Commuting"
+    ],
+    "pros": [
+      "Two rows and flexible storage"
+    ],
+    "cons": [
+      "Review equipment by trim"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/volvo-xc60.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "gmc-sierra-1500-2025",
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "body": "Truck",
+    "year": 2025,
+    "priceEstimateMin": 43000,
+    "priceEstimateMax": 67000,
+    "mpgCity": 15,
+    "mpgHwy": 19,
+    "horsepower": 355,
+    "configuration": {
+      "drive": "4WD",
+      "seats": 5,
+      "engine": "V8"
+    },
+    "bestFor": [
+      "Hauling"
+    ],
+    "pros": [
+      "Crew cab and cargo bed"
+    ],
+    "cons": [
+      "Check towing equipment and garage length"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/gmc-sierra-1500.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "ram-1500-2025",
+    "make": "Ram",
+    "model": "1500",
+    "body": "Truck",
+    "year": 2025,
+    "priceEstimateMin": 42000,
+    "priceEstimateMax": 63000,
+    "mpgCity": 17,
+    "mpgHwy": 24,
+    "horsepower": 420,
+    "configuration": {
+      "drive": "4WD",
+      "seats": 5,
+      "engine": "6-cylinder"
+    },
+    "bestFor": [
+      "Work trips"
+    ],
+    "pros": [
+      "Open bed for tools and equipment"
+    ],
+    "cons": [
+      "Check parking space"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/ram-1500.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "lexus-nx-2025",
+    "make": "Lexus",
+    "model": "NX",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 41000,
+    "priceEstimateMax": 53000,
+    "mpgCity": 21,
+    "mpgHwy": 28,
+    "horsepower": 275,
+    "configuration": {
+      "drive": "AWD",
+      "seats": 5,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Commuting"
+    ],
+    "pros": [
+      "Two-row SUV layout"
+    ],
+    "cons": [
+      "Check cargo room for bulky items"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/lexus-nx.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "toyota-tacoma-2025",
+    "make": "Toyota",
+    "model": "Tacoma",
+    "body": "Truck",
+    "year": 2025,
+    "priceEstimateMin": 32000,
+    "priceEstimateMax": 42000,
+    "mpgCity": 20,
+    "mpgHwy": 25,
+    "horsepower": 278,
+    "configuration": {
+      "drive": "4WD",
+      "seats": 5,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Hauling"
+    ],
+    "pros": [
+      "Open bed for bulky gear"
+    ],
+    "cons": [
+      "Check rear-seat space"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/toyota-tacoma.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "toyota-4runner-2025",
+    "make": "Toyota",
+    "model": "4Runner",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 40000,
+    "priceEstimateMax": 51000,
+    "mpgCity": 19,
+    "mpgHwy": 25,
+    "horsepower": 278,
+    "configuration": {
+      "drive": "4WD",
+      "seats": 5,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Outdoor trips"
+    ],
+    "pros": [
+      "Room for outdoor gear"
+    ],
+    "cons": [
+      "Higher fuel use"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/toyota-4runner.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "toyota-prius-2025",
+    "make": "Toyota",
+    "model": "Prius",
+    "body": "Hatchback",
+    "year": 2025,
+    "priceEstimateMin": 25000,
+    "priceEstimateMax": 32000,
+    "mpgCity": 55,
+    "mpgHwy": 54,
+    "horsepower": 194,
+    "configuration": {
+      "drive": "FWD",
+      "seats": 5,
+      "engine": "4-cylinder hybrid"
+    },
+    "bestFor": [
+      "Commuting"
+    ],
+    "pros": [
+      "Low fuel use"
+    ],
+    "cons": [
+      "Check rear headroom"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/toyota-prius.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "toyota-gr86-2025",
+    "make": "Toyota",
+    "model": "GR86",
+    "body": "Coupe",
+    "year": 2025,
+    "priceEstimateMin": 27000,
+    "priceEstimateMax": 34000,
+    "mpgCity": 20,
+    "mpgHwy": 27,
+    "horsepower": 228,
+    "configuration": {
+      "drive": "RWD",
+      "seats": 4,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Sport driving"
+    ],
+    "pros": [
+      "Compact proportions"
+    ],
+    "cons": [
+      "Small rear seats"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/toyota-gr86.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "honda-pilot-2025",
+    "make": "Honda",
+    "model": "Pilot",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 35500,
+    "priceEstimateMax": 46000,
+    "mpgCity": 19,
+    "mpgHwy": 26,
+    "horsepower": 285,
+    "configuration": {
+      "drive": "FWD",
+      "seats": 8,
+      "engine": "V6"
+    },
+    "bestFor": [
+      "Families"
+    ],
+    "pros": [
+      "Three rows of seats"
+    ],
+    "cons": [
+      "Large parking footprint"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/honda-pilot.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "honda-odyssey-2025",
+    "make": "Honda",
+    "model": "Odyssey",
+    "body": "Minivan",
+    "year": 2025,
+    "priceEstimateMin": 36500,
+    "priceEstimateMax": 45000,
+    "mpgCity": 19,
+    "mpgHwy": 28,
+    "horsepower": 280,
+    "configuration": {
+      "drive": "FWD",
+      "seats": 8,
+      "engine": "V6"
+    },
+    "bestFor": [
+      "Families"
+    ],
+    "pros": [
+      "Sliding doors for tight spaces"
+    ],
+    "cons": [
+      "Check garage clearance"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/honda-odyssey.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "ford-bronco-2025",
+    "make": "Ford",
+    "model": "Bronco",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 36500,
+    "priceEstimateMax": 48000,
+    "mpgCity": 18,
+    "mpgHwy": 21,
+    "horsepower": 275,
+    "configuration": {
+      "drive": "4WD",
+      "seats": 5,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Outdoor trips"
+    ],
+    "pros": [
+      "Upright cabin"
+    ],
+    "cons": [
+      "Check highway noise"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/ford-bronco.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "mazda-mx-5-miata-2025",
+    "make": "Mazda",
+    "model": "MX-5 Miata",
+    "body": "Convertible",
+    "year": 2025,
+    "priceEstimateMin": 27000,
+    "priceEstimateMax": 34500,
+    "mpgCity": 26,
+    "mpgHwy": 34,
+    "horsepower": 181,
+    "configuration": {
+      "drive": "RWD",
+      "seats": 2,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Weekend drives"
+    ],
+    "pros": [
+      "Open-top driving"
+    ],
+    "cons": [
+      "Limited luggage space"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/mazda-mx-5-miata.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "bmw-330i-2025",
+    "make": "BMW",
+    "model": "330i",
+    "body": "Sedan",
+    "year": 2025,
+    "priceEstimateMin": 37000,
+    "priceEstimateMax": 48500,
+    "mpgCity": 28,
+    "mpgHwy": 35,
+    "horsepower": 255,
+    "configuration": {
+      "drive": "RWD",
+      "seats": 5,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Commuting"
+    ],
+    "pros": [
+      "Four-door practicality"
+    ],
+    "cons": [
+      "Budget for maintenance"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/bmw-330i.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "jeep-wrangler-2025",
+    "make": "Jeep",
+    "model": "Wrangler",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 33000,
+    "priceEstimateMax": 44500,
+    "mpgCity": 17,
+    "mpgHwy": 23,
+    "horsepower": 285,
+    "configuration": {
+      "drive": "4WD",
+      "seats": 5,
+      "engine": "V6"
+    },
+    "bestFor": [
+      "Outdoor trips"
+    ],
+    "pros": [
+      "Upright seating"
+    ],
+    "cons": [
+      "Higher fuel use"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/jeep-wrangler.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true
+  },
+  {
+    "id": "toyota-corolla-cross-2025",
+    "make": "Toyota",
+    "model": "Corolla Cross",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 23500,
+    "priceEstimateMax": 32000,
+    "horsepower": 169,
+    "configuration": {
+      "drive": "FWD",
+      "seats": 5,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Errands"
+    ],
+    "pros": [
+      "Easy to park"
+    ],
+    "cons": [
+      "Check back seat space"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/toyota-corolla-cross.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 31,
+    "mpgHwy": 33
+  },
+  {
+    "id": "toyota-crown-2025",
+    "make": "Toyota",
+    "model": "Crown",
+    "body": "Sedan",
+    "year": 2025,
+    "priceEstimateMin": 41000,
+    "priceEstimateMax": 55000,
+    "horsepower": 236,
+    "configuration": {
+      "drive": "AWD",
+      "seats": 5,
+      "engine": "4-cylinder hybrid"
+    },
+    "bestFor": [
+      "Commuting"
+    ],
+    "pros": [
+      "Raised seating position"
+    ],
+    "cons": [
+      "Check rear headroom"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/toyota-crown.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 29,
+    "mpgHwy": 32
+  },
+  {
+    "id": "toyota-sequoia-2025",
+    "make": "Toyota",
+    "model": "Sequoia",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 62000,
+    "priceEstimateMax": 82000,
+    "horsepower": 437,
+    "configuration": {
+      "drive": "4WD",
+      "seats": 8,
+      "engine": "6-cylinder hybrid"
+    },
+    "bestFor": [
+      "Towing"
+    ],
+    "pros": [
+      "Room for a large family"
+    ],
+    "cons": [
+      "Check garage clearance"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/toyota-sequoia.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 19,
+    "mpgHwy": 22
+  },
+  {
+    "id": "toyota-grand-highlander-2025",
+    "make": "Toyota",
+    "model": "Grand Highlander",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 41000,
+    "priceEstimateMax": 56000,
+    "horsepower": 265,
+    "configuration": {
+      "drive": "AWD",
+      "seats": 8,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Family trips"
+    ],
+    "pros": [
+      "Usable third row"
+    ],
+    "cons": [
+      "Large turning circle"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/toyota-grand-highlander.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 21,
+    "mpgHwy": 27
+  },
+  {
+    "id": "honda-passport-2025",
+    "make": "Honda",
+    "model": "Passport",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 42000,
+    "priceEstimateMax": 50000,
+    "horsepower": 280,
+    "configuration": {
+      "drive": "AWD",
+      "seats": 5,
+      "engine": "6-cylinder"
+    },
+    "bestFor": [
+      "Outdoor trips"
+    ],
+    "pros": [
+      "Space for camping gear"
+    ],
+    "cons": [
+      "No third row"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/honda-passport.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 19,
+    "mpgHwy": 24
+  },
+  {
+    "id": "mazda-cx-90-2025",
+    "make": "Mazda",
+    "model": "CX-90",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 38000,
+    "priceEstimateMax": 57000,
+    "horsepower": 280,
+    "configuration": {
+      "drive": "AWD",
+      "seats": 8,
+      "engine": "6-cylinder"
+    },
+    "bestFor": [
+      "Family trips"
+    ],
+    "pros": [
+      "Three seating rows"
+    ],
+    "cons": [
+      "Check third row access"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/mazda-cx-90.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 24,
+    "mpgHwy": 28
+  },
+  {
+    "id": "mazda-cx-70-2025",
+    "make": "Mazda",
+    "model": "CX-70",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 40000,
+    "priceEstimateMax": 57000,
+    "horsepower": 280,
+    "configuration": {
+      "drive": "AWD",
+      "seats": 5,
+      "engine": "6-cylinder"
+    },
+    "bestFor": [
+      "Road trips"
+    ],
+    "pros": [
+      "Wide cargo area"
+    ],
+    "cons": [
+      "Only two rows"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/mazda-cx-70.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 23,
+    "mpgHwy": 28
+  },
+  {
+    "id": "hyundai-kona-2025",
+    "make": "Hyundai",
+    "model": "Kona",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 24000,
+    "priceEstimateMax": 34000,
+    "horsepower": 147,
+    "configuration": {
+      "drive": "FWD",
+      "seats": 5,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "City driving"
+    ],
+    "pros": [
+      "Short footprint"
+    ],
+    "cons": [
+      "Check cargo depth"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/hyundai-kona.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 26,
+    "mpgHwy": 32
+  },
+  {
+    "id": "hyundai-palisade-2025",
+    "make": "Hyundai",
+    "model": "Palisade",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 37000,
+    "priceEstimateMax": 55000,
+    "horsepower": 291,
+    "configuration": {
+      "drive": "FWD",
+      "seats": 8,
+      "engine": "6-cylinder"
+    },
+    "bestFor": [
+      "Family trips"
+    ],
+    "pros": [
+      "Three seating rows"
+    ],
+    "cons": [
+      "Check parking space"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/hyundai-palisade.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 19,
+    "mpgHwy": 26
+  },
+  {
+    "id": "hyundai-santa-cruz-2025",
+    "make": "Hyundai",
+    "model": "Santa Cruz",
+    "body": "Truck",
+    "year": 2025,
+    "priceEstimateMin": 28000,
+    "priceEstimateMax": 43000,
+    "horsepower": 191,
+    "configuration": {
+      "drive": "FWD",
+      "seats": 5,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Weekend trips"
+    ],
+    "pros": [
+      "Open bed for messy gear"
+    ],
+    "cons": [
+      "Short pickup bed"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/hyundai-santa-cruz.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 22,
+    "mpgHwy": 30
+  },
+  {
+    "id": "kia-carnival-2025",
+    "make": "Kia",
+    "model": "Carnival",
+    "body": "Minivan",
+    "year": 2025,
+    "priceEstimateMin": 37000,
+    "priceEstimateMax": 53000,
+    "horsepower": 287,
+    "configuration": {
+      "drive": "FWD",
+      "seats": 8,
+      "engine": "6-cylinder"
+    },
+    "bestFor": [
+      "Families"
+    ],
+    "pros": [
+      "Sliding rear doors"
+    ],
+    "cons": [
+      "Check garage depth"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/kia-carnival.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 18,
+    "mpgHwy": 26
+  },
+  {
+    "id": "kia-sorento-2025",
+    "make": "Kia",
+    "model": "Sorento",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 32000,
+    "priceEstimateMax": 49000,
+    "horsepower": 191,
+    "configuration": {
+      "drive": "FWD",
+      "seats": 7,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Family trips"
+    ],
+    "pros": [
+      "Flexible seating"
+    ],
+    "cons": [
+      "Check third row legroom"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/kia-sorento.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 23,
+    "mpgHwy": 31
+  },
+  {
+    "id": "kia-seltos-2025",
+    "make": "Kia",
+    "model": "Seltos",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 25000,
+    "priceEstimateMax": 32000,
+    "horsepower": 146,
+    "configuration": {
+      "drive": "AWD",
+      "seats": 5,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Commuting"
+    ],
+    "pros": [
+      "Compact proportions"
+    ],
+    "cons": [
+      "Check rear seat space"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/kia-seltos.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 24,
+    "mpgHwy": 27
+  },
+  {
+    "id": "kia-k4-2025",
+    "make": "Kia",
+    "model": "K4",
+    "body": "Sedan",
+    "year": 2025,
+    "priceEstimateMin": 22000,
+    "priceEstimateMax": 30000,
+    "horsepower": 147,
+    "configuration": {
+      "drive": "FWD",
+      "seats": 5,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Daily commuting"
+    ],
+    "pros": [
+      "Separate trunk"
+    ],
+    "cons": [
+      "Check rear visibility"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/kia-k4.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 29,
+    "mpgHwy": 39
+  },
+  {
+    "id": "nissan-frontier-2025",
+    "make": "Nissan",
+    "model": "Frontier",
+    "body": "Truck",
+    "year": 2025,
+    "priceEstimateMin": 33000,
+    "priceEstimateMax": 49000,
+    "horsepower": 310,
+    "configuration": {
+      "drive": "4WD",
+      "seats": 5,
+      "engine": "6-cylinder"
+    },
+    "bestFor": [
+      "Hauling"
+    ],
+    "pros": [
+      "Open cargo bed"
+    ],
+    "cons": [
+      "Check cab space"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/nissan-frontier.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 17,
+    "mpgHwy": 21
+  },
+  {
+    "id": "nissan-murano-2025",
+    "make": "Nissan",
+    "model": "Murano",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 41000,
+    "priceEstimateMax": 51000,
+    "horsepower": 241,
+    "configuration": {
+      "drive": "AWD",
+      "seats": 5,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Road trips"
+    ],
+    "pros": [
+      "Two spacious rows"
+    ],
+    "cons": [
+      "No third row"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/nissan-murano.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 22,
+    "mpgHwy": 27
+  },
+  {
+    "id": "nissan-kicks-2025",
+    "make": "Nissan",
+    "model": "Kicks",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 22000,
+    "priceEstimateMax": 30000,
+    "horsepower": 141,
+    "configuration": {
+      "drive": "FWD",
+      "seats": 5,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "City driving"
+    ],
+    "pros": [
+      "Small footprint"
+    ],
+    "cons": [
+      "Check highway acceleration"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/nissan-kicks.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 28,
+    "mpgHwy": 35
+  },
+  {
+    "id": "subaru-ascent-2025",
+    "make": "Subaru",
+    "model": "Ascent",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 39000,
+    "priceEstimateMax": 51000,
+    "horsepower": 260,
+    "configuration": {
+      "drive": "AWD",
+      "seats": 8,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Families"
+    ],
+    "pros": [
+      "Three rows of seats"
+    ],
+    "cons": [
+      "Check cargo space with all seats up"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/subaru-ascent.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 20,
+    "mpgHwy": 26
+  },
+  {
+    "id": "subaru-brz-2025",
+    "make": "Subaru",
+    "model": "BRZ",
+    "body": "Coupe",
+    "year": 2025,
+    "priceEstimateMin": 32000,
+    "priceEstimateMax": 39000,
+    "horsepower": 228,
+    "configuration": {
+      "drive": "RWD",
+      "seats": 4,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Sport driving"
+    ],
+    "pros": [
+      "Low driving position"
+    ],
+    "cons": [
+      "Small rear seats"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/subaru-brz.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 21,
+    "mpgHwy": 30
+  },
+  {
+    "id": "ford-maverick-2025",
+    "make": "Ford",
+    "model": "Maverick",
+    "body": "Truck",
+    "year": 2025,
+    "priceEstimateMin": 27000,
+    "priceEstimateMax": 41000,
+    "horsepower": 191,
+    "configuration": {
+      "drive": "FWD",
+      "seats": 5,
+      "engine": "4-cylinder hybrid"
+    },
+    "bestFor": [
+      "Errands"
+    ],
+    "pros": [
+      "Compact pickup bed"
+    ],
+    "cons": [
+      "Check payload limits"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/ford-maverick.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 42,
+    "mpgHwy": 35
+  },
+  {
+    "id": "ford-expedition-2025",
+    "make": "Ford",
+    "model": "Expedition",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 62000,
+    "priceEstimateMax": 87000,
+    "horsepower": 400,
+    "configuration": {
+      "drive": "4WD",
+      "seats": 8,
+      "engine": "6-cylinder"
+    },
+    "bestFor": [
+      "Family trips"
+    ],
+    "pros": [
+      "Three seating rows"
+    ],
+    "cons": [
+      "Large parking footprint"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/ford-expedition.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 15,
+    "mpgHwy": 22
+  },
+  {
+    "id": "chevrolet-trax-2025",
+    "make": "Chevrolet",
+    "model": "Trax",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 21000,
+    "priceEstimateMax": 27000,
+    "horsepower": 137,
+    "configuration": {
+      "drive": "FWD",
+      "seats": 5,
+      "engine": "3-cylinder"
+    },
+    "bestFor": [
+      "City driving"
+    ],
+    "pros": [
+      "Compact size"
+    ],
+    "cons": [
+      "Check passing power"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/chevrolet-trax.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 28,
+    "mpgHwy": 32
+  },
+  {
+    "id": "chevrolet-traverse-2025",
+    "make": "Chevrolet",
+    "model": "Traverse",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 41000,
+    "priceEstimateMax": 57000,
+    "horsepower": 328,
+    "configuration": {
+      "drive": "FWD",
+      "seats": 8,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Family trips"
+    ],
+    "pros": [
+      "Three seating rows"
+    ],
+    "cons": [
+      "Check parking space"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/chevrolet-traverse.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 20,
+    "mpgHwy": 27
+  },
+  {
+    "id": "chevrolet-suburban-2025",
+    "make": "Chevrolet",
+    "model": "Suburban",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 63000,
+    "priceEstimateMax": 88000,
+    "horsepower": 355,
+    "configuration": {
+      "drive": "4WD",
+      "seats": 8,
+      "engine": "8-cylinder"
+    },
+    "bestFor": [
+      "Family trips"
+    ],
+    "pros": [
+      "Large cargo area"
+    ],
+    "cons": [
+      "Long wheelbase"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/chevrolet-suburban.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 14,
+    "mpgHwy": 19
+  },
+  {
+    "id": "volkswagen-atlas-2025",
+    "make": "Volkswagen",
+    "model": "Atlas",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 39000,
+    "priceEstimateMax": 55000,
+    "horsepower": 269,
+    "configuration": {
+      "drive": "AWD",
+      "seats": 7,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Families"
+    ],
+    "pros": [
+      "Flexible seating"
+    ],
+    "cons": [
+      "Check garage space"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/volkswagen-atlas.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 19,
+    "mpgHwy": 26
+  },
+  {
+    "id": "volkswagen-taos-2025",
+    "make": "Volkswagen",
+    "model": "Taos",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 25000,
+    "priceEstimateMax": 36000,
+    "horsepower": 174,
+    "configuration": {
+      "drive": "FWD",
+      "seats": 5,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Daily commuting"
+    ],
+    "pros": [
+      "Compact proportions"
+    ],
+    "cons": [
+      "Check cargo height"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/volkswagen-taos.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 28,
+    "mpgHwy": 36
+  },
+  {
+    "id": "lexus-gx-2025",
+    "make": "Lexus",
+    "model": "GX",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 65000,
+    "priceEstimateMax": 82000,
+    "horsepower": 349,
+    "configuration": {
+      "drive": "4WD",
+      "seats": 7,
+      "engine": "6-cylinder"
+    },
+    "bestFor": [
+      "Outdoor trips"
+    ],
+    "pros": [
+      "Four wheel drive"
+    ],
+    "cons": [
+      "High step in"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/lexus-gx.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 15,
+    "mpgHwy": 21
+  },
+  {
+    "id": "acura-mdx-2025",
+    "make": "Acura",
+    "model": "MDX",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 52000,
+    "priceEstimateMax": 72000,
+    "horsepower": 290,
+    "configuration": {
+      "drive": "AWD",
+      "seats": 7,
+      "engine": "6-cylinder"
+    },
+    "bestFor": [
+      "Families"
+    ],
+    "pros": [
+      "Flexible seating"
+    ],
+    "cons": [
+      "Check third row legroom"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/acura-mdx.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 19,
+    "mpgHwy": 25
+  },
+  {
+    "id": "bmw-x3-2025",
+    "make": "BMW",
+    "model": "X3",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 51000,
+    "priceEstimateMax": 67000,
+    "horsepower": 255,
+    "configuration": {
+      "drive": "AWD",
+      "seats": 5,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Road trips"
+    ],
+    "pros": [
+      "Two rows and a cargo hatch"
+    ],
+    "cons": [
+      "Check options pricing"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/bmw-x3.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 27,
+    "mpgHwy": 33
+  },
+  {
+    "id": "audi-q7-2025",
+    "make": "Audi",
+    "model": "Q7",
+    "body": "SUV",
+    "year": 2025,
+    "priceEstimateMin": 61000,
+    "priceEstimateMax": 82000,
+    "horsepower": 261,
+    "configuration": {
+      "drive": "AWD",
+      "seats": 7,
+      "engine": "4-cylinder"
+    },
+    "bestFor": [
+      "Families"
+    ],
+    "pros": [
+      "Three seating rows"
+    ],
+    "cons": [
+      "Check cargo space behind third row"
+    ],
+    "commonIssues": [
+      "Confirm the trim and service history."
+    ],
+    "imageUrl": "images/pilot/audi-q7.webp",
+    "imageModelYear": 2025,
+    "imageStyle": "AI studio render",
+    "hasRealPhoto": false,
+    "pilot": true,
+    "mpgCity": 20,
+    "mpgHwy": 26
+  }
+]
