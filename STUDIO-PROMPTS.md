@@ -1,6 +1,6 @@
 # Studio image prompts
 
-AA-108 · December 15, 2026 · Local preview
+AA-108 · December 15, 2026 · Studio illustrations
 
 Generated individually with the built-in OpenAI image tool from text only. Each illustration represents one model year. These prompts document the 36 replacements and 30 additions. See [the full inventory](IMAGE-RIGHTS.csv) for all 105 images.
 

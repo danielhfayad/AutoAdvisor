@@ -1,6 +1,6 @@
 # AutoAdvisor Score · Design brief
 
-December 15, 2026 · Planned work · AA-107, AA-111 and AA-112
+December 15, 2026 · Release notes · AA-107, AA-111 and AA-112
 
 **What does AAS answer?** How good is this model year compared with similar cars? Overall quality comes first. Dependability and value for money matter to shoppers across budgets.
 
@@ -15,13 +15,13 @@ December 15, 2026 · Planned work · AA-107, AA-111 and AA-112
 
 ## Coverage and limitations
 
-All 105 profiles are in the local preview. Across 1,072 model years, MPG and matched safety data can change. Most other inputs are model-wide. Selected editorial adjustments reflect the [2018 Accord](https://hondanews.com/en-US/releases/2018-honda-accord-press-kit-powertrain), [2025 Camry](https://pressroom.toyota.com/toyota-camry-goes-exclusively-hybrid-plus-a-new-look-and-more-technology/), [2022 Tundra](https://pressroom.toyota.com/absolute-powerhouse-next-generation-2022-toyota-tundra/) and [2021 Sienna](https://pressroom.toyota.com/toyota-launches-all-new-2021-sienna-to-suit-a-variety-of-lifestyles/). Manufacturer references identify changes. AutoAdvisor assigns the points.
+All 105 profiles are live. Across 1,072 model years, MPG and matched safety data can change. Most other inputs are model-wide. Selected editorial adjustments reflect the [2018 Accord](https://hondanews.com/en-US/releases/2018-honda-accord-press-kit-powertrain), [2025 Camry](https://pressroom.toyota.com/toyota-camry-goes-exclusively-hybrid-plus-a-new-look-and-more-technology/), [2022 Tundra](https://pressroom.toyota.com/absolute-powerhouse-next-generation-2022-toyota-tundra/) and [2021 Sienna](https://pressroom.toyota.com/toyota-launches-all-new-2021-sienna-to-suit-a-variety-of-lifestyles/). Manufacturer references identify changes. AutoAdvisor assigns the points.
 
-Latest grades cluster in A and B. No minimum grade or distribution target is enforced. Review five comparable model years before release and check whether the differences help shoppers.
+Latest grades cluster in A and B. No minimum grade or distribution target is enforced. Review five comparable model years and check whether the differences help shoppers.
 
 ## Reliability source review
 
-The expanded preview has 99 models with a 2023 entry. The [2026 J.D. Power dependability study](https://www.jdpower.com/business/press-releases/2026-us-vehicle-dependability-study-vds) covers 2023 vehicles after three years. Year overlap alone does not establish a match or grant permission to republish results.
+The catalog has 99 models with a 2023 entry. The [2026 J.D. Power dependability study](https://www.jdpower.com/business/press-releases/2026-us-vehicle-dependability-study-vds) covers 2023 vehicles after three years. Year overlap alone does not establish a match or grant permission to republish results.
 
 [Safety reports](DATA-SOURCES.md) help shoppers investigate specific concerns. NHTSA treats [warranty claim data as confidential](https://static.nhtsa.gov/odi/ewr/Documents/EWRConfidentiality.pdf). Seek permission to use repair records that include vehicles with no repairs. For five comparable configurations, measure unexpected repair visits per 100 vehicle-years within similar age and mileage bands. Check repeat visits, sample size and uncertainty before proposing grades.
 
